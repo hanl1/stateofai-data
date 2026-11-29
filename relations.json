@@ -2699,7 +2699,8 @@
    "confidence": "verified",
    "url": "https://lambda.ai/blog/lambda-announces-multibillion-dollar-agreement-with-microsoft-to-deploy-ai-infrastructure-powered-by-tens-of-thousands-of-nvidia-gpus",
    "title": "lambda.ai, Lambda Announces Multibillion-Dollar Agreement With Microsoft to Deploy AI Infrastructure Powered by Tens of Thousands of NVIDIA GPUs",
-   "as_of": "2025-11-03"
+   "as_of": "2025-11-03",
+   "checked": "2026-11-29"
   },
   {
    "source": "nvidia",
@@ -3499,7 +3500,8 @@
    "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-secures-97bn-ai-cloud-contract-microsoft",
    "amount": "~$9.7B over 5 yrs",
    "amount_musd": 9700,
-   "as_of": "2025-11-03"
+   "as_of": "2025-11-03",
+   "checked": "2026-11-29"
   },
   {
    "source": "nvidia",
@@ -3518,8 +3520,9 @@
    "type": "builds_on",
    "from": "datapass-2026-10-11",
    "confidence": "verified",
-   "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-secures-97bn-ai-cloud-contract-microsoft",
-   "as_of": "2025-11-03"
+   "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-secures-34bn-ai-cloud-contract-nvidia",
+   "as_of": "2026-05-07",
+   "title": "IREN (company release), IREN Secures $3.4bn AI Cloud Contract with NVIDIA - five-year contract serviced by air-cooled NVIDIA Blackwell platform systems in ~60 MW at IREN's Childress, Texas campus"
   },
   {
    "source": "coreweave",
@@ -5893,6 +5896,57 @@
    "title": "LangChain (own docs, undated, read 2026-11-28), LangSmith Cloud (SaaS) - LangChain hosts and operates the LangSmith control plane, data plane, Agent Server runtime and supporting databases on AWS and GCP, with GCP serving the US, EU and APAC regions",
    "as_of": "2026-11-28",
    "checked": "2026-11-28"
+  },
+  {
+   "source": "amd",
+   "target": "tensorwave",
+   "type": "invests_in",
+   "from": "datapass-2026-11-29",
+   "confidence": "verified",
+   "url": "https://tensorwave.com/blog/tensorwave-raises-350-million-series-b-at-1-55b-valuation-to-expand-global-amd-powered-ai-infrastructure",
+   "title": "TensorWave (company release), TensorWave Raises $350 Million Series B at $1.55B Valuation - round co-led by Magnetar and AMD Ventures",
+   "as_of": "2026-06-10"
+  },
+  {
+   "source": "tensorwave",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-11-29",
+   "confidence": "verified",
+   "url": "https://tensorwave.com/blog/tensorwave-raises-350-million-series-b-at-1-55b-valuation-to-expand-global-amd-powered-ai-infrastructure",
+   "title": "TensorWave (company release), TensorWave Raises $350 Million Series B - 8,192 AMD Instinct MI325X GPUs online, MI355X clusters in preparation",
+   "as_of": "2026-06-10"
+  },
+  {
+   "source": "furiosa",
+   "target": "tsmc",
+   "type": "fabricated_by",
+   "from": "datapass-2026-11-29",
+   "confidence": "verified",
+   "url": "https://furiosa.ai/blog/rngd-enters-mass-production-the-high-performance-ai-accelerator-for-any-data-center",
+   "title": "FuriosaAI, RNGD Enters Mass Production for Data Center AI - first delivery of 4,000 units received from partners TSMC and ASUS; RNGD is built on TSMC's 5nm process",
+   "as_of": "2026-01-27"
+  },
+  {
+   "source": "alphabet",
+   "target": "spacex",
+   "type": "rents",
+   "from": "datapass-2026-11-29",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP Form FWP - Cloud Service Agreement entered with Google LLC on 2026-06-05 for access to compute capacity including approximately 110,000 NVIDIA GPUs, CPUs and memory, $920M a month from October 2026 through June 2029",
+   "amount": "$920M a month, Oct 2026 to Jun 2029",
+   "as_of": "2026-06-05"
+  },
+  {
+   "source": "spacex",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-11-29",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP Form FWP - Cloud Service Agreement entered with Google LLC on 2026-06-05 for access to compute capacity including approximately 110,000 NVIDIA GPUs, CPUs and memory, $920M a month from October 2026 through June 2029",
+   "as_of": "2026-06-05"
   }
  ],
  "as_of": "2026-11-27"

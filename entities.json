@@ -8272,6 +8272,39 @@
    "domain": "genesis-ai.company",
    "region": "us",
    "news_query": "\"Genesis AI\" (robot OR robotics OR Eno)"
+  },
+  {
+   "id": "tensorwave",
+   "name": "TensorWave",
+   "sector": "neo",
+   "layer": "cloud",
+   "kind": "company",
+   "signal": "457 MW for OpenAI",
+   "role": "Las Vegas neocloud built entirely on AMD Instinct accelerators, a deliberate bet against NVIDIA. Its own June 2026 release puts 8,192 MI325X GPUs online with larger MI355X clusters in preparation, and the $350M Series B that priced it at $1.55B was co-led by Magnetar and AMD Ventures, with Maverick Silicon, Nexus Venture Partners and Western Frontier continuing; total funding is above $500M. It announced on 2026-11-16 a six-year agreement to supply OpenAI with 457 MW of dedicated single-tenant capacity on AMD Instinct MI455X parts in AMD Helios racks across several US sites, its largest deployment and the first neocloud publicly named under the OpenAI and AMD partnership. No OpenAI edge is drawn yet: the first capacity is due in the first half of 2027 and the build completes in early 2028, so the Maia rule holds it. Neither party disclosed the contract's value and the $4.6B to $9.1B in circulation is an analyst estimate of the AMD hardware, not a reported figure.",
+   "confidence": "verified",
+   "valuation_musd": 1550,
+   "sources": [
+    {
+     "title": "TensorWave (company release), TensorWave Raises $350 Million Series B at $1.55B Valuation to Expand Global AMD-Powered AI Infrastructure - co-led by Magnetar and AMD Ventures (pre- or post-money not stated)",
+     "url": "https://tensorwave.com/blog/tensorwave-raises-350-million-series-b-at-1-55b-valuation-to-expand-global-amd-powered-ai-infrastructure",
+     "as_of": "2026-06-10",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "TensorWave (company release), TensorWave to Provide OpenAI with 457 Megawatts of AMD-Powered AI Infrastructure - six-year agreement, AMD Instinct MI455X in Helios racks, first capacity H1 2027",
+     "url": "https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure",
+     "as_of": "2026-11-16",
+     "backs": [
+      "role",
+      "signal"
+     ]
+    }
+   ],
+   "as_of": "2026-06-10",
+   "domain": "tensorwave.com",
+   "region": "us"
   }
  ],
  "verified_at": "2026-11-28"
