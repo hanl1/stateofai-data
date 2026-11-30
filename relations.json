@@ -283,20 +283,24 @@
    "target": "amazon",
    "type": "rents",
    "from": "industry-map",
-   "confidence": "reported",
-   "url": "https://www.cnbc.com/2026/09/28/anthropics-ipo-prospectus-shows-sweeping-ai-vision-surging-costs-reuters.html",
-   "title": "Reuters exclusive (via CNBC), Anthropic's IPO prospectus shows sweeping AI vision and surging costs - 2025 revenue ~$4.6B, net loss ~$42B, $518B of infrastructure commitments; no share count or price range set",
-   "as_of": "2026-09-28"
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm",
+   "title": "Anthropic 424(b)(4) final prospectus: \"In April 2026, we entered into an agreement with Amazon, pursuant to which we committed to spend an aggregate of at least $110.0 billion between May 2026 and April 2036, regardless of actual usage\"; a shortfall is payable to Amazon as a true-up and the commitment is non-cancelable except on Amazon's uncured material breach",
+   "as_of": "2026-04-01",
+   "amount": "at least $110.0B, May 2026 to April 2036",
+   "amount_musd": 110000
   },
   {
    "source": "anthropic",
    "target": "alphabet",
    "type": "rents",
    "from": "industry-map",
-   "confidence": "reported",
-   "url": "https://www.cnbc.com/2026/09/28/anthropics-ipo-prospectus-shows-sweeping-ai-vision-surging-costs-reuters.html",
-   "title": "Reuters exclusive (via CNBC), Anthropic's IPO prospectus shows sweeping AI vision and surging costs - 2025 revenue ~$4.6B, net loss ~$42B, $518B of infrastructure commitments; no share count or price range set",
-   "as_of": "2026-09-28"
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm",
+   "title": "Anthropic 424(b)(4) final prospectus: the Google CSP hosting agreement entered March 2026 and amended between May and October 2026 commits Anthropic to spend at least approximately $121.3 billion (unaudited) between April 2026 and July 2033 regardless of actual usage, with a shortfall payable as a true-up and the commitment non-cancelable except on Google's uncured material breach; the earlier S-1 put the same agreement at approximately $111.1 billion",
+   "as_of": "2026-10-01",
+   "amount": "at least ~$121.3B, April 2026 to July 2033",
+   "amount_musd": 121300
   },
   {
    "source": "xai",
@@ -555,10 +559,10 @@
    "target": "tsmc",
    "type": "fabricated_by",
    "from": "industry-map",
-   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000085/qcom-20250928.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
    "confidence": "verified",
-   "title": "Qualcomm 10-K FY2025 (primary foundry suppliers include TSMC)",
-   "as_of": "2025-11-05"
+   "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+   "as_of": "2026-09-27"
   },
   {
    "source": "etched",
@@ -1562,7 +1566,8 @@
    "title": "vastdata.com, VAST Data partners with CoreWeave for $1.17B to advance AI technology",
    "as_of": "2025-11-06",
    "amount": "$1.17B",
-   "amount_musd": 1170
+   "amount_musd": 1170,
+   "checked": "2026-11-30"
   },
   {
    "source": "tenstorrent",
@@ -2509,7 +2514,8 @@
    "confidence": "verified",
    "url": "https://www.amd.com/en/newsroom/press-releases/2025-11-4-amd-reports-third-quarter-2025-financial-results.html",
    "title": "AMD, AMD Reports Third Quarter 2025 Financial Results (Cohere and AMD expanded their collaboration, bringing AMD Instinct GPU-powered infrastructure to Cohere's full suite of enterprise AI offerings)",
-   "as_of": "2025-11-04"
+   "as_of": "2025-11-04",
+   "checked": "2026-11-30"
   },
   {
    "source": "nvidia",
@@ -5947,7 +5953,87 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
    "title": "SPACE EXPLORATION TECHNOLOGIES CORP Form FWP - Cloud Service Agreement entered with Google LLC on 2026-06-05 for access to compute capacity including approximately 110,000 NVIDIA GPUs, CPUs and memory, $920M a month from October 2026 through June 2029",
    "as_of": "2026-06-05"
+  },
+  {
+   "source": "qualcomm",
+   "target": "samsung",
+   "type": "fabricated_by",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
+   "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+   "as_of": "2026-09-27"
+  },
+  {
+   "source": "qualcomm",
+   "target": "micron",
+   "type": "memory_from",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
+   "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+   "as_of": "2026-09-27"
+  },
+  {
+   "source": "qualcomm",
+   "target": "samsung",
+   "type": "memory_from",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
+   "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+   "as_of": "2026-09-27"
+  },
+  {
+   "source": "qualcomm",
+   "target": "amkor",
+   "type": "packaged_by",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
+   "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+   "as_of": "2026-09-27"
+  },
+  {
+   "source": "rebellions",
+   "target": "samsung",
+   "type": "fabricated_by",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://rebellions.ai/newsroom/rebellions-partners-with-arm-samsung-foundry-and-adtechnology-on-next-gen-ai-computing-chiplet-technology/",
+   "title": "Rebellions (company newsroom), Rebellions Partners with Arm, Samsung Foundry, and ADTechnology on Next-Gen AI Computing Chiplet Technology - REBEL-Quad is built on Samsung Foundry's 4nm process with Samsung advanced packaging and HBM3E, after the earlier Atom part on Samsung 5nm; the page carries no date, so the as_of is the date read",
+   "as_of": "2026-11-30"
+  },
+  {
+   "source": "alphabet",
+   "target": "sakana",
+   "type": "invests_in",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://sakana.ai/google/",
+   "title": "Sakana AI (company announcement), Strategic partnership with Google - Google is making a financial investment in Sakana AI to strengthen the partnership, with Sakana able to deeply integrate Gemini and Gemma into its products; amount undisclosed (Bloomberg, 2026-01-23)",
+   "as_of": "2026-01-23"
+  },
+  {
+   "source": "nearai",
+   "target": "intel",
+   "type": "builds_on",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://near.ai/blog/near-ai-cloud-integrates-intel-trust-authority",
+   "title": "NEAR AI (company blog), NEAR AI Cloud integrates Intel Trust Authority - inference runs inside Intel TDX CPU enclaves and every verified workload returns an Intel-signed attestation token as independent proof",
+   "as_of": "2026-08-12"
+  },
+  {
+   "source": "nearai",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-11-30",
+   "confidence": "verified",
+   "url": "https://www.businesswire.com/news/home/20251203353584/en",
+   "title": "NEAR AI (company release via Business Wire), NEAR AI Cloud launch - confidential inference runs in Intel TDX CPU enclaves with NVIDIA Confidential Computing on the GPU side, returning cryptographic attestations from both Intel and NVIDIA per request",
+   "as_of": "2025-12-03"
   }
  ],
- "as_of": "2026-11-27"
+ "as_of": "2026-11-30"
 }

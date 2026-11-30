@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -3311,7 +3311,7 @@
    "layer": "infer",
    "kind": "company",
    "signal": "TEE attested",
-   "role": "L1 network whose AI Cloud runs confidential inference in Intel TDX + NVIDIA GPU enclaves. Operator cannot read prompts.",
+   "role": "L1 network whose AI Cloud runs confidential inference in Intel TDX CPU enclaves with NVIDIA Confidential Computing on the GPU side, returning per-request attestations from both vendors, and since 2026-08-12 an independently verifiable Intel Trust Authority token. The operator cannot read prompts. It joined NVIDIA's Inception programme on 2026-01-13.",
    "confidence": "reported",
    "valuation_musd": 2100,
    "sources": [
@@ -3960,6 +3960,14 @@
      "as_of": "2026-11-28",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Qualcomm 10-K FY2026 (fiscal year ended 2026-09-27): \"The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries\"; memory components for certain products including automotive come primarily from Micron Technology and Samsung Electronics; assembly and test is provided mainly by Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm",
+     "as_of": "2026-09-27",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -5421,7 +5429,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "NPU · KR",
-   "role": "Korean NPU maker; first investment of Korea's K-NVIDIA national fund; Arm and Samsung backed. The IPO is now targeted for Q1-Q2 2027 rather than late 2026 and the company is leaning to a KOSPI listing over KOSDAQ, with J.P. Morgan and Samsung Securities underwriting.",
+   "role": "Korean NPU maker; first investment of Korea's K-NVIDIA national fund; Arm and Samsung backed. Its silicon is made by Samsung Foundry: the Atom part on Samsung 5nm and REBEL-Quad, the four-chiplet part debuted at Hot Chips 2025, on Samsung 4nm with Samsung advanced packaging and HBM3E, co-developed with Arm and ADTechnology. The IPO is now targeted for Q1-Q2 2027 rather than late 2026 and the company is leaning to a KOSPI listing over KOSDAQ, with J.P. Morgan and Samsung Securities underwriting.",
    "confidence": "verified",
    "valuation_musd": 2340,
    "region": "apac",
@@ -5675,7 +5683,7 @@
    "layer": "lab",
    "kind": "company",
    "signal": "JP frontier lab",
-   "role": "Tokyo lab building efficient models optimized for Japanese language and enterprise; founded by Transformer co-author Llion Jones. Japan's most valuable startup.",
+   "role": "Tokyo lab building efficient models optimized for Japanese language and enterprise; founded by Transformer co-author Llion Jones. Japan's most valuable startup. Google took a financial stake and signed a strategic partnership on 2026-01-23, letting Sakana deeply integrate Gemini and Gemma into its products and targeting financial institutions and government together; the amount was not disclosed. Its Sakana Fugu multi-agent system is built on Google's Gemini Enterprise Agent Platform per Google Cloud's own Japanese customer page, which carries no date. NVIDIA announced on 2026-07-15 that it is working with Sakana to bring its open model stack, Nemotron included, into Fugu, which is a next-phase commitment rather than a live deployment. It has a three-year partnership with MUFG Bank, now its largest Japanese corporate investor, a long-term tie-up with Daiwa Securities, and Citigroup among its backers. CEO David Ha said on 2026-11-29 that there are no near-term IPO plans.",
    "confidence": "verified",
    "valuation_musd": 2650,
    "region": "apac",
@@ -5687,6 +5695,22 @@
      "as_of": "2025-11-17",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Sakana AI (company announcement), Strategic partnership with Google - Google makes a financial investment in Sakana AI, amount undisclosed",
+     "url": "https://sakana.ai/google/",
+     "as_of": "2026-01-23",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "NVIDIA newsroom, Japan's Enterprises and Startups Build Industry-Specialized AI With NVIDIA Nemotron Open Models - Sakana AI is collaborating with NVIDIA to bring its open model stack into Sakana Fugu",
+     "url": "https://nvidianews.nvidia.com/news/japans-enterprises-and-startups-build-industry-specialized-ai-with-nvidia-nemotron-open-models",
+     "as_of": "2026-07-15",
+     "backs": [
+      "role"
      ]
     }
    ],
