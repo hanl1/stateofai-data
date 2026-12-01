@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -1321,7 +1321,7 @@
    "layer": "agent",
    "kind": "division",
    "signal": "division",
-   "role": "AI code editor. Bought by SpaceX for $60B in all-stock (closed Aug 14 2026), the largest startup acquisition on record; runs as a SpaceX division. Trains partly on Kimi K-series.",
+   "role": "AI code editor. Bought by SpaceX for $60B in all-stock (closed Aug 14 2026), the largest startup acquisition on record; runs as a SpaceX division. Trains partly on Kimi K-series. Renamed in late November 2026: SpaceXSI now ships the Cursor desktop app as Grok Build, with a Grok Build TUI as its terminal companion, keeping Cursor's agent harness and third-party models.",
    "confidence": "verified",
    "sources": [
     {
@@ -1336,6 +1336,14 @@
      "title": "CNBC, SpaceX to acquire Cursor for $60 billion (agreement)",
      "url": "https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html",
      "as_of": "2026-06-16",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "Techmeme permalink to SpaceXSI's own announcement (via Grok on X), SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models (Business Insider reported the rebrand the same day)",
+     "url": "https://www.techmeme.com/261130/p42#a261130p42",
+     "as_of": "2026-11-30",
      "backs": [
       "role"
      ]
@@ -5163,7 +5171,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "in-memory inference",
-   "role": "In-memory compute accelerators for datacenter inference; Microsoft-backed NVIDIA challenger. NVIDIA is reported to be planning an investment in it - The Information, 2026-10-12, on three people with knowledge - which would be NVIDIA's first deal with an AI inference-chip startup since the ~$20B Groq licensing agreement that the DOJ is now probing. Neither company has commented and no size, terms or timeline are reported; the $5B figure in the headlines is a TARGET valuation The Information reported separately in July 2026 for a raise of its own, and it is not established that NVIDIA's stake would be part of that round. The mark here is still the $275M Series C of November 2025 at $2B. The two said three months ago they would make their chips work in tandem on inference workloads.",
+   "role": "In-memory compute accelerators for datacenter inference; Microsoft-backed NVIDIA challenger. NVIDIA is reported to be planning an investment in it - The Information, 2026-10-12, on three people with knowledge - which would be NVIDIA's first deal with an AI inference-chip startup since the ~$20B Groq licensing agreement that the DOJ is now probing. Neither company has commented and no size, terms or timeline are reported; the $5B figure in the headlines is a TARGET valuation The Information reported separately in July 2026 for a raise of its own, and it is not established that NVIDIA's stake would be part of that round. The mark here is still the $275M Series C of November 2025 at $2B. The two said three months ago they would make their chips work in tandem on inference workloads. Its rack-scale products are standards-based rather than proprietary: the SquadRack blueprint of 2025-10-14 and the Squadron clusters announced at OCP Global Summit 2026 on 2026-10-16 are both built with Arista, Broadcom and Supermicro, using Broadcom PCIe switches to scale up inside a node and Arista leaf Ethernet switches between them, and Squadron is shipping to priority customers after running first in d-Matrix's own Arizona data centre.",
    "confidence": "verified",
    "valuation_musd": 2000,
    "sources": [
@@ -5181,6 +5189,14 @@
      "as_of": "2025-11-12",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "d-Matrix (company announcement), d-Matrix Announces SquadRack, Industry's First Rack-Scale Solution Purpose-Built for AI Inference at Datacenter Scale (with Arista, Broadcom and Supermicro)",
+     "url": "https://www.d-matrix.ai/announcements/squadrack/",
+     "as_of": "2025-10-14",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -5723,7 +5739,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "voice API",
-   "role": "Speech-to-text, text-to-speech and voice-agent APIs for developers; cashflow-positive voice AI unicorn. The $130M Series C of January 2026 was led by AVP, with existing backers Alkeon, In-Q-Tel, Madrona, Tiger, Wing, Y Combinator and BlackRock-managed funds returning and Twilio, ServiceNow Ventures, SAP and Citi Ventures joining. Announced on 2026-10-30 that it has ACQUIRED Daily, the maker of the open-source Pipecat voice-agent framework, folding Pipecat into its platform as the orchestration layer above its own speech models; terms were not disclosed and Daily has no node, so nothing is drawn and the mark does not move.",
+   "role": "Speech-to-text, text-to-speech and voice-agent APIs for developers; cashflow-positive voice AI unicorn. The $130M Series C of January 2026 was led by AVP, with existing backers Alkeon, In-Q-Tel, Madrona, Tiger, Wing, Y Combinator and BlackRock-managed funds returning and Twilio, ServiceNow Ventures, SAP and Citi Ventures joining. Announced on 2026-10-30 that it has ACQUIRED Daily, the maker of the open-source Pipecat voice-agent framework, folding Pipecat into its platform as the orchestration layer above its own speech models; terms were not disclosed and Daily has no node, so nothing is drawn and the mark does not move. Its enterprise voice AI runs on infrastructure Penguin Solutions architected and deployed with Dell, announced 2026-03-17: Dell PowerEdge XE7745 servers with NVIDIA RTX PRO 6000 Blackwell GPUs and PowerScale storage, with Penguin reporting the deployment live at NVIDIA GTC 2026.",
    "confidence": "verified",
    "valuation_musd": 1300,
    "region": "us",
@@ -5743,6 +5759,14 @@
      "as_of": "2026-01-13",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Penguin Solutions (company release), Penguin Solutions Selected by Deepgram to Enable Deployment of Optimized AI Inference Infrastructure for Enterprise Voice AI",
+     "url": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Selected-by-Deepgram-to-Enable-Deployment-of-Optimized-AI-Inference-Infrastructure-for-Enterprise-Voice-AI/default.aspx",
+     "as_of": "2026-03-17",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -6793,7 +6817,7 @@
    "layer": "agent",
    "kind": "company",
    "signal": "Droids",
-   "role": "Enterprise agentic software development: Droids are autonomous coding agents aimed at engineering organisations rather than individual developers, running across IDEs, terminal, Slack, Linear and CI/CD and spanning code review, security, testing, documentation and incident response. Deliberately model- and interface-agnostic - Droids run on any frontier model and deploy to cloud, self-hosted or air-gapped environments, with FedRAMP authorisation being pursued for government work. Founded 2023 by Matan Grinberg and Eno Reyes; named customers include NVIDIA, Adobe, Palo Alto Networks, T-Mobile, Royal Bank of Canada and Blackstone, which is also an investor. Its rivalry with Cognition turned public in September 2026 when Grinberg said on X that he had removed VC Chris Degnan as a board adviser for confiding in \"our largest competitor\"; Degnan joined Cognition as chief revenue officer two hours later and denies sharing anything confidential. Its own Available Models page lists Anthropic, OpenAI, Google and xAI as model providers, with a Droid Core tier of open models (Kimi, GLM, DeepSeek, MiniMax, Mistral, Nemotron) and bring-your-own-key support in which only Anthropic and OpenAI models on their official APIs are fully benchmarked.",
+   "role": "Enterprise agentic software development: Droids are autonomous coding agents aimed at engineering organisations rather than individual developers, running across IDEs, terminal, Slack, Linear and CI/CD and spanning code review, security, testing, documentation and incident response. Deliberately model- and interface-agnostic - Droids run on any frontier model and deploy to cloud, self-hosted or air-gapped environments, with FedRAMP authorisation being pursued for government work. Founded 2023 by Matan Grinberg and Eno Reyes; named customers include NVIDIA, Adobe, Palo Alto Networks, T-Mobile, Royal Bank of Canada and Blackstone, which is also an investor. Its rivalry with Cognition turned public in September 2026 when Grinberg said on X that he had removed VC Chris Degnan as a board adviser for confiding in \"our largest competitor\"; Degnan joined Cognition as chief revenue officer two hours later and denies sharing anything confidential. Its own Available Models page lists Anthropic, OpenAI, Google and xAI as model providers, with a Droid Core tier of open models (Kimi, GLM, DeepSeek, MiniMax, Mistral, Nemotron) and bring-your-own-key support in which only Anthropic and OpenAI models on their official APIs are fully benchmarked. It opened a Tokyo office on 2026-11-30 under Seiji Sasaki, who previously stood up Japanese operations for OpenAI and Slack, naming KDDI as an enterprise customer and Ashisuto AI TERASU as a systems integrator. Sakana AI is named a model partner in the same release, with Sakana Namazu being integrated as a selectable model in Droid, but the two are still validating it with Japanese engineering teams and broader availability follows that evaluation, so no edge is drawn yet.",
    "confidence": "verified",
    "valuation_musd": 5000,
    "sources": [
@@ -6817,6 +6841,14 @@
      "title": "DevOps.com, Factory Raises $200M as It Builds Agents Across the Software Lifecycle",
      "url": "https://devops.com/factory-raises-200m-as-it-builds-agents-across-the-software-lifecycle/",
      "as_of": "2026-09-15",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "Factory (company release via Business Wire), Factory Expands to Japan, Announces KDDI as Customer, Sakana AI as Model Partner, and Ashisuto AI TERASU as an AI Systems Integrator",
+     "url": "https://factory.ai/news/factory-japan",
+     "as_of": "2026-11-30",
      "backs": [
       "role"
      ]
@@ -8036,7 +8068,7 @@
    "layer": "semi",
    "kind": "company",
    "signal": "AI cluster integrator",
-   "role": "The Nasdaq-listed systems company that designs, builds and then runs AI and HPC compute clusters for other people, through its Penguin Computing arm, alongside an Integrated Memory segment (SMART Modular) that makes DRAM modules and an Optimized LED business. It is the integrator layer the map had no node for: the party that takes GPUs, memory and networking and hands a customer a working cluster plus managed services. SK HYNIX disclosed a 9.1% beneficial stake on 2026-11-03 in a Schedule 13D: 200,000 convertible preferred shares held by SHIFTIX1 LLC, an indirectly wholly owned subsidiary of HYAICO Corporation, itself majority owned by SK hynix, bought on 2026-10-29 under a stock transfer agreement dated 2026-07-27 from Astra AI Infra LLC, an SK Telecom special purpose vehicle that had held the shares since December 2024. It is a secondary purchase, so the money went to SK Telecom's vehicle rather than to Penguin. Relays of the filing put the price at about $377.2M (roughly KRW510B) against a $200M accumulated stated value and a $32.81 conversion price at issuance, and the investor agreement gives the SK hynix side the right to nominate one director, two if the board reaches twelve, while it holds at least 5% of the common stock. HYAICO is SK hynix's new US AI investment vehicle, chaired by Chey Tae-won, with a stated ceiling of up to $10B. The mark is the market cap and belongs to the ticker feed; the figure carried on admission was read off a quote page at the 2026-11-04 close.",
+   "role": "The Nasdaq-listed systems company that designs, builds and then runs AI and HPC compute clusters for other people, through its Penguin Computing arm, alongside an Integrated Memory segment (SMART Modular) that makes DRAM modules and an Optimized LED business. It is the integrator layer the map had no node for: the party that takes GPUs, memory and networking and hands a customer a working cluster plus managed services. SK HYNIX disclosed a 9.1% beneficial stake on 2026-11-03 in a Schedule 13D: 200,000 convertible preferred shares held by SHIFTIX1 LLC, an indirectly wholly owned subsidiary of HYAICO Corporation, itself majority owned by SK hynix, bought on 2026-10-29 under a stock transfer agreement dated 2026-07-27 from Astra AI Infra LLC, an SK Telecom special purpose vehicle that had held the shares since December 2024. It is a secondary purchase, so the money went to SK Telecom's vehicle rather than to Penguin. Relays of the filing put the price at about $377.2M (roughly KRW510B) against a $200M accumulated stated value and a $32.81 conversion price at issuance, and the investor agreement gives the SK hynix side the right to nominate one director, two if the board reaches twelve, while it holds at least 5% of the common stock. HYAICO is SK hynix's new US AI investment vehicle, chaired by Chey Tae-won, with a stated ceiling of up to $10B. The mark is the market cap and belongs to the ticker feed; the figure carried on admission was read off a quote page at the 2026-11-04 close. It became an NVIDIA AI Factory Specialized Partner on 2026-06-23, one of a select group of NVIDIA Partner Network solution providers for full-stack AI factory infrastructure, and is also an NVIDIA Elite Partner and DGX-Ready managed services provider; its ComputeAI and OriginAI lines are pre-validated NVIDIA systems, from DGX B300 and RTX PRO 6000 clusters to the liquid-cooled NVL72-VR200 rack built on NVIDIA Vera Rubin NVL72, announced 2026-11-17. Deepgram picked it in March 2026 to architect and deploy the inference infrastructure behind its enterprise voice AI.",
    "confidence": "verified",
    "valuation_musd": 2542,
    "ticker": "PENG",
@@ -8054,6 +8086,14 @@
      "title": "Penguin Solutions Schedule 13D (SEC EDGAR), SK hynix Inc. and HYAICO Corporation report sole power over 200,000 convertible preferred shares held by SHIFTIX1 LLC, bought from Astra AI Infra LLC on the 2026-10-29 closing date",
      "url": "https://www.sec.gov/Archives/edgar/data/0001616533/000119312526444399/primary_doc.xml",
      "as_of": "2026-11-03",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "Penguin Solutions (company release), Penguin Solutions Becomes an NVIDIA AI Factory Specialized Partner",
+     "url": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Becomes-an-NVIDIA-AI-Factory-Specialized-Partner/default.aspx",
+     "as_of": "2026-06-23",
      "backs": [
       "role"
      ]
