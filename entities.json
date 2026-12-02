@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -861,7 +861,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "enterprise gen",
-   "role": "Enterprise generative writing with its own Palmyra models.",
+   "role": "Enterprise generative writing with its own Palmyra models. THE MARK IS TWO YEARS OLD: the $1.9B is the November 2024 Series C of $200M co-led by Premji Invest, Radical Ventures and ICONIQ Growth, and a 2026-12-02 re-search found no priced round since, only aggregator pages restating it (one prints $1.98B on $326M of total funding, which is a holder-specific mark on a cumulative total). Its Palmyra models are distributed through AWS: Palmyra X5 and X4 went generally available in Amazon Bedrock as fully managed serverless models in April 2025 and Palmyra Vision 7B followed in March 2026, which is what puts a cloud leg on this node beside the IBM cheque.",
    "confidence": "verified",
    "valuation_musd": 1900,
    "sources": [
@@ -1045,7 +1045,7 @@
    "layer": "physical",
    "kind": "company",
    "signal": "robotaxi",
-   "role": "Alphabet's autonomous driving arm; the most mature AV deployment. The $126B is the February 2026 round, more than double the $45B Series C of October 2024, funding expansion to roughly a dozen more US cities and to London, its first international market. It now designs its own silicon: at Hot Chips 2026 it presented a custom sensor-fusion processor that handles camera, lidar and radar embeddings, with 64 MB of on-chip SRAM and, on Waymo's own figures, 160 TOPS of INT8 and 80 TFLOPS of FP16 (the 1,000-plus TOPS in some coverage is a different measure). Waymo has not named the foundry, so no fabrication edge is drawn; the 5 nm and TSMC attributions circulating come from aggregators only.",
+   "role": "Alphabet's autonomous driving arm; the most mature AV deployment. The $126B is the February 2026 round, more than double the $45B Series C of October 2024, funding expansion to roughly a dozen more US cities and to London, its first international market. It now designs its own silicon: at Hot Chips 2026 it presented a custom sensor-fusion processor that handles camera, lidar and radar embeddings, with 64 MB of on-chip SRAM and, on Waymo's own figures, 160 TOPS of INT8 and 80 TFLOPS of FP16 (the 1,000-plus TOPS in some coverage is a different measure). Waymo has not named the foundry, so no fabrication edge is drawn; the 5 nm and TSMC attributions circulating come from aggregators only. It also has a named silicon supplier for the first time: Waymo announced a multiyear strategic partnership with AMD on 2026-12-01 under which it uses AMD embedded processors, including x86 parts, in its onboard compute for perception, planning and real-time vehicle control, running Waymo's own software stack, and says the deal complements its proprietary technology rather than replacing it. Neither party disclosed the contract value, the volume or the vehicle models covered, and AMD shares rose as much as 8%. Waymo's own compute post of August 2026 names AMD, Micron, NVIDIA, Samsung, Sandisk, Socionext and TSMC together as the partners whose computing solutions underpin its compute, without saying what each supplies, which is why only the AMD leg is drawn.",
    "confidence": "verified",
    "valuation_musd": 126000,
    "sources": [
@@ -2992,7 +2992,7 @@
    "layer": "infer",
    "kind": "company",
    "signal": "IPO 2026",
-   "role": "Wafer-scale silicon and inference cloud. Biggest tech IPO of 2026. In September 2026 it agreed to supply Gimlet Labs with 100MW of CS-4 systems over one to two years for Gimlet's multi-silicon inference cloud - terms undisclosed. Andrew Feldman told the Q3 earnings call on 2026-11-12 that MICROSOFT signed a cloud deal in October, making Microsoft its third hyperscaler customer after AWS and Oracle; the 10-Q describes it as cloud inference services. No value, length or capacity was disclosed, the company says it will say more in 2027, and revenue from it is expected to begin in the first half of 2027, so no edge is drawn yet under the same rule that holds the Oracle leg. Core 2026 revenue guidance went to $940-960M from $880-890M and remaining performance obligations to $26.1B, most of it the OpenAI contract and neither the Oracle nor the Microsoft deal included.",
+   "role": "Wafer-scale silicon and inference cloud. Biggest tech IPO of 2026. In September 2026 it agreed to supply Gimlet Labs with 100MW of CS-4 systems over one to two years for Gimlet's multi-silicon inference cloud - terms undisclosed. Andrew Feldman told the Q3 earnings call on 2026-11-12 that MICROSOFT signed a cloud deal in October, making Microsoft its third hyperscaler customer after AWS and Oracle; the 10-Q describes it as cloud inference services. No value, length or capacity was disclosed, the company says it will say more in 2027, and revenue from it is expected to begin in the first half of 2027, so no edge is drawn yet under the same rule that holds the Oracle leg. Core 2026 revenue guidance went to $940-960M from $880-890M and remaining performance obligations to $26.1B, most of it the OpenAI contract and neither the Oracle nor the Microsoft deal included. Its disaggregated inference work now has two silicon partners and only one of them has landed. AMD and Cerebras announced on 2026-07-23 that Cerebras would deploy AMD Helios rack-scale systems in its own data centres to run prefill while its wafer-scale engines run decode, available first through Cerebras Cloud in the second half of 2026; the Q2 results release put that in production in Q4 2026 and the company's blog of 2026-11-17 says disaggregated inference is now in production at five times more tokens per megawatt, so the AMD leg was drawn on 2026-12-02. NVIDIA is the second and is held: the two announced a multi-year collaboration on 2026-12-01 pairing NVIDIA GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for token generation, coordinated by NVIDIA Dynamo with KV cache moved over RDMA by Cerebras KVPortal, moving to Vera Rubin NVL72 with CS-4 and CS-5 in 2027. Cerebras says it is currently implementing the reference design inside Cerebras Cloud and expects availability this year, which is not yet a deployment, so no NVIDIA leg is drawn. Cerebras shares rose about 17% on the announcement.",
    "confidence": "verified",
    "valuation_musd": 24193,
    "ticker": "CBRS",
@@ -4911,7 +4911,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "health data",
-   "role": "Precision-medicine data and diagnostics platform; the largest public health-AI pure play.",
+   "role": "Precision-medicine data and diagnostics platform; the largest public health-AI pure play. Completed its acquisition of Personalis (formerly Nasdaq: PSNL), the tumour-informed minimal-residual-disease testing company, on 2026-12-01, at $16.25 a share in cash for an enterprise value of about $1.5B net of the stake Tempus already held; the deal was announced on 2026-07-20 and closed ahead of the late-2026-to-early-2027 window first guided. Personalis is absorbed and delisted, so it gets no node of its own.",
    "confidence": "verified",
    "valuation_musd": 10920,
    "sources": [
@@ -4921,6 +4921,14 @@
      "as_of": "2026-12-01",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Tempus AI (company release, filed as exhibit 99.1 to a Form 8-K), Tempus AI Completes Acquisition of Personalis - $16.25 a share in cash, an enterprise value of about $1.5B net of Tempus's existing stake, announced 2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526483808/d165481dex991.htm",
+     "as_of": "2026-12-01",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -5965,7 +5973,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "AI drug discovery",
-   "role": "AI drug discovery spun out of ByteDance in 2026 after starting as an internal unit in 2021, taking ~50 core staff, the model stack and early-stage assets with it. Builds the open-sourced Protenix structure-prediction model (an AlphaFold3 reimplementation) and PXDesign for de-novo protein binders, and has its own candidates including an AI-designed IL-17 inhibitor. ByteDance keeps 56% after the first external round. Shanghai, with Singapore and US offices.",
+   "role": "AI drug discovery spun out of ByteDance in 2026 after starting as an internal unit in 2021, taking ~50 core staff, the model stack and early-stage assets with it. Builds the open-sourced Protenix structure-prediction model (an AlphaFold3 reimplementation) and PXDesign for de-novo protein binders, and has its own candidates including an AI-designed IL-17 inhibitor. ByteDance keeps 56% after the first external round. Shanghai, with Singapore and US offices. Reviewed 2026-12-02: press accounts of the spin-off say Volcano Engine, ByteDance's cloud division, will continue to provide the computing power, which would be a `rents` leg on top of the existing `owns` edge, but the pages cannot be opened from this sandbox and no party has stated it, so it stays a role fact. No other on-map counterparty is named: Protenix and PXDesign are open-sourced rather than sold, and the IL-17 candidate was presented at a Boston immunology conference with no partner named.",
    "confidence": "reported",
    "valuation_musd": 1500,
    "sources": [
@@ -6310,7 +6318,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "15M MAU",
-   "role": "Singapore video-generation company founded in 2023 by Wang Changhu and Jaden Xie, now pushing from clips into world models: a V-series consumer and API video model, a C-series for film and commercial work, and an R-series of world models for game development. Claims more than 150M registered users and about 15M monthly actives, and has a deal with investor Alibaba to deploy its video generation. The Series C extension post-money is not disclosed beyond \"above $2B\", so the mark here is that floor rather than a stated figure.",
+   "role": "Singapore video-generation company founded in 2023 by Wang Changhu and Jaden Xie, now pushing from clips into world models: a V-series consumer and API video model, a C-series for film and commercial work, and an R-series of world models for game development. Claims more than 150M registered users and about 15M monthly actives, and has a deal with investor Alibaba to deploy its video generation. The Series C extension post-money is not disclosed beyond \"above $2B\", so the mark here is that floor rather than a stated figure. Reviewed 2026-12-02: Alibaba Cloud's Model Studio documentation lists four PixVerse V6 video models (text-to-video, image-to-video, first-and-last-frame and reference-to-video) with PixVerse named as the inference service provider and a shared rate-limit quota, which drew `alibabacloud --routes-> pixverse` as a third-party inference stack inside a cloud catalogue rather than a model the cloud publishes. The page carries no date. A secondary account calling Alibaba Cloud the global cloud partner of PixVerse's developer AiShi Technology, supplying infrastructure and model services for training and serving the video model, is undated and not party-stated, so no `rents` leg is drawn.",
    "confidence": "reported",
    "valuation_musd": 2000,
    "sources": [
@@ -6913,7 +6921,7 @@
    "layer": "physical",
    "kind": "company",
    "signal": "robot brains · $10B term sheet",
-   "role": "Irvine, California company (founded 2023) selling what it calls a universal general-purpose brain for robots: its Field Foundation Models are physics-first models meant to run humanoids, robot dogs, drones and industrial rovers off one stack, handling risk and physical constraints in unmapped environments without GPS or a prior map. Revenue plus signed customer contracts has crossed $135M across more than 30 customers. THE MARK IS THE LATEST CLOSED ROUND AND IT IS FOURTEEN MONTHS OLD: consecutive Series A and A1 rounds totalling $405M, announced 2025-08-20, co-led by Bezos Expeditions, Prysm Capital and Temasek with NVentures (NVIDIA), Intel Capital, BHP Ventures, Canaan, Emerson Collective and Khosla Ventures in, at a $2B valuation. A $700M round at a $10B valuation is reported to have a signed TERM SHEET and has NOT closed, so the map carries the $2B rather than the $10B - expect this mark to move roughly 5x when that round closes.",
+   "role": "Irvine, California company (founded 2023) selling what it calls a universal general-purpose brain for robots: its Field Foundation Models are physics-first models meant to run humanoids, robot dogs, drones and industrial rovers off one stack, handling risk and physical constraints in unmapped environments without GPS or a prior map. Revenue plus signed customer contracts has crossed $135M across more than 30 customers. THE MARK IS THE LATEST CLOSED ROUND AND IT IS FOURTEEN MONTHS OLD: consecutive Series A and A1 rounds totalling $405M, announced 2025-08-20, co-led by Bezos Expeditions, Prysm Capital and Temasek with NVentures (NVIDIA), Intel Capital, BHP Ventures, Canaan, Emerson Collective and Khosla Ventures in, at a $2B valuation. A $700M round at a $10B valuation is reported to have a signed TERM SHEET and has NOT closed, so the map carries the $2B rather than the $10B - expect this mark to move roughly 5x when that round closes. Reviewed 2026-12-02: the $700M at $10B is still only a signed term sheet, with no lead named and no company announcement, so the mark holds at $2B. The review drew `fieldai --builds_on-> nvidia` off FieldAI's own release of 2026-03-16, which deepens its use of NVIDIA Omniverse libraries and Omniverse NuRec to turn robot sensor data into digital twins that feed Isaac Sim and Isaac Lab, where its robot policies are trained and validated; its July 2024 Isaac Lab post already said locomotion policies are trained in Isaac Sim. The same release says it adopted the NVIDIA Physical AI Data Factory Blueprint through the Microsoft Azure toolchain, which is a toolchain rather than a stated hosting arrangement, so no Microsoft leg is drawn.",
    "confidence": "reported",
    "valuation_musd": 2000,
    "sources": [
@@ -6961,7 +6969,7 @@
    "layer": "semi",
    "kind": "company",
    "signal": "AI design simulation",
-   "role": "Palo Alto company (founded 2023 by Hardik Kabaria, Mustafa Hajij, Vincent Rerolle and Sarah Osentoski) building a physics-AI foundation model for hardware design: it simulates chip thermal, thermo-mechanical and warpage behaviour - the failure modes that matter most in advanced packaging and 2.5D/3D-IC - and claims up to 1,000x faster than traditional finite-element analysis with no meshing step and no customer data. The pitch is cycle time rather than accuracy alone: a simulation cheap enough to run after every major change to a blueprint catches problems the day after a design change rather than a fortnight later. It came out of stealth in March 2026 on $46M and is about 70 people. The $250M Series B at a $1.5B valuation, announced 2026-10-06, was jointly led by Advent, Temasek and Xora with AMD Ventures among the participating strategic funds; proceeds go to compute costs, hiring and simulating whole systems rather than chips alone. It sits beside Synopsys and Cadence here as design software rather than silicon, and the AMD Ventures leg is what puts it on the map at all.",
+   "role": "Palo Alto company (founded 2023 by Hardik Kabaria, Mustafa Hajij, Vincent Rerolle and Sarah Osentoski) building a physics-AI foundation model for hardware design: it simulates chip thermal, thermo-mechanical and warpage behaviour - the failure modes that matter most in advanced packaging and 2.5D/3D-IC - and claims up to 1,000x faster than traditional finite-element analysis with no meshing step and no customer data. The pitch is cycle time rather than accuracy alone: a simulation cheap enough to run after every major change to a blueprint catches problems the day after a design change rather than a fortnight later. It came out of stealth in March 2026 on $46M and is about 70 people. The $250M Series B at a $1.5B valuation, announced 2026-10-06, was jointly led by Advent, Temasek and Xora with AMD Ventures among the participating strategic funds; proceeds go to compute costs, hiring and simulating whole systems rather than chips alone. It sits beside Synopsys and Cadence here as design software rather than silicon, and the AMD Ventures leg is what puts it on the map at all. Reviewed 2026-12-02 and nothing admissible was added. The obvious missing legs are `rivals` to Cadence and Synopsys, both on the map, but the only sources naming them are funding-story asides saying the 70-person company will compete with established chip-design software companies such as Cadence and Synopsys, which is the grade the map excludes; no customer, foundry or compute counterparty is named anywhere.",
    "confidence": "verified",
    "valuation_musd": 1500,
    "sources": [
@@ -7050,7 +7058,7 @@
    "layer": "neo",
    "kind": "company",
    "signal": "Google-backstopped landlord",
-   "role": "The landlord under several of the map's biggest compute commitments rather than a GPU operator: it develops and leases AI data-centre capacity, and the tenant installs the silicon. Signed a 15-year, 245 MW triple-net lease at its River Bend campus in West Feliciana Parish, Louisiana with Fluidstack on 2025-12-17, worth $7.0B over the base term and up to $17.7B with all three renewal options, under which Fluidstack runs compute for Anthropic - and Google provides a financial backstop of the lease payments and pass-through obligations for the whole 15-year base term, plus a second backstop behind the operations services agreement. That credit is what let Hut 8 price a $3.25B investment-grade bond (preliminary BBB- from S&P) against the build. A separate 15-year, 352 MW lease at the Beacon Point campus in Nueces County, Texas is worth $9.8B base and up to $25.1B with renewals; Hut 8's filings do not name that tenant and the FT reports it as NVIDIA, which has not confirmed it. Beacon Point is where Lambda's reported $35B Anthropic deal physically lands. Total contracted AI capacity 597 MW and roughly $16.8B of base-term contract value; its 10-K describes an Anthropic partnership that could reach 2,295 MW. A bitcoin miner before 2025.",
+   "role": "The landlord under several of the map's biggest compute commitments rather than a GPU operator: it develops and leases AI data-centre capacity, and the tenant installs the silicon. Signed a 15-year, 245 MW triple-net lease at its River Bend campus in West Feliciana Parish, Louisiana with Fluidstack on 2025-12-17, worth $7.0B over the base term and up to $17.7B with all three renewal options, under which Fluidstack runs compute for Anthropic - and Google provides a financial backstop of the lease payments and pass-through obligations for the whole 15-year base term, plus a second backstop behind the operations services agreement. That credit is what let Hut 8 price a $3.25B investment-grade bond (preliminary BBB- from S&P) against the build. A separate 15-year, 352 MW lease at the Beacon Point campus in Nueces County, Texas is worth $9.8B base and up to $25.1B with renewals; Hut 8's filings do not name that tenant and the FT reports it as NVIDIA, which has not confirmed it. Beacon Point is where Lambda's reported $35B Anthropic deal physically lands. Total contracted AI capacity 597 MW and roughly $16.8B of base-term contract value; its 10-K describes an Anthropic partnership that could reach 2,295 MW. A bitcoin miner before 2025. A THIRD lease signed on 2026-12-01 is its largest by term: 18 years and $7.2B of base-term contract value, inclusive of a 3.0% annual escalator, on about 200 MW of energised, interconnected utility capacity, with two ten-year renewal options that would take it to about $21.3B. The tenant is described only as a developer of frontier AI models, so no edge is drawn. It is Hut 8's first in-house AI build-out, self-performed by an affiliate and targeted for completion in the second quarter of 2027, funded at the project level with no equity issuance expected, and the agreement contemplates further AI deployments at other Hut 8 sites. Hut 8 puts average annual net operating income over the base term at about $400M and says cumulative base-term contract value across its AI leases rises about 26% to $35.4B, or about $89.1B including all renewal options, so the 597 MW and $16.8B above predate both 2026 leases.",
    "confidence": "verified",
    "valuation_musd": 6764,
    "ticker": "HUT",
@@ -7062,6 +7070,14 @@
      "as_of": "2026-12-01",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Hut 8 (company release, filed as exhibit 99.1 to a Form 8-K), Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out - about 200 MW, a 3.0% annual escalator, two ten-year renewal options to about $21.3B, tenant unnamed",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+     "as_of": "2026-12-01",
+     "backs": [
+      "role"
      ]
     }
    ],

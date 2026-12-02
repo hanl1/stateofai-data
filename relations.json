@@ -3562,9 +3562,9 @@
    "type": "rents",
    "from": "datapass-2026-10-12",
    "confidence": "verified",
-   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_ex9901.htm",
-   "as_of": "2025-11-20",
-   "title": "Cipher Digital 8-K, filed 2025-11-20 (names Fluidstack)"
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/barberlakeleaseamendmentpr.htm",
+   "as_of": "2026-09-24",
+   "title": "Cipher Digital 8-K exhibit 99.1 (report date 2026-09-24), Cipher Digital Expands Barber Lake Lease Term to 20 Years, Increasing Revenue to Over $9 Billion - an amendment to the existing Fluidstack lease plus a binding commitment with an unnamed leading AI lab to enter a further ten-year lease when the Fluidstack term ends, with data halls now delivered between Q4 2026 and Q1 2027"
   },
   {
    "source": "alphabet",
@@ -3572,9 +3572,9 @@
    "type": "commits_to",
    "from": "datapass-2026-10-12",
    "confidence": "verified",
-   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_ex9901.htm",
-   "as_of": "2025-11-20",
-   "title": "Cipher Digital 8-K, filed 2025-11-20 (names Alphabet)"
+   "url": "https://www.sec.gov/Archives/edgar/data/0001819989/000181998926000041/cifr-20260630.htm",
+   "as_of": "2026-06-30",
+   "title": "Cipher Digital Form 10-Q for the quarter ended 2026-06-30 - Cipher issued Google warrants over 24,178,576 shares at $0.01 as consideration for Google backstopping certain Fluidstack obligations, recorded a $544.5M asset at the warrants' initial fair value representing the value of Google's potential lease payments, and says the backstop becomes effective on rent commencement under the Fluidstack lease and is triggered only on a payment or insolvency default"
   },
   {
    "source": "coreweave",
@@ -6072,10 +6072,60 @@
    "type": "builds_on",
    "from": "datapass-2026-12-01",
    "confidence": "verified",
-   "url": "https://www.d-matrix.ai/announcements/squadrack/",
-   "title": "d-Matrix (company announcement), d-Matrix Announces SquadRack - d-Matrix \"in collaboration with AI infrastructure leaders Arista, Broadcom and Supermicro\" announced the rack-scale blueprint, which uses Broadcom PCIe switches to scale up within a node alongside Arista leaf Ethernet switches; the Squadron clusters announced at OCP Global Summit 2026 on 2026-10-16 carry the same three partners and are shipping to priority customers",
-   "as_of": "2025-10-14"
+   "url": "https://www.d-matrix.ai/announcements/squadron-compute-clusters/",
+   "title": "d-Matrix (company announcement), d-Matrix Announces Squadron Compute Clusters for AI Inference at Data Center Scale - the multi-rack systems unveiled in the CEO's OCP Global Summit keynote were \"developed with Arista, Broadcom and Supermicro\", are deployed in d-Matrix's Arizona data centre and are now shipping to priority customers, with Corsair servers and SquadRacks generally available. The search index prints the page as 2026-10-12 where an earlier read of it gave 2026-10-16, so the day wants confirming",
+   "as_of": "2026-10-12"
+  },
+  {
+   "source": "cerebras",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-12-02",
+   "confidence": "verified",
+   "url": "https://www.cerebras.ai/press-release/amd-and-cerebras-announce-industry-leading-ultra-low-latency-and-high-throughput-ai-inference",
+   "title": "Cerebras and AMD (joint company release), AMD and Cerebras Announce Industry-Leading Ultra-Low Latency and High-Throughput AI Inference - Cerebras will deploy AMD Helios rack-scale systems in its own data centres to run prefill alongside Cerebras wafer-scale decode, first available through Cerebras Cloud in H2 2026; Cerebras's Q2 2026 results release put the work in production in Q4 2026 and its blog of 2026-11-17 says disaggregated inference is now in production",
+   "as_of": "2026-07-23"
+  },
+  {
+   "source": "waymo",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-12-02",
+   "confidence": "verified",
+   "url": "https://waymo.com/blog/2026/12/waymoxamd/",
+   "title": "Waymo (company blog), Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale - a multiyear strategic partnership under which Waymo uses AMD embedded processors, including x86, in its onboard compute for perception, planning and real-time vehicle control, running Waymo's own software stack; Waymo's own compute post of August 2026 already named AMD among its compute partners",
+   "as_of": "2026-12-01"
+  },
+  {
+   "source": "bedrock",
+   "target": "writer",
+   "type": "builds_on",
+   "from": "datapass-2026-12-02",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/palmyra-vision-7b-writer-bedrock/",
+   "title": "AWS (what's new), Palmyra Vision 7B from Writer now available on Amazon Bedrock - the third Writer model in Bedrock after Palmyra X5 and X4, which AWS announced as fully managed serverless models in April 2025; the page carries a month but no day, so the as_of is the first of the month",
+   "as_of": "2026-03-01"
+  },
+  {
+   "source": "alibabacloud",
+   "target": "pixverse",
+   "type": "routes",
+   "from": "datapass-2026-12-02",
+   "confidence": "verified",
+   "url": "https://www.alibabacloud.com/help/en/model-studio/pixverse-v6-r2v",
+   "title": "Alibaba Cloud (Model Studio documentation), pixverse/pixverse-v6-r2v model info - Model Studio lists four PixVerse V6 video models (text-to-video, image-to-video, first-and-last-frame and reference-to-video) with PixVerse named as the inference service provider and a shared rate-limit quota, which is the third-party inference-stack reading of `routes` rather than `builds_on`. The page carries no date, so the as_of is the date read",
+   "as_of": "2026-12-02"
+  },
+  {
+   "source": "fieldai",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-02",
+   "confidence": "verified",
+   "url": "https://www.fieldai.com/news/fieldai-and-nvidia-omniverse-building-the-next-generation-of-industrial-ai",
+   "title": "FieldAI (company release), FieldAI and NVIDIA Omniverse: Building the Next Generation of Industrial AI - FieldAI deepens its use of NVIDIA Omniverse libraries and Omniverse NuRec to turn robot sensor data into digital twins that feed NVIDIA Isaac Sim and Isaac Lab, where its robot policies are trained and validated, with NVIDIA's Amit Goel quoted; its July 2024 Isaac Lab post says locomotion policies are trained in Isaac Sim",
+   "as_of": "2026-03-16"
   }
  ],
- "as_of": "2026-12-01"
+ "as_of": "2026-12-02"
 }
