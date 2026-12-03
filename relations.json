@@ -36,10 +36,10 @@
    "target": "openai",
    "type": "routes",
    "from": "industry-map",
-   "url": "https://cursor.com/data-use",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
    "confidence": "verified",
-   "title": "Cursor, Data Use & Privacy Overview (names OpenAI as a model provider)",
-   "as_of": "2026-09-03"
+   "title": "TechCrunch, OpenAI reverses Cursor cutoff after new deal with SpaceX (OpenAI models stay available in Grok Build, formerly Cursor, with expanded access to the Astra models)",
+   "as_of": "2026-12-02"
   },
   {
    "source": "cursor",
@@ -649,20 +649,20 @@
    "target": "asml",
    "type": "equipped_by",
    "from": "industry-map",
-   "url": "https://pr.tsmc.com/english/news/3274",
+   "url": "https://pr.tsmc.com/english/news/3355",
    "confidence": "verified",
-   "title": "TSMC, TSMC 2025 Supply Chain Management Forum Presents Awards to Outstanding Suppliers - ASML recognised for Excellent Contribution in Green Manufacturing and Excellent Production Support",
-   "as_of": "2025-11-28"
+   "title": "TSMC, TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers - ASML recognised for Excellent Technology and Production Support and Excellent Globalization Support",
+   "as_of": "2026-11-17"
   },
   {
    "source": "tsmc",
    "target": "amat",
    "type": "equipped_by",
    "from": "industry-map",
-   "url": "https://pr.tsmc.com/english/news/3274",
+   "url": "https://pr.tsmc.com/english/news/3355",
    "confidence": "verified",
-   "title": "TSMC, TSMC 2025 Supply Chain Management Forum Presents Awards to Outstanding Suppliers - Applied Materials recognised again, its 16th consecutive year among TSMC's awarded suppliers",
-   "as_of": "2025-11-28"
+   "title": "TSMC, TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers - Applied Materials recognised for Excellent Technology and Production Support",
+   "as_of": "2026-11-17"
   },
   {
    "source": "tsmc",
@@ -689,11 +689,10 @@
    "target": "tel",
    "type": "equipped_by",
    "from": "industry-map",
-   "url": "https://pr.tsmc.com/english/news/2995",
+   "url": "https://pr.tsmc.com/english/news/3355",
    "confidence": "verified",
-   "title": "TSMC, TSMC Presents 2022 Excellent Performance Award to Outstanding Suppliers (names Tokyo Electron)",
-   "as_of": "2023-01-18",
-   "checked": "2026-11-05"
+   "title": "TSMC, TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers - Tokyo Electron recognised for Excellent Production Support",
+   "as_of": "2026-11-17"
   },
   {
    "source": "samsung",
@@ -2058,9 +2057,9 @@
    "type": "rivals",
    "from": "expansion-2026-08",
    "confidence": "reported",
-   "url": "https://www.cnbc.com/2025/11/20/global-robotaxi-race-heats-up-between-us-and-chinese-rivals.html",
-   "title": "CNBC, Global robotaxi race heats up between U.S. and Chinese rivals",
-   "as_of": "2025-11-20"
+   "url": "https://www.bloomberg.com/news/articles/2026-10-02/china-robotaxis-face-losses-as-utilization-trails-waymo-bi-says",
+   "title": "Bloomberg, China Robotaxis Face Losses as Utilization Trails Waymo, BI Says (Bloomberg Intelligence on Pony AI and WeRide against Waymo's utilisation above 58%)",
+   "as_of": "2026-10-02"
   },
   {
    "source": "anthropic",
@@ -2961,16 +2960,20 @@
    "target": "tsmc",
    "type": "fabricated_by",
    "from": "datapass-2026-09-29",
-   "confidence": "reported",
-   "url": "https://www.datacenterdynamics.com/en/news/simaai-launches-mlsoc-modalix-a-multi-modal-platform-for-edge-ai/"
+   "confidence": "verified",
+   "url": "https://sima.ai/press-release/sima-ai-expands-one-platform-for-edge-ai-with-mlsoc-modalix/",
+   "title": "SiMa.ai press release, SiMa.ai Expands ONE Platform for Edge AI with MLSoC Modalix (Modalix manufactured on TSMC's N6 process technology)",
+   "as_of": "2024-09-09"
   },
   {
    "source": "sima",
    "target": "arm",
    "type": "builds_on",
    "from": "datapass-2026-09-29",
-   "confidence": "reported",
-   "url": "https://www.datacenterdynamics.com/en/news/simaai-launches-mlsoc-modalix-a-multi-modal-platform-for-edge-ai/"
+   "confidence": "verified",
+   "url": "https://sima.ai/press-release/sima-ai-expands-one-platform-for-edge-ai-with-mlsoc-modalix/",
+   "title": "SiMa.ai press release, SiMa.ai Expands ONE Platform for Edge AI with MLSoC Modalix (application complex of eight Arm Cortex-A65 dual-threaded CPUs)",
+   "as_of": "2024-09-09"
   },
   {
    "source": "gimlet",
@@ -4064,9 +4067,9 @@
    "type": "builds_on",
    "from": "integrity-2026-10-26",
    "confidence": "verified",
-   "url": "https://www.sensetime.com/en/news/51170268/",
-   "as_of": "2025-11-20",
-   "title": "SenseTime, SenseCore Ranks First Among China's AI Native Cloud Vendors (full adaptation with the Ascend 384 super node)"
+   "url": "https://www.sensetime.com/en/news/51170581",
+   "as_of": "2026-03-24",
+   "title": "SenseTime (company release), SenseTime Group Reports Record High Revenue of Over RMB 5 billion in 2025 (SenseCore took the lead in completing full adaptation to the Ascend 384 super-node)"
   },
   {
    "source": "saronic",
@@ -6125,6 +6128,26 @@
    "url": "https://www.fieldai.com/news/fieldai-and-nvidia-omniverse-building-the-next-generation-of-industrial-ai",
    "title": "FieldAI (company release), FieldAI and NVIDIA Omniverse: Building the Next Generation of Industrial AI - FieldAI deepens its use of NVIDIA Omniverse libraries and Omniverse NuRec to turn robot sensor data into digital twins that feed NVIDIA Isaac Sim and Isaac Lab, where its robot policies are trained and validated, with NVIDIA's Amit Goel quoted; its July 2024 Isaac Lab post says locomotion policies are trained in Isaac Sim",
    "as_of": "2026-03-16"
+  },
+  {
+   "source": "sima",
+   "target": "micron",
+   "type": "memory_from",
+   "from": "datapass-2026-12-03",
+   "confidence": "verified",
+   "url": "https://sima.ai/press-release/sima-ai-strategic-investment-from-micron-to-scale-physical-ai/",
+   "title": "SiMa.ai press release, SiMa.ai Secures Strategic Investment from Micron to Scale High-Performance, Power-Efficient Physical AI (SiMa.ai has integrated Micron LPDDR5X memory into the Modalix MLSoC platform)",
+   "as_of": "2026-04-08"
+  },
+  {
+   "source": "samsung",
+   "target": "amat",
+   "type": "equipped_by",
+   "from": "datapass-2026-12-03",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000044/amat-20241027.htm",
+   "title": "Applied Materials 10-K FY2024 (customers at 10% or more of net revenue: Samsung Electronics 12%, TSMC 11%)",
+   "as_of": "2024-12-13"
   }
  ],
  "as_of": "2026-12-02"
