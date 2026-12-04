@@ -508,7 +508,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/PLTR/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -530,7 +530,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "palantir.com",
    "region": "us"
   },
@@ -1152,18 +1152,18 @@
    "signal": "robots · 688836",
    "role": "Chinese humanoid and quadruped maker; aggressive price leadership. First listed humanoid robot maker - STAR debut Aug 19, 2026, +460% day one. Its H2 Plus is the first humanoid reference design built on NVIDIA Isaac GR00T, pairing the H2 body with NVIDIA's Jetson T5000 Thor module for onboard compute and Sharpa's five-finger hands; NVIDIA announced the platform with Unitree on 2026-06-01, the same day Unitree was approved to list in Shanghai, said anyone would be able to buy it from October, and named Stanford among the research buyers.",
    "confidence": "verified",
-   "valuation_musd": 45244,
+   "valuation_musd": 43068,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/688836.SS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "unitree.com",
    "region": "cn",
    "ticker": "688836.SS",
@@ -1752,7 +1752,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/ANT/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -1910,7 +1910,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "anthropic.com",
    "region": "us",
    "ticker": "ANT",
@@ -2454,20 +2454,20 @@
    "signal": "Hunyuan · CN",
    "role": "Hunyuan models plus cloud distribution across WeChat ecosystem. The reported $7B five-year agreement with ORACLE for access to roughly 100,000 advanced AI chips in Oracle's Southeast Asian data centres, signed around 2026-10-01 and its largest overseas compute deal, was ABANDONED: the FT reported on 2026-11-04 that Oracle scrapped it after US officials raised concerns directly with the company, with Guangdong officials separately pressing Tencent to buy domestic silicon. Neither party nor the White House commented and Reuters could not verify the report, so the edge the map drew off the original FT-relayed report has been retired on an FT-relayed report of its cancellation. The route it represented, leasing NVIDIA parts offshore that cannot be sold into China directly, is now closed to it in that form, and NVIDIA is separately reported to be telling cloud partners to sell most of their capacity outside China.",
    "confidence": "verified",
-   "valuation_musd": 392909,
+   "valuation_musd": 384417,
    "ticker": "0700.HK",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/0700.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "tencent.com",
    "region": "cn"
   },
@@ -2480,14 +2480,14 @@
    "signal": "Qwen · CN",
    "role": "E-commerce and cloud giant; its Qwen models are the most-used open-weight family globally, under Apache-style licensing. Won the Apple distribution slot in China: Apple said in a statement on 2026-10-31 that the first batch of Apple Intelligence features will reach Chinese iPhone users with iOS 27.3 in December, after a developer beta from 2026-11-04, with Qwen reachable through Siri for text generation, image creation and photo or document analysis. About 18 features ship, including writing tools, live call and message translation and visual intelligence; the next-generation Siri that Apple launched in September is excluded from this first release. China's Cyberspace Administration licensed Apple's AI services in July 2026 alongside six other smartphone AI services, and Baidu is reported to be building Apple Intelligence features for the same market. No edge is drawn here: Apple has no node on this map, and the deployment is not live until December in any case.",
    "confidence": "verified",
-   "valuation_musd": 217056,
+   "valuation_musd": 217081,
    "ticker": "BABA",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/BABA/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -2501,7 +2501,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "alibaba.com",
    "region": "cn"
   },
@@ -2514,20 +2514,20 @@
    "signal": "HK listed · CN",
    "role": "GLM models under MIT license. Listed in Hong Kong Jan 2026. Raised ~$5B in September 2026 - ~$2B placing 21.97M new shares at HK$714 plus RMB20.14B of zero-coupon convertibles due 2027 - two months after a $4B placement. It is the clearest case of a Chinese lab off NVIDIA silicon: Zhipu said in January 2026 that its open-source GLM-Image was the first state-of-the-art multimodal model to complete training on Huawei Ascend chips, on Atlas 800T A2 servers with MindSpore. GLM-5 is reported to have been trained the same way, but Zhipu has not stated its training hardware and Reuters described the domestic chips as used for inference, so only the GLM-Image run is party-stated. Zhipu also supports GLM-5 on Moore Threads, Cambricon, Kunlun Chip, MetaX, Enflame and Hygon parts, which is catalogue support rather than a supplier relationship.",
    "confidence": "verified",
-   "valuation_musd": 21973,
+   "valuation_musd": 22571,
    "ticker": "2513.HK",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/2513.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "z.ai",
    "region": "cn"
   },
@@ -2588,20 +2588,20 @@
    "signal": "ERNIE · CN",
    "role": "ERNIE models plus Kunlun in-house AI chips.",
    "confidence": "verified",
-   "valuation_musd": 22312,
+   "valuation_musd": 21462,
    "ticker": "9888.HK",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/9888.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "baidu.com",
    "region": "cn"
   },
@@ -2614,14 +2614,14 @@
    "signal": "HK listed · CN",
    "role": "Consumer-facing multimodal models; HK listed alongside Zhipu. On 2026-10-23 MiniMax said it had completed the technology export registration with China's commerce ministry covering the open-source release and overseas licensing of certain models, making it one of the first two companies through the regime that China's commerce and science ministries opened for comment on 2026-10-16 as a draft catalogue of 23 AI technologies, comments running to 2026-11-15. Reporting says API access and SaaS offerings fall outside the regulated scope and that open-source releases may get accelerated automatic licensing, so the registration reads as a clearance to ship rather than a restriction.",
    "confidence": "verified",
-   "valuation_musd": 5912,
+   "valuation_musd": 6929,
    "ticker": "0100.HK",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/0100.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -2635,7 +2635,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "minimax.io",
    "region": "cn"
   },
@@ -2768,20 +2768,20 @@
    "signal": "public",
    "role": "Cloud data warehouse pushing into model serving and agents: Cortex AI runs frontier models against governed enterprise data, and Snowflake Intelligence (rebranded CoWork, with Cortex Code as CoCo) is the agent surface on top. It has bought its way to model access with two matching $200M multi-year partnerships, OPENAI on 2026-02-02 and ANTHROPIC, each making the lab's models available natively inside Cortex AI across all three major clouds; OpenAI's frontier models are generally available there and GPT-6 Astra is in private preview, while Claude powers Cortex Code and Snowflake Intelligence and Snowflake is one of six launch partners in Anthropic's Claude Marketplace. Cortex also serves Google, Meta, Mistral, DeepSeek and AI21 models alongside Snowflake's own Arctic family, which makes it a model-agnostic gateway rather than any one lab's channel.",
    "confidence": "verified",
-   "valuation_musd": 100068,
+   "valuation_musd": 100058,
    "ticker": "SNOW",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/SNOW/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "snowflake.com",
    "region": "us"
   },
@@ -3017,13 +3017,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/CBRS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "cerebras.ai",
    "region": "us"
   },
@@ -3368,13 +3368,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/MSFT/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "microsoft.com",
    "region": "us"
   },
@@ -3394,13 +3394,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/GOOGL/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "google.com",
    "region": "us"
   },
@@ -3420,13 +3420,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AMZN/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "amazon.com",
    "region": "us"
   },
@@ -3446,7 +3446,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/META/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -3468,7 +3468,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "meta.com",
    "region": "us"
   },
@@ -3481,20 +3481,20 @@
    "signal": "OCI",
    "role": "OCI became a major AI compute host on the back of huge OpenAI commitments. It walked away from the reported $7B five-year deal with TENCENT (signed around 2026-10-01) to lease roughly 100,000 advanced AI chips across Oracle data centres in Southeast Asia: the FT reported on 2026-11-04 that Oracle scrapped it after US officials raised their concerns with the company directly, two days after Oracle's own $20B stock and bond sale. Oracle, Tencent and the White House all declined to comment and Reuters could not verify the report. Against a backlog Oracle puts at about $664B the lost contract is small, and the edge has been retired. Went multi-silicon at Oracle AI World on 2026-10-27, signing chip deals that reduce its reliance on NVIDIA without dropping it: it becomes the first hyperscaler outside Google to offer GOOGLE's TPUs, from 2027 and expanding over several years, with CEREBRAS inference on OCI planned for calendar 2027 and SAMBANOVA's SN50 inference parts to be deployed on no stated date. NVIDIA Vera Rubin NVL72 systems and Vera CPUs reached general availability on OCI at the same event, with a multi-gigawatt expansion planned, and Intel Diamond Rapids is slated for future X14 shapes. Oracle would not say how many TPUs it starts with, and none of the three new suppliers is drawn as an edge yet: this map waits for a chip deployment to land rather than drawing the announcement, the same rule that holds Microsoft's own Maia edge until 2027.",
    "confidence": "verified",
-   "valuation_musd": 335715,
+   "valuation_musd": 335746,
    "ticker": "ORCL",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/ORCL/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "oracle.com",
    "region": "us"
   },
@@ -3514,7 +3514,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/CRWV/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -3528,7 +3528,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "coreweave.com",
    "region": "us"
   },
@@ -3548,7 +3548,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/NBIS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -3562,7 +3562,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "nebius.com",
    "region": "eu"
   },
@@ -3854,20 +3854,20 @@
    "signal": "watsonx",
    "role": "Enterprise hybrid AI platform. Mistral has been a watsonx model partner since a strategic agreement announced 2024-05-21, and Mistral's own Mistral 3 release names IBM watsonx among the platforms carrying Mistral Large 3 at launch; IBM's catalogue serves mistral-large-2512 pay-as-you-go and on demand from Dallas, Frankfurt, Sydney and Toronto.",
    "confidence": "verified",
-   "valuation_musd": 259776,
+   "valuation_musd": 259596,
    "ticker": "IBM",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/IBM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "ibm.com",
    "region": "us"
   },
@@ -3887,7 +3887,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/NVDA/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -3909,7 +3909,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "nvidia.com",
    "region": "us"
   },
@@ -3929,13 +3929,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AVGO/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "broadcom.com",
    "region": "us"
   },
@@ -3955,13 +3955,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AMD/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "amd.com",
    "region": "us"
   },
@@ -3981,7 +3981,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/QCOM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -3995,7 +3995,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "qualcomm.com",
    "region": "us"
   },
@@ -4015,13 +4015,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/ARM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "arm.com",
    "region": "eu"
   },
@@ -4041,13 +4041,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/INTC/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "intel.com",
    "region": "us"
   },
@@ -4067,13 +4067,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/MRVL/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "marvell.com",
    "region": "us"
   },
@@ -4086,20 +4086,20 @@
    "signal": "CN accelerator",
    "role": "Chinese AI accelerator maker; a domestic NVIDIA substitute.",
    "confidence": "verified",
-   "valuation_musd": 97812,
+   "valuation_musd": 95485,
    "ticker": "688256.SS",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/688256.SS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "cambricon.com",
    "region": "cn"
   },
@@ -4119,13 +4119,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/ALAB/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "asteralabs.com",
    "region": "us"
   },
@@ -4138,18 +4138,18 @@
    "signal": "CN GPU · 6082",
    "role": "Chinese GPU designer building around export controls. Listed in Hong Kong 2026-01-02 as the city's first GPU stock and the first new listing of the year - HK$5.58B ($717M) raised at HK$19.60, closed day one +76%. It has tapped the market twice since: HK$7B at HK$46.20 in July, then a second placement announced 2026-10-08 of 130 million new H shares at HK$31.08 raising about HK$4.04B (~$515M) - a 9.8% discount to the previous close, with the proceeds going mostly to supply-chain procurement and commercialising next-generation products. The shares fell about 12% on the news and have retreated steadily from a HK$70.75 peak. The map carried it as a private company for eight months; its value now follows the market price.",
    "confidence": "verified",
-   "valuation_musd": 6584,
+   "valuation_musd": 6148,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/6082.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "www.birentech.com",
    "region": "cn",
    "ticker": "6082.HK",
@@ -4351,14 +4351,14 @@
    "signal": "leading-edge foundry",
    "role": "Manufactures nearly every leading AI chip. 2026 capex raised to $52-56B. Signed a $2B, five-year agreement with GLOBALFOUNDRIES announced 2026-10-08 to have silicon interposers made at GF's Malta, New York fab for its CoWoS packaging ecosystem, ramping in H1 2028 - an outsourcing of the packaging substrate that has been the bottleneck on accelerator supply, and its first US source for it. Its board resolved on 2026-11-10 (Form 6-K) to approve up to $500M to buy Anthropic common shares at the IPO price, as part of Anthropic's $26B concurrent private placement, and up to $500M to buy OpenAI Group PBC preferred stock; the filing does not say which OpenAI round, and both are ceilings rather than completed purchases, so only the Anthropic leg - which Anthropic itself says is agreed - is drawn.",
    "confidence": "verified",
-   "valuation_musd": 1948765,
+   "valuation_musd": 1950373,
    "ticker": "TSM",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/TSM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -4372,7 +4372,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "tsmc.com",
    "region": "apac"
   },
@@ -4392,13 +4392,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/ASML/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "asml.com",
    "region": "eu"
   },
@@ -4411,20 +4411,20 @@
    "signal": "memory + foundry",
    "role": "HBM memory and foundry; TSMC's only credible leading-edge rival.",
    "confidence": "verified",
-   "valuation_musd": 992838,
+   "valuation_musd": 929931,
    "ticker": "005930.KS",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/005930.KS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "samsung.com",
    "region": "apac"
   },
@@ -4444,13 +4444,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/MU/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "micron.com",
    "region": "us"
   },
@@ -4470,7 +4470,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AMAT/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -4484,7 +4484,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "appliedmaterials.com",
    "region": "us"
   },
@@ -4497,14 +4497,14 @@
    "signal": "HBM leader",
    "role": "Leading HBM supplier to NVIDIA; the memory bottleneck's main beneficiary. SK Hynix said in early October 2026 that Solidigm, its US NAND and enterprise SSD subsidiary, is reviewing options to strengthen its competitiveness but that no listing plan is confirmed, after Reuters reported the unit had held underwriting pitch meetings for a 2027 US IPO at up to $150B. Minority shareholders are now organising against the idea: the activist platform Act asked SK Hynix to reconsider and is preparing to ask the Korea Exchange whether its duplicate-listing guidelines can reach a subsidiary listed overseas, arguing that a separate Solidigm listing would disperse to outside investors the growth value existing holders should enjoy and would deepen the parent-company discount. The listing moved a step closer on 2026-10-07: Bloomberg reported Solidigm had picked Goldman Sachs and Morgan Stanley to lead an offering that could raise about $10B as soon as 2027, with JPMorgan, Citigroup and UBS in the syndicate and a valuation of as much as $100B, and that it was working with the two leads on a pre-IPO round first. That ended on 2026-10-23: SK Hynix announced that Solidigm will DISCONTINUE the review of both the pre-IPO round and the potential US listing, citing capital-market conditions and share-price trends, and said the decision reflects no change in Solidigm's growth prospects or investment needs. It is a halt of the review rather than a formal cancellation, and the company says it will keep weighing timing and financing options for the US fab the money was meant for. Nothing was ever filed, so there is nothing to unwind; the SK Hynix share price reversed an 8% fall in US trading on 2026-10-22 to close 4.42% higher in Seoul on the news, which is the clearest read that holders wanted the subsidiary kept inside the parent. Seoul's duplicate-listing debate ran alongside the decision, but SK Hynix's own statement cites only markets and the share price.",
    "confidence": "verified",
-   "valuation_musd": 715154,
+   "valuation_musd": 668322,
    "ticker": "000660.KS",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/000660.KS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -4518,7 +4518,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "skhynix.com",
    "region": "apac"
   },
@@ -4538,7 +4538,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/LRCX/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -4552,7 +4552,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "lamresearch.com",
    "region": "us"
   },
@@ -4572,13 +4572,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/KLAC/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "kla.com",
    "region": "us"
   },
@@ -4598,13 +4598,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/SNPS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "synopsys.com",
    "region": "us"
   },
@@ -4624,13 +4624,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/CDNS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "cadence.com",
    "region": "us"
   },
@@ -4643,20 +4643,20 @@
    "signal": "equipment",
    "role": "Japanese equipment maker; coater/developer near-monopoly.",
    "confidence": "verified",
-   "valuation_musd": 129033,
+   "valuation_musd": 119965,
    "ticker": "8035.T",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/8035.T/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "www.tel.com",
    "region": "apac"
   },
@@ -4669,20 +4669,20 @@
    "signal": "CN foundry",
    "role": "China's leading foundry, working around EUV restrictions.",
    "confidence": "verified",
-   "valuation_musd": 58207,
+   "valuation_musd": 55585,
    "ticker": "0981.HK",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/0981.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "www.smics.com",
    "region": "cn"
   },
@@ -4702,13 +4702,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/GFS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "gf.com",
    "region": "us"
   },
@@ -4721,20 +4721,20 @@
    "signal": "CN equipment",
    "role": "China's largest domestic semiconductor equipment maker.",
    "confidence": "verified",
-   "valuation_musd": 60007,
+   "valuation_musd": 60008,
    "ticker": "002371.SZ",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/002371.SZ/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "naura.com",
    "region": "cn"
   },
@@ -4754,13 +4754,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AMKR/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "amkor.com",
    "region": "us"
   },
@@ -4833,20 +4833,20 @@
    "signal": "Workers AI",
    "role": "Edge network turned AI inference host: Workers AI serves more than 50 models from the CDN edge in 200-plus cities on serverless pricing behind an OpenAI-compatible API, fed by the REPLICATE acquisition, and AI Gateway is converging with it into a single control plane that also proxies calls to third-party providers including Anthropic. Its closest model tie is OPENAI: Cloudflare was a day-0 launch partner for the gpt-oss open-weight models on Workers AI in August 2025, and the Agent Cloud expansion of 2026-04-13 lets developers pick OpenAI and open-source models from one catalogue with a one-line provider switch, with OpenAI quoted on agents powered by GPT-5.4 and Codex. Two further OpenAI threads are commercial rather than structural: a research pilot from 2026-07-08 feeding Cloudflare network signals such as content freshness into OpenAI's crawling and indexing, which covered about 1% of the network and surfaced hundreds of millions of new pages, and an early-access vulnerability discovery and remediation service built on OpenAI Daybreak models announced 2026-09-03.",
    "confidence": "verified",
-   "valuation_musd": 133917,
+   "valuation_musd": 133913,
    "ticker": "NET",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/NET/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "cloudflare.com",
    "region": "us"
   },
@@ -4859,18 +4859,18 @@
    "signal": "design AI",
    "role": "Collaborative design platform layering AI generation across its editor; IPO July 2025.",
    "confidence": "verified",
-   "valuation_musd": 9556,
+   "valuation_musd": 9566,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/FIG/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "FIG",
    "valuation_live": true,
    "domain": "figma.com",
@@ -4885,18 +4885,18 @@
    "signal": "SenseNova · CN",
    "role": "CN computer-vision incumbent pivoted to SenseNova LLMs and SenseCore AI cloud. Its compute runs on domestic silicon: SenseTime announced a strategic cooperation agreement with CAMBRICON on 2025-10-15 covering joint hardware-software optimisation and deep adaptation of Cambricon's cloud inference parts, and its own later releases say the SenseNova Seko series and the LightX2V inference framework behind Seko 2.0 have completed adaptation to Cambricon chips, alongside the Ascend leg already drawn. Its annual results list Hygon, MetaX and Biren in the same clusters, and Biren and Moore Threads appear as participants in its WAIC large-model forum, but no SenseTime page states an adaptation with either, so neither is drawn.",
    "confidence": "verified",
-   "valuation_musd": 5561,
+   "valuation_musd": 5426,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/0020.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "0020.HK",
    "valuation_live": true,
    "domain": "sensetime.com",
@@ -4911,18 +4911,18 @@
    "signal": "Spark · CN",
    "role": "China's speech-AI incumbent; Spark LLMs trained exclusively on Huawei Ascend after US entity-listing.",
    "confidence": "verified",
-   "valuation_musd": 13273,
+   "valuation_musd": 13128,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/002230.SZ/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "002230.SZ",
    "valuation_live": true,
    "domain": "iflytek.com",
@@ -4942,7 +4942,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/TEM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -4956,7 +4956,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "TEM",
    "valuation_live": true,
    "domain": "tempus.com",
@@ -4971,18 +4971,18 @@
    "signal": "auto AI · CN",
    "role": "China's leading automotive AI chipmaker (Journey series); 20+ OEM partners.",
    "confidence": "verified",
-   "valuation_musd": 6181,
+   "valuation_musd": 6221,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/9660.HK/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "9660.HK",
    "valuation_live": true,
    "domain": "horizon.auto",
@@ -5250,7 +5250,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/PONY/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -5272,7 +5272,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "ticker": "PONY",
    "valuation_live": true,
    "domain": "pony.ai",
@@ -5583,7 +5583,7 @@
    "signal": "GPU · 688795",
    "role": "Chinese GPU designer - 'China's NVIDIA'; first domestic GPU stock, STAR-listed Dec 2025; H1 2026 revenue +147%. No foundry edge is drawn: a company database and a startup profile name SMIC as the fabricator, and early coverage assumed it had no alternative after the US entity listing, but neither company states it and SCMP reported that Moore Threads declined to say which foundry built its latest cards.",
    "confidence": "verified",
-   "valuation_musd": 21060,
+   "valuation_musd": 19241,
    "region": "cn",
    "domain": "mthreads.com",
    "ticker": "688795.SS",
@@ -5592,13 +5592,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/688795.SS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   {
    "id": "enflame",
@@ -5609,18 +5609,18 @@
    "signal": "GPGPU · 688801",
    "role": "Shanghai GPGPU designer for AI training and inference, pitched as a domestic NVIDIA alternative; last of China's 'four little dragons' of AI silicon to list. STAR debut Sep 11, 2026 at CNY142.18 after a CNY6.12B ($912M) IPO, opened +188%. Tencent is both its largest shareholder (17.95% post-IPO) and was 83.79% of 2025 revenue.",
    "confidence": "verified",
-   "valuation_musd": 29438,
+   "valuation_musd": 26824,
    "sources": [
     {
      "title": "Market capitalisation, Tencent quote service (refreshed every weekday; Yahoo does not list it yet)",
      "url": "https://gu.qq.com/sh688801",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "www.enflame-tech.com",
    "region": "cn",
    "ticker": "688801.SS",
@@ -5940,7 +5940,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/SPCX/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -5986,7 +5986,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "spacex.com",
    "region": "us"
   },
@@ -6392,13 +6392,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AKAM/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "akamai.com",
    "region": "us"
   },
@@ -7091,7 +7091,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/HUT/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -7105,7 +7105,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "hut8.com",
    "region": "us"
   },
@@ -7125,7 +7125,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/BRUN/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -7139,7 +7139,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "boostrun.com",
    "region": "us"
   },
@@ -7287,13 +7287,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/WULF/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "terawulf.com",
    "region": "us"
   },
@@ -7313,13 +7313,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/IREN/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "iren.com",
    "region": "apac"
   },
@@ -7339,13 +7339,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/APLD/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "applieddigital.com",
    "region": "us"
   },
@@ -7365,13 +7365,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/CIFR/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "cipherdigital.com",
    "region": "us"
   },
@@ -7389,13 +7389,13 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/CORZ/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "corescientific.com",
    "region": "us",
    "ticker": "CORZ",
@@ -7417,7 +7417,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/HIVE/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -7439,7 +7439,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "hivedigitaltech.com",
    "region": "other"
   },
@@ -7604,18 +7604,18 @@
    "signal": "DRAM · 688825",
    "role": "ChangXin Memory Technologies, the Hefei DRAM maker that is China's only memory supplier at scale and now the world's fourth, behind SAMSUNG, SK HYNIX and MICRON. Counterpoint puts it at 8% of DRAM revenue in Q1 2026 against 3% a year earlier, and by Q2 2026 it sat about a point behind Micron - the first time in twelve years that the gap between the third and fourth DRAM makers was that narrow. It listed on Shanghai's STAR Market on 2026-07-27 at CNY8.66 a share, raising CNY57.9B (about $8.5B) in the largest STAR offering to date, and closed its first day up 466%, briefly the most valuable mainland-listed company. Its scale matters to this map for two reasons: it is the domestic answer to the memory bottleneck that constrains Chinese AI accelerators, having shipped HBM3 samples to customers including HUAWEI with volume production targeted for the end of 2026 (trade reports, contested - Tom's Hardware says the Ascend 950 series uses Huawei's own HiBL and HiZQ memory instead, so no memory_from edge is drawn yet); and its listing alone moved the incumbents, with US and Korean memory stocks selling off in mid-October 2026 on the arrival of a lower-cost fourth supplier. It trails the big three by at least two generations on advanced memory - chasing HBM3 while they compete on HBM4E - and plans to lift monthly wafer output from 320,000 to 420,000 by 2027. The mark is a HAND SEED read off CNBC's dated quote (CNY3.46T / $520B, 2026-10-13) because this sandbox cannot reach a quote endpoint; the weekday ticker cron owns it from here.",
    "confidence": "verified",
-   "valuation_musd": 398539,
+   "valuation_musd": 400680,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/688825.SS/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "www.cxmt.com",
    "region": "cn",
    "ticker": "688825.SS",
@@ -7919,7 +7919,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/LITE/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -7957,7 +7957,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "lumentum.com",
    "region": "us"
   },
@@ -7970,14 +7970,14 @@
    "signal": "AI optics",
    "role": "Lasers, optical transceivers and compound-semiconductor materials; the other half of the AI optical supply chain beside Lumentum. Data Center and Communications was about 79% of a recent quarter's revenue, with that segment at roughly $1.62B and up about 59% year on year, against $1.81B of total fiscal Q3 2026 revenue. NVIDIA put $2B into it on 2026-03-02, half of a $4B photonics investment split evenly with Lumentum, each leg paired with a multi-year strategic agreement carrying a multibillion-dollar NVIDIA purchase commitment and non-exclusive future capacity access rights; NVIDIA stated no figure for the purchase commitment, so only the equity leg is drawn, and Coherent said it would use the money to build out its domestic manufacturing footprint. Added to the map on 2026-11-03 off the Marvell/Lumentum deal, which repriced the layer: Northland upgraded Coherent to Outperform on 2026-11-02 on the value of scarce AI optics. With fiscal Q1 2027 results on 2026-11-04 it disclosed a PhotonLink agreement worth about $20B over five years with a major AI customer it did not name, expects more than $100M of PhotonLink revenue in the March quarter with the ramp in early calendar 2028, and reported record quarterly revenue of $2.37B, up about 50% year on year; the shares still fell about 16% the next day in a broad AI-hardware selloff. The customer is unnamed, so the deal draws no edge. The mark is the market cap and belongs to the ticker feed, which took the field over on 2026-11-04 and replaced the hand seed the 2026-11-03 pass had read off a quote page.",
    "confidence": "verified",
-   "valuation_musd": 53203,
+   "valuation_musd": 53187,
    "ticker": "COHR",
    "valuation_live": true,
    "sources": [
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/COHR/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -8007,7 +8007,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "coherent.com",
    "region": "us"
   },
@@ -8059,7 +8059,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/AGLT/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -8097,7 +8097,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "agilityrobotics.com",
    "region": "us"
   },
@@ -8117,7 +8117,7 @@
     {
      "title": "Market capitalisation, Yahoo Finance (refreshed every weekday)",
      "url": "https://finance.yahoo.com/quote/PENG/",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
@@ -8139,7 +8139,7 @@
      ]
     }
    ],
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "domain": "penguinsolutions.com",
    "region": "us"
   },
@@ -8410,5 +8410,5 @@
    "region": "us"
   }
  ],
- "verified_at": "2026-12-03"
+ "verified_at": "2026-12-04"
 }
