@@ -1013,7 +1013,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "$100M ARR",
-   "role": "Privacy-first AI with VVV token; routes by privacy tier including TEE-backed confidential inference.",
+   "role": "Privacy-first AI with VVV token; routes by privacy tier including TEE-backed confidential inference. Serves a catalogue of several hundred mostly open-weight models, including uncensored variants it fine-tunes itself, and is also a listed provider on OpenRouter, which carries it with zero data retention and no training on prompts.",
    "confidence": "reported",
    "valuation_musd": 1000,
    "sources": [
@@ -1441,28 +1441,37 @@
    "layer": "agent",
    "kind": "company",
    "signal": "Devin",
-   "role": "Autonomous software engineering agent; absorbed Windsurf.",
+   "role": "Autonomous software engineering agent; absorbed Windsurf. Raised over $3B at a $78B valuation on 2026-12-03, its third round of the year and triple the $26B of May, led by existing backers Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Its own post puts the revenue run-rate at over $1.4B, up from nearly $900M at the September round, with Devin Bots its fastest-growing product and about 20% of Devin sessions now security work alongside Devin Security 2.0.",
    "confidence": "verified",
-   "valuation_musd": 48000,
+   "valuation_musd": 78000,
    "sources": [
     {
-     "title": "Cognition (company blog), Cognition has raised over $2B at a $48B valuation",
-     "url": "https://cognition.com/blog/series-e",
-     "as_of": "2026-09-08",
+     "title": "Cognition (company blog), Cognition at $78B: Building and Securing the World's Software - raised over $3B at a $78B valuation led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir",
+     "url": "https://cognition.com/blog/cognition-at-78b",
+     "as_of": "2026-12-03",
+     "backs": [
+      "valuation",
+      "role"
+     ]
+    },
+    {
+     "title": "Bloomberg, AI Coding Startup Cognition Valued at $78 Billion in New Round",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
+     "as_of": "2026-12-03",
      "backs": [
       "valuation"
      ]
     },
     {
-     "title": "Cognition, $2B Series E at $48B post led by a16z, Accel, Founders Fund, General Catalyst and Avenir; $900M ARR (company blog via TechCrunch)",
-     "url": "https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling-investors-believe-ai-coding-is-far-from-a-winner-take-all-market/",
-     "as_of": "2026-09-08",
+     "title": "Reuters (via The Star), AI startup Cognition valued at $78 billion in $3 billion funding round (Cognition said)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round",
+     "as_of": "2026-12-04",
      "backs": [
       "valuation"
      ]
     }
    ],
-   "as_of": "2026-09-08",
+   "as_of": "2026-12-03",
    "domain": "cognition.ai",
    "region": "us"
   },
@@ -3311,7 +3320,7 @@
    "layer": "infer",
    "kind": "company",
    "signal": "5T tok/wk",
-   "role": "Low-cost widest open catalog; NVIDIA and Samsung backed.",
+   "role": "Low-cost inference cloud with one of the widest open catalogues, about 190 models behind an OpenAI-compatible API at a reported five trillion tokens a week. Owns and operates its GPU fleet across eight US data centres rather than reselling, and sells DeepCluster, dedicated NVIDIA Blackwell B300 clusters of 256 to 5,000 GPUs on three to five year terms that it procures, deploys and runs while the customer owns the hardware. The $107M Series B of 2026-05-04 was co-led by 500 Global and Georges Harik with NVIDIA, Samsung Next, Supermicro, Felicis, A.Capital, Crescent Cove, Peak6 and Upper90 in, and disclosed NO valuation: the $1B carried here is an estimate and stays unsourced until a party states a figure.",
    "confidence": "unsourced",
    "valuation_musd": 1000,
    "sources": [
@@ -3781,7 +3790,7 @@
    "layer": "cloud",
    "kind": "company",
    "signal": "spot GPUs",
-   "role": "On-demand and spot GPUs, per-second billing, no egress fees.",
+   "role": "On-demand and spot GPUs, per-second billing, no egress fees, split between a managed Secure Cloud and a Community Cloud that resells partners' capacity. Its own documentation lists 25-plus NVIDIA cards alongside the AMD Instinct MI300X, making it one of the few neoclouds to carry both vendors; its marketing pages disagree about whether the MI350X and MI355X are offered, so only the MI300X is treated as current here.",
    "confidence": "verified",
    "valuation_musd": 1000,
    "sources": [
@@ -5309,7 +5318,7 @@
    "layer": "cloud",
    "kind": "company",
    "signal": "$165M ARR",
-   "role": "Finnish full-stack AI cloud - founded 2020 as DataCrunch, renamed Verda in late 2025 - that owns its own data centres in Finland, runs them on renewable power and sells GPU capacity plus the software platform on top. An NVIDIA Preferred Partner and one of the first to deploy Vera Rubin NVL72 at scale, with earliest deployments in H2 2026 across Europe, the US and APAC and capacity above 100,000 GPUs planned through 2027; says it will have more than 250 MW in operation in 2027, from a base live in Finland today. Reached a $165M annualised revenue run rate in July 2026 and has raised more than $450M in total. The Series B post-money is not disclosed beyond \"more than $1B\", so the mark here is that floor rather than a stated figure.",
+   "role": "Finnish full-stack AI cloud - founded 2020 as DataCrunch, renamed Verda in late 2025 - that owns its own data centres in Finland, runs them on renewable power and sells GPU capacity plus the software platform on top. An NVIDIA Preferred Partner and one of the first to deploy Vera Rubin NVL72 at scale, with earliest deployments in H2 2026 across Europe, the US and APAC and capacity above 100,000 GPUs planned through 2027; says it will have more than 250 MW in operation in 2027, from a base live in Finland today. Reached a $165M annualised revenue run rate in July 2026 and has raised more than $450M in total. The Series B post-money is not disclosed beyond \"more than $1B\", so the mark here is that floor rather than a stated figure. Names 1X, ExpressVPN, Freepik and Nokia as customers; with 1X it says it co-engineered the multi-GPU inference engine behind the 1X World Model, which 1X's own page credits to Verda. It has also announced the Arm AGI CPU alongside NVIDIA GB300 and the coming Vera Rubin fleet, but its CPU instances page still shows a waitlist, so no Arm edge is drawn yet.",
    "confidence": "reported",
    "valuation_musd": 1000,
    "sources": [
@@ -5681,8 +5690,8 @@
    "sector": "app",
    "layer": "app",
    "kind": "company",
-   "signal": "$600M ARR",
-   "role": "Market-intelligence search over filings, transcripts, broker research and expert-call transcripts; Generative Search, Deep Research and the SuperAnalyst agent for finance teams. $350M at $7.5B in June 2026 led by Vitruvian, Accenture and JP Morgan Asset Management, with CapitalG among the investors, on about $600M of ARR. It does not train a frontier model of its own: its published security documentation says an AI gateway routes customer queries to third-party models from Anthropic, OpenAI and Google Gemini under contractual zero data retention, reached through private links rather than public endpoints, alongside in-house domain models for retrieval, ranking, embedding and financial language.",
+   "signal": "$700M ARR",
+   "role": "Market-intelligence search over filings, transcripts, broker research and expert-call transcripts; Generative Search, Deep Research and the SuperAnalyst agent for finance teams. $350M at $7.5B in June 2026 led by Vitruvian, Accenture and JP Morgan Asset Management, with CapitalG among the investors, on about $600M of ARR. It does not train a frontier model of its own: its published security documentation says an AI gateway routes customer queries to third-party models from Anthropic, OpenAI and Google Gemini under contractual zero data retention, reached through private links rather than public endpoints, alongside in-house domain models for retrieval, ranking, embedding and financial language. It closed a $700M revolving credit facility announced 2026-12-03, arranged by JP Morgan with Goldman Sachs and including a $200M IPO accordion, which CEO Jack Kokko calls part of gearing up for a 2027 IPO; no underwriter, exchange or target valuation has been named. ARR has passed $700M, up more than 40% year over year, with net revenue retention above 125%. A revolver is borrowing capacity rather than a round, so the $7.5B June mark is unchanged.",
    "confidence": "verified",
    "valuation_musd": 7500,
    "region": "us",
@@ -5695,6 +5704,15 @@
      "backs": [
       "valuation",
       "signal"
+     ]
+    },
+    {
+     "title": "The Information, Exclusive: AlphaSense Readies for 2027 IPO With $700 Million Credit Facility (CEO Jack Kokko; ARR above $700M)",
+     "url": "https://www.theinformation.com/briefings/exclusive-alphasense-readies-2027-ipo-700-million-credit-facility",
+     "as_of": "2026-12-03",
+     "backs": [
+      "signal",
+      "role"
      ]
     }
    ],

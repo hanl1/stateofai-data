@@ -441,10 +441,10 @@
    "target": "nvidia",
    "type": "builds_on",
    "from": "industry-map",
-   "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-p6e-gb300-ultraservers-nvidia-gb300-nvl72-generally-available",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
    "confidence": "verified",
-   "title": "AWS, Amazon EC2 P6e-GB300 UltraServers accelerated by NVIDIA GB300 NVL72 are now generally available",
-   "as_of": "2025-12-02"
+   "title": "AWS (what's new, posted 2026-12-01), Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available (eight NVIDIA Rubin GPUs per P7-Rubin instance)",
+   "as_of": "2026-12-01"
   },
   {
    "source": "alphabet",
@@ -542,7 +542,8 @@
    "url": "https://www.jonpeddie.com/news/ironwood-chetyorka-google-broadcom-mediatek-and-tsmc/",
    "confidence": "reported",
    "as_of": "2025-12-01",
-   "title": "Jon Peddie Research, Ironwood chetyorka: Google, Broadcom, MediaTek, and TSMC (Broadcom coordinates TPU fabrication and packaging with TSMC)"
+   "title": "Jon Peddie Research, Ironwood chetyorka: Google, Broadcom, MediaTek, and TSMC (Broadcom coordinates TPU fabrication and packaging with TSMC)",
+   "checked": "2026-12-04"
   },
   {
    "source": "trainium",
@@ -4887,7 +4888,8 @@
    "confidence": "verified",
    "url": "https://mistral.ai/news/mistral-3",
    "title": "Mistral AI (company release), Mistral 3 - available at launch on Mistral AI Studio, Amazon Bedrock, Azure Foundry, Hugging Face, Modal, IBM watsonx, OpenRouter, Fireworks, Unsloth and Together AI",
-   "as_of": "2025-12"
+   "as_of": "2025-12-02",
+   "checked": "2026-12-04"
   },
   {
    "source": "deepseek",
@@ -6148,6 +6150,116 @@
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000044/amat-20241027.htm",
    "title": "Applied Materials 10-K FY2024 (customers at 10% or more of net revenue: Samsung Electronics 12%, TSMC 11%)",
    "as_of": "2024-12-13"
+  },
+  {
+   "source": "bedrock",
+   "target": "deepseek",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models",
+   "title": "AWS (what's new, posted 2026-02-10), Amazon Bedrock adds support for six fully-managed open weights models - DeepSeek V3.2, MiniMax M2.1, GLM 4.7, GLM 4.7 Flash, Kimi K2.5 and Qwen3 Coder Next",
+   "as_of": "2026-02-10"
+  },
+  {
+   "source": "bedrock",
+   "target": "minimax",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models",
+   "title": "AWS (what's new, posted 2026-02-10), Amazon Bedrock adds support for six fully-managed open weights models - DeepSeek V3.2, MiniMax M2.1, GLM 4.7, GLM 4.7 Flash, Kimi K2.5 and Qwen3 Coder Next",
+   "as_of": "2026-02-10"
+  },
+  {
+   "source": "bedrock",
+   "target": "zhipu",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models",
+   "title": "AWS (what's new, posted 2026-02-10), Amazon Bedrock adds support for six fully-managed open weights models - DeepSeek V3.2, MiniMax M2.1, GLM 4.7, GLM 4.7 Flash, Kimi K2.5 and Qwen3 Coder Next",
+   "as_of": "2026-02-10"
+  },
+  {
+   "source": "bedrock",
+   "target": "moonshot",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models",
+   "title": "AWS (what's new, posted 2026-02-10), Amazon Bedrock adds support for six fully-managed open weights models - DeepSeek V3.2, MiniMax M2.1, GLM 4.7, GLM 4.7 Flash, Kimi K2.5 and Qwen3 Coder Next",
+   "as_of": "2026-02-10"
+  },
+  {
+   "source": "bedrock",
+   "target": "alibaba",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models",
+   "title": "AWS (what's new, posted 2026-02-10), Amazon Bedrock adds support for six fully-managed open weights models - DeepSeek V3.2, MiniMax M2.1, GLM 4.7, GLM 4.7 Flash, Kimi K2.5 and Qwen3 Coder Next",
+   "as_of": "2026-02-10"
+  },
+  {
+   "source": "bedrock",
+   "target": "mistral",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/02/mistral-ai-devstral-bedrock/",
+   "title": "AWS (what's new, posted 2026-02-18), Mistral AI Devstral 2 now available on Amazon Bedrock",
+   "as_of": "2026-02-18"
+  },
+  {
+   "source": "openrouter",
+   "target": "mistral",
+   "type": "routes",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+   "title": "OpenRouter, Mistral Large 4 - API pricing and benchmarks (released 2026-10-06, served on OpenRouter by Mistral)",
+   "as_of": "2026-10-06"
+  },
+  {
+   "source": "openrouter",
+   "target": "venice",
+   "type": "routes",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/blog/announcements/new-privacy-focused-provider-drop-venice/",
+   "title": "OpenRouter (announcements), New Privacy-Focused Provider Drop: Venice - Venice joins as a provider, listed with zero retention and no training on prompts",
+   "as_of": "2025-07-15"
+  },
+  {
+   "source": "deepinfra",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://deepinfra.com/deepcluster",
+   "title": "DeepInfra, DeepCluster - dedicated NVIDIA Blackwell B300 GPU clusters of 256 to 5,000 GPUs, procured, deployed and operated by DeepInfra (page undated, as_of is the date read)",
+   "as_of": "2026-12-04"
+  },
+  {
+   "source": "runpod",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://docs.runpod.io/references/gpu-types",
+   "title": "Runpod Documentation, GPU types - AMD Instinct MI300X OAM, 192 GB (page undated, as_of is the date read)",
+   "as_of": "2026-12-04"
+  },
+  {
+   "source": "onex",
+   "target": "verda",
+   "type": "rents",
+   "from": "datapass-2026-12-04",
+   "confidence": "verified",
+   "url": "https://www.1x.tech/discover/world-model-self-learning",
+   "title": "1X, 1X World Model - the 1XWM backbone runs 11 seconds per run on multi-GPU inference built with Verda; Verda's own site states it co-engineered that engine (both pages undated, as_of is the date read)",
+   "as_of": "2026-12-04"
   }
  ],
  "as_of": "2026-12-02"
