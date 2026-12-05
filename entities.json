@@ -3099,29 +3099,54 @@
    "sector": "infer",
    "layer": "infer",
    "kind": "company",
-   "signal": "~20x YoY rev",
-   "role": "Deploy-your-own across ~20 clouds. Customers include Cursor and Notion. Bought agent-sandbox startup Blaxel (Sep 2026, terms undisclosed) to pair secure code execution with inference. Reuters' coverage of the June 2026 Series F describes it as two-tier - some investors in at $11B and others at $13B - so the $13B carried here is the top tier and the headline figure rather than a single clean post-money.",
+   "signal": "~3x ARR since Jun",
+   "role": "Deploy-your-own across ~20 clouds. Customers include Cursor and Notion. Bought agent-sandbox startup Blaxel (Sep 2026, terms undisclosed) to pair secure code execution with inference. The $3B Series G announced 2026-12-03 was co-led by Sands Capital and Altimeter and priced in TWO TRANCHES, at $26B and at $30B, so the $30B carried here is the top tranche and the figure Baseten's own post leads with, the same shape as the June 2026 Series F that Reuters described as two-tier at $11B and $13B. NVIDIA, CapitalG, General Atlantic, Greylock, IVP, Battery, BOND, Conviction, D. E. Shaw Ventures, Sapphire, Sound Ventures and South Park Commons are among the other investors, and total capital raised passes $5B. The company says annual recurring revenue tripled since the Series F and that net dollar retention has stayed above 400% over the past 12 months, but it has never published a revenue figure in dollars.",
    "confidence": "verified",
-   "valuation_musd": 13000,
+   "valuation_musd": 30000,
    "sources": [
     {
-     "title": "Baseten, $1.5B Series F at $13B led by Altimeter, Conviction and Spark, co-led by Sands Capital and Wellington (company release)",
-     "url": "https://www.businesswire.com/news/home/20260622645563/en/Baseten-Raises-%241.5-Billion-to-Power-the-Next-Era-of-AI-Inference",
-     "as_of": "2026-06-22",
+     "title": "Baseten (company release), Baseten Raises $3 Billion to Help Companies Build Durable Intelligence - $3B Series G at a $30B valuation co-led by Sands Capital and Altimeter, in tranches at $26B and $30B, with NVIDIA among the investors",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html",
+     "as_of": "2026-12-03",
      "backs": [
       "valuation"
      ]
     },
     {
-     "title": "Pulse 2.0, Baseten Raises $1.5 Billion Series F (revenue grown approximately 20x year-over-year, per the company)",
-     "url": "https://pulse2.com/baseten-raises-1-5-billion-series-f-to-power-ai-inference/",
+     "title": "Baseten (company blog), Announcing our Series G - $3B at a $30B valuation led by Sands Capital and Altimeter; ARR up 3x since the last raise and net dollar retention above 400%",
+     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+     "as_of": "2026-12-03",
+     "backs": [
+      "valuation",
+      "signal"
+     ]
+    },
+    {
+     "title": "TechCrunch, Inference startup Baseten raises $3B at $30B valuation",
+     "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+     "as_of": "2026-12-03",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Bloomberg, Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+     "as_of": "2026-12-03",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Prior round: Baseten, $1.5B Series F at $13B led by Altimeter, Conviction and Spark, co-led by Sands Capital and Wellington (company release)",
+     "url": "https://www.businesswire.com/news/home/20260622645563/en/Baseten-Raises-%241.5-Billion-to-Power-the-Next-Era-of-AI-Inference",
      "as_of": "2026-06-22",
      "backs": [
-      "signal"
+      "valuation"
      ]
     }
    ],
-   "as_of": "2026-06-22",
+   "as_of": "2026-12-03",
    "domain": "baseten.co",
    "region": "us"
   },

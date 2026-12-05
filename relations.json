@@ -2901,10 +2901,10 @@
    "target": "baseten",
    "type": "invests_in",
    "from": "datapass-2026-09-27",
-   "confidence": "reported",
-   "url": "https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/",
-   "title": "baseten.co, Announcing Baseten's $300M Series E",
-   "as_of": "2026-01-23"
+   "confidence": "verified",
+   "url": "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html",
+   "title": "Baseten (company release), Baseten Raises $3 Billion to Help Companies Build Durable Intelligence - names NVIDIA among the Series G investors",
+   "as_of": "2026-12-03"
   },
   {
    "source": "microsoft",
@@ -2962,9 +2962,10 @@
    "type": "fabricated_by",
    "from": "datapass-2026-09-29",
    "confidence": "verified",
-   "url": "https://sima.ai/press-release/sima-ai-expands-one-platform-for-edge-ai-with-mlsoc-modalix/",
-   "title": "SiMa.ai press release, SiMa.ai Expands ONE Platform for Edge AI with MLSoC Modalix (Modalix manufactured on TSMC's N6 process technology)",
-   "as_of": "2024-09-09"
+   "url": "https://sima.ai/press-release/sima-ai-next-gen-platform-for-physical-ai-in-production/",
+   "title": "SiMa.ai (company press release), SiMa.ai Next-Gen Platform for Physical AI in Production - TSMC's advanced N6 process ensured Modalix meets the power, thermal and reliability demands of embedded deployments",
+   "as_of": "2025-08-12",
+   "checked": "2026-12-05"
   },
   {
    "source": "sima",
@@ -2974,7 +2975,8 @@
    "confidence": "verified",
    "url": "https://sima.ai/press-release/sima-ai-expands-one-platform-for-edge-ai-with-mlsoc-modalix/",
    "title": "SiMa.ai press release, SiMa.ai Expands ONE Platform for Edge AI with MLSoC Modalix (application complex of eight Arm Cortex-A65 dual-threaded CPUs)",
-   "as_of": "2024-09-09"
+   "as_of": "2024-09-09",
+   "checked": "2026-12-05"
   },
   {
    "source": "gimlet",
@@ -6149,7 +6151,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000044/amat-20241027.htm",
    "title": "Applied Materials 10-K FY2024 (customers at 10% or more of net revenue: Samsung Electronics 12%, TSMC 11%)",
-   "as_of": "2024-12-13"
+   "as_of": "2024-12-13",
+   "checked": "2026-12-05"
   },
   {
    "source": "bedrock",
@@ -6260,7 +6263,140 @@
    "url": "https://www.1x.tech/discover/world-model-self-learning",
    "title": "1X, 1X World Model - the 1XWM backbone runs 11 seconds per run on multi-GPU inference built with Verda; Verda's own site states it co-engineered that engine (both pages undated, as_of is the date read)",
    "as_of": "2026-12-04"
+  },
+  {
+   "source": "snowflake",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-aws-collaboration-with-6b-commitment-to-accelerate-enterprise-agentic-ai-adoption/",
+   "title": "Snowflake (company release), Snowflake Expands AWS Collaboration with $6B Commitment to Accelerate Enterprise Agentic AI Adoption - a multi-year strategic collaboration agreement committing $6B of Graviton compute and AI spend on AWS over five years",
+   "as_of": "2026-05-27",
+   "amount": "$6B over 5 yrs",
+   "amount_musd": 6000
+  },
+  {
+   "source": "snowflake",
+   "target": "microsoft",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/",
+   "title": "Snowflake (company release), Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise - Azure infrastructure spend rises from a $1B five-year commitment to a multi-billion-dollar one over about five years across 20 Azure regions",
+   "as_of": "2026-12-02",
+   "amount": "multi-billion over ~5 yrs (no figure stated)"
+  },
+  {
+   "source": "lumentum",
+   "target": "eliyan",
+   "type": "invests_in",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://eliyan.com/news/eliyan-achieves-unicorn-status-with-145-million-series-c/",
+   "title": "Eliyan (company release), Eliyan Achieves Unicorn Status with $145 Million Series C - names Cisco Investments and Lumentum as the two new strategic investors in the round",
+   "as_of": "2026-07-29"
+  },
+  {
+   "source": "town",
+   "target": "anthropic",
+   "type": "routes",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.town.com/updates",
+   "title": "Town (company changelog), 'A smarter model under the hood' (July 2026) - Town runs on the newest Claude model; Town's AI Model Providers page names Anthropic as the primary provider for assistant and routine features",
+   "as_of": "2026-07-01"
+  },
+  {
+   "source": "basecamp",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://basecamp-research.com/wp-content/uploads/2026/03/BCR-TGA.pdf",
+   "title": "Basecamp Research (company release), Basecamp Research Launches Trillion Gene Atlas - built with partners including NVIDIA, which supplies the compute behind the Atlas and will use Parabricks to speed up metagenomic assembly",
+   "as_of": "2026-03-18"
+  },
+  {
+   "source": "meta",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Meta among its customers as a model builder",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "cohere",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Cohere among its customers as a model builder",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "snorkel",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Snorkel AI among its customers as a data and training-environment provider",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "turing",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Turing among its customers as a data and training-environment provider",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "writer",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Writer among its customers as a company deploying agents in its product, provisioning 300,000 sandboxes in a single month",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "clay",
+   "target": "daytona",
+   "type": "rents",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Clay among its customers as a company deploying agents in its product",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "qualcomm",
+   "target": "daytona",
+   "type": "invests_in",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Qualcomm Ventures among the strategic investors in the $60M Series B at a $1B valuation led by FirstMark",
+   "as_of": "2026-10-20"
+  },
+  {
+   "source": "samsung",
+   "target": "daytona",
+   "type": "invests_in",
+   "from": "datapass-2026-12-05",
+   "confidence": "verified",
+   "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+   "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Samsung Next among the strategic investors in the $60M Series B at a $1B valuation led by FirstMark",
+   "as_of": "2026-10-20"
   }
  ],
- "as_of": "2026-12-02"
+ "as_of": "2026-12-05"
 }
