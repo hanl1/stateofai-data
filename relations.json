@@ -1051,10 +1051,10 @@
    "target": "deepmind",
    "type": "rivals",
    "from": "industry-map",
-   "url": "https://www.cnbc.com/2025/12/02/open-ai-code-red-google-anthropic.html",
+   "url": "https://www.cnbc.com/2026/08/12/google-deepmind-koray-kavukcuoglu.html",
    "confidence": "reported",
-   "title": "CNBC, OpenAI is under pressure as Google, Anthropic gain ground",
-   "as_of": "2025-12-02"
+   "title": "CNBC, Google's new AI boss inherits a race to catch OpenAI and Anthropic - Koray Kavukcuoglu takes over Google DeepMind with the lab behind OpenAI at the frontier",
+   "as_of": "2026-08-12"
   },
   {
    "source": "anthropic",
@@ -1839,7 +1839,8 @@
    "confidence": "verified",
    "url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-expands-connectivity-portfolio-custom-solutions",
    "as_of": "2025-12-02",
-   "title": "Astera Labs, Astera Labs Expands Connectivity Portfolio with Custom Solutions (2025-12-02) - NVLink Fusion-based custom connectivity for heterogeneous AI infrastructure, with NVIDIA quoted on Astera Labs joining its NVLink Fusion ecosystem"
+   "title": "Astera Labs, Astera Labs Expands Connectivity Portfolio with Custom Solutions (2025-12-02) - NVLink Fusion-based custom connectivity for heterogeneous AI infrastructure, with NVIDIA quoted on Astera Labs joining its NVLink Fusion ecosystem",
+   "checked": "2026-12-06"
   },
   {
    "source": "intel",
@@ -4130,20 +4131,20 @@
    "target": "sambanova",
    "type": "builds_on",
    "from": "datapass-2026-10-28",
-   "confidence": "reported",
-   "url": "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
-   "as_of": "2026-10-27",
-   "title": "TechCrunch, General Compute raises $100 million Series A, countering the neocloud disaster narrative (a reported $400M agreement for SambaNova chips; accounts differ on whether it is a purchase or financing)"
+   "confidence": "verified",
+   "url": "https://www.generalcompute.com/",
+   "as_of": "2026-12-06",
+   "title": "General Compute (company homepage, undated - read 2026-12-06), \"General Compute is the neocloud for SambaNova, Cerebras, Positron and d-Matrix. Prefill on GPUs, decode on ASICs\", with the GPU tier listed as NVIDIA B300 and decode silicon listed as SambaNova SN50, Cerebras, Positron and d-Matrix"
   },
   {
    "source": "generalcompute",
    "target": "cerebras",
    "type": "builds_on",
    "from": "datapass-2026-10-28",
-   "confidence": "reported",
-   "url": "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
-   "as_of": "2026-10-27",
-   "title": "TechCrunch, General Compute raises $100 million Series A, countering the neocloud disaster narrative (builds its inference cloud on chips from SambaNova, Positron and Cerebras rather than NVIDIA GPUs)"
+   "confidence": "verified",
+   "url": "https://www.generalcompute.com/",
+   "as_of": "2026-12-06",
+   "title": "General Compute (company homepage, undated - read 2026-12-06), \"General Compute is the neocloud for SambaNova, Cerebras, Positron and d-Matrix. Prefill on GPUs, decode on ASICs\", with the GPU tier listed as NVIDIA B300 and decode silicon listed as SambaNova SN50, Cerebras, Positron and d-Matrix"
   },
   {
    "source": "cohere",
@@ -6230,9 +6231,9 @@
    "type": "routes",
    "from": "datapass-2026-12-04",
    "confidence": "verified",
-   "url": "https://openrouter.ai/blog/announcements/new-privacy-focused-provider-drop-venice/",
-   "title": "OpenRouter (announcements), New Privacy-Focused Provider Drop: Venice - Venice joins as a provider, listed with zero retention and no training on prompts",
-   "as_of": "2025-07-15"
+   "url": "https://openrouter.ai/provider/venice",
+   "title": "OpenRouter, Venice provider page (undated - read 2026-12-06), Venice listed as a live OpenRouter provider serving models through the unified API",
+   "as_of": "2026-12-06"
   },
   {
    "source": "deepinfra",
@@ -6396,6 +6397,78 @@
    "url": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
    "title": "Daytona (company blog), Daytona Raises $60M Series B to Build the Agent Cloud - names Samsung Next among the strategic investors in the $60M Series B at a $1B valuation led by FirstMark",
    "as_of": "2026-10-20"
+  },
+  {
+   "source": "generalcompute",
+   "target": "dmatrix",
+   "type": "builds_on",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://www.generalcompute.com/",
+   "as_of": "2026-12-06",
+   "title": "General Compute (company homepage, undated - read 2026-12-06), \"General Compute is the neocloud for SambaNova, Cerebras, Positron and d-Matrix. Prefill on GPUs, decode on ASICs\", with the GPU tier listed as NVIDIA B300 and decode silicon listed as SambaNova SN50, Cerebras, Positron and d-Matrix"
+  },
+  {
+   "source": "generalcompute",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://www.generalcompute.com/",
+   "as_of": "2026-12-06",
+   "title": "General Compute (company homepage, undated - read 2026-12-06), \"General Compute is the neocloud for SambaNova, Cerebras, Positron and d-Matrix. Prefill on GPUs, decode on ASICs\", with the GPU tier listed as NVIDIA B300 and decode silicon listed as SambaNova SN50, Cerebras, Positron and d-Matrix"
+  },
+  {
+   "source": "tml",
+   "target": "boostrun",
+   "type": "rents",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090646/000149315226025672/form8-k.htm",
+   "as_of": "2026-05-21",
+   "amount": "~$471.7M over an initial 36-month term",
+   "amount_musd": 471.7,
+   "title": "Boost Run 8-K (names Thinking Machines Lab Inc.), Boost Run Service Agreement signed 2026-05-21 for GPU server rental over an initial 36-month term, a total of 5,000 NVIDIA B300 GPUs across Boost Run's data centres plus shared network storage and CPU nodes, combined total contract value approximately $471.7M"
+  },
+  {
+   "source": "vapi",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://vapi.ai/pricing",
+   "as_of": "2026-12-06",
+   "title": "Vapi pricing page (undated - read 2026-12-06), lists OpenAI as the pass-through intelligence model priced per minute inside Vapi's own voice pipeline, alongside the docs' supported-LLM list"
+  },
+  {
+   "source": "vapi",
+   "target": "elevenlabs",
+   "type": "routes",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://docs.vapi.ai/providers/voice/elevenlabs",
+   "as_of": "2026-12-06",
+   "title": "Vapi docs, ElevenLabs voice provider (undated - read 2026-12-06), ElevenLabs text-to-speech is served through Vapi's own default integration as well as bring-your-own-key, set with voice.provider \"11labs\""
+  },
+  {
+   "source": "vapi",
+   "target": "deepgram",
+   "type": "routes",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://vapi.ai/pricing",
+   "as_of": "2026-12-06",
+   "title": "Vapi pricing page (undated - read 2026-12-06), lists Deepgram transcription priced per minute as a pass-through stage of Vapi's voice pipeline; the docs list it as a supported transcriber and text-to-speech provider"
+  },
+  {
+   "source": "heygen",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-06",
+   "confidence": "verified",
+   "url": "https://www.heygen.com/security",
+   "as_of": "2026-12-06",
+   "title": "HeyGen security practices page (undated - read 2026-12-06), HeyGen's services are hosted on Amazon Web Services in the United States and customer data is stored there"
   }
  ],
  "as_of": "2026-12-05"
