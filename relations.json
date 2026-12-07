@@ -1634,11 +1634,9 @@
    "type": "builds_on",
    "from": "baseline-2026-08",
    "confidence": "verified",
-   "url": "https://www.snowflake.com/en/news/press-releases/snowflake-and-anthropic-announce-200-million-partnership-to-bring-agentic-ai-to-global-enterprises/",
-   "title": "snowflake.com, Snowflake and Anthropic Announce $200 Million Partnership to Bring Agentic AI to Global Enterprises",
-   "amount": "$200M, multi-year",
-   "amount_musd": 200,
-   "as_of": "2025-12-03"
+   "url": "https://www.snowflake.com/en/news/press-releases/snowflake-and-anthropic-accelerate-enterprise-ai-adoption-driven-by-rising-demand-for-governed-ai/",
+   "title": "Snowflake (company press release), Snowflake and Anthropic Accelerate Enterprise AI Adoption Driven by Rising Demand for Governed AI - Claude powers Snowflake Cortex Code and Snowflake Intelligence, and Snowflake is one of six launch partners in Anthropic's Claude Marketplace",
+   "as_of": "2026-06-02"
   },
   {
    "source": "openai",
@@ -5330,10 +5328,9 @@
    "type": "rents",
    "from": "datapass-2026-11-20",
    "confidence": "reported",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/filing-reveals-how-bytedance-gained-access-to-over-2-000-nvidia-b200-chips-through-nscales-norway-data-center-singaporean-subsidiary-spring-contributed-73-percent-of-uk-neoclouds-2025-revenue",
-   "title": "Tom's Hardware (reading Nscale's S-1 exhibits and the FT), ByteDance gained access to 2,304 NVIDIA B200 chips through Nscale's Glomfjord data centre in Norway under a cloud services agreement with its Singapore subsidiary Spring (SG) Pte. Ltd., which was 73% of Nscale's 2025 revenue",
-   "as_of": "2025-05-15",
-   "checked": "2026-11-23"
+   "url": "https://app.dealroom.co/news/note/nscale-has-about-3b-of-undisclosed-ai-chip-leases-to-tencent-and-bytedance-that-now-need-us-licences-ft-reports",
+   "title": "Financial Times (via relay), Nscale has about $3B of undisclosed AI chip leases to Tencent and ByteDance that now need US licences - ByteDance leases computing capacity from Nscale in Iceland and Norway and was 73% of Nscale's 2025 revenue",
+   "as_of": "2026-12-01"
   },
   {
    "source": "vercelgw",
@@ -5413,7 +5410,8 @@
    "confidence": "verified",
    "url": "https://blog.replit.com/google-partnership",
    "title": "Replit (company blog), Replit and Google Cloud Partner to Advance Enterprise AI Development - a new multi-year agreement under which Google Cloud remains Replit's primary cloud provider, with Cloud Run, Google Kubernetes Engine and BigQuery underpinning customer applications",
-   "as_of": "2025-12-04"
+   "as_of": "2025-12-04",
+   "checked": "2026-12-07"
   },
   {
    "source": "replit",
@@ -6042,7 +6040,8 @@
    "confidence": "verified",
    "url": "https://www.businesswire.com/news/home/20251203353584/en",
    "title": "NEAR AI (company release via Business Wire), NEAR AI Cloud launch - confidential inference runs in Intel TDX CPU enclaves with NVIDIA Confidential Computing on the GPU side, returning cryptographic attestations from both Intel and NVIDIA per request",
-   "as_of": "2025-12-03"
+   "as_of": "2025-12-03",
+   "checked": "2026-12-07"
   },
   {
    "source": "penguin",
@@ -6286,7 +6285,7 @@
    "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration/",
    "title": "Snowflake (company release), Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise - Azure infrastructure spend rises from a $1B five-year commitment to a multi-billion-dollar one over about five years across 20 Azure regions",
    "as_of": "2026-12-02",
-   "amount": "multi-billion over ~5 yrs (no figure stated)"
+   "amount": "multi-billion over ~5 yrs"
   },
   {
    "source": "lumentum",
@@ -6469,6 +6468,26 @@
    "url": "https://www.heygen.com/security",
    "as_of": "2026-12-06",
    "title": "HeyGen security practices page (undated - read 2026-12-06), HeyGen's services are hosted on Amazon Web Services in the United States and customer data is stored there"
+  },
+  {
+   "source": "tel",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-07",
+   "confidence": "verified",
+   "url": "https://www.tel.com/news/topics/2026/20260716_001.html",
+   "title": "Tokyo Electron (company release), Tokyo Electron and NVIDIA Expand Collaboration for Agentic AI and Robotics - TEL's Epsira digital-transformation platform uses NVIDIA's agent toolkit (NeMo, NIM, NemoClaw blueprints), the Isaac robotics platform and Omniverse digital twins for equipment maintenance, troubleshooting and robot training",
+   "as_of": "2026-07-16"
+  },
+  {
+   "source": "cadence",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-07",
+   "confidence": "verified",
+   "url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr/2026/cadence-unveils-europes-first-sovereign-ai-platform-for.html",
+   "title": "Cadence (company press release), Cadence Unveils Europe's First Sovereign AI Platform for Semiconductor, System and AI Factory Design in Collaboration with NVIDIA - the Munich data centre runs Cadence OnCloud and the Millennium M2000 AI Supercomputer on the NVIDIA Blackwell platform, with NVIDIA Vera and Grace CPU systems to follow",
+   "as_of": "2026-10-21"
   }
  ],
  "as_of": "2026-12-05"
