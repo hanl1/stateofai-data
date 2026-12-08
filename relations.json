@@ -2215,7 +2215,8 @@
    "confidence": "reported",
    "url": "https://www.yicaiglobal.com/news/chinas-first-gpu-stock-moore-threads-soars-over-fivefold-on-shanghai-debut",
    "title": "yicaiglobal.com, Moore Threads Soars Over Fivefold as ‘China’s Nvidia’ Makes Shanghai Trading Debut",
-   "as_of": "2025-12-05"
+   "as_of": "2025-12-05",
+   "checked": "2026-12-08"
   },
   {
    "source": "ambience",
@@ -5419,9 +5420,9 @@
    "type": "routes",
    "from": "datapass-2026-11-20",
    "confidence": "verified",
-   "url": "https://blog.replit.com/google-partnership",
-   "title": "Replit (company blog), Replit and Google Cloud Partner to Advance Enterprise AI Development - Gemini 3, Gemini 2.5 Flash, 2.5 Flash Lite and Imagen 4 supported on Replit through Vertex AI",
-   "as_of": "2025-12-04"
+   "url": "https://docs.replit.com/updates/2026/11/27/changelog",
+   "title": "Replit (company changelog), November 27, 2026 - 'Choose Gemini 4 Carbon in the model selector': Google's Gemini 4 Carbon is available in Replit's Agent model selector for new conversations",
+   "as_of": "2026-11-27"
   },
   {
    "source": "legora",
@@ -6488,6 +6489,46 @@
    "url": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr/2026/cadence-unveils-europes-first-sovereign-ai-platform-for.html",
    "title": "Cadence (company press release), Cadence Unveils Europe's First Sovereign AI Platform for Semiconductor, System and AI Factory Design in Collaboration with NVIDIA - the Munich data centre runs Cadence OnCloud and the Millennium M2000 AI Supercomputer on the NVIDIA Blackwell platform, with NVIDIA Vera and Grace CPU systems to follow",
    "as_of": "2026-10-21"
+  },
+  {
+   "source": "astera",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2026-12-08",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1736297/000114036126016366/ny20065212x3_ars.pdf",
+   "title": "Astera Labs Form 10-K for the fiscal year ended 2025-12-31 (2025 Annual Report), Competition: principal competitors include Broadcom, Credo Technology Group, Marvell Technology, Microchip Technology, Montage Technology, Parade Technologies and Rambus, each competing with some but not all of Astera's solutions",
+   "as_of": "2025-12-31"
+  },
+  {
+   "source": "astera",
+   "target": "marvell",
+   "type": "rivals",
+   "from": "datapass-2026-12-08",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1736297/000114036126016366/ny20065212x3_ars.pdf",
+   "title": "Astera Labs Form 10-K for the fiscal year ended 2025-12-31 (2025 Annual Report), Competition: principal competitors include Broadcom, Credo Technology Group, Marvell Technology, Microchip Technology, Montage Technology, Parade Technologies and Rambus, each competing with some but not all of Astera's solutions",
+   "as_of": "2025-12-31"
+  },
+  {
+   "source": "coherent",
+   "target": "lumentum",
+   "type": "rivals",
+   "from": "datapass-2026-12-08",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm",
+   "title": "Coherent Corp Form 10-K for the fiscal year ended 2024-06-30, Competition: top competitors in alphabetic order are Broadcom, IDEX, InnoLight Technology, IPG Photonics, Lumentum Operations, MKS Instruments, Molex, O-Net Technologies, Sony, Trumpf and Wolfspeed",
+   "as_of": "2024-06-30"
+  },
+  {
+   "source": "coherent",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2026-12-08",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm",
+   "title": "Coherent Corp Form 10-K for the fiscal year ended 2024-06-30, Competition: top competitors in alphabetic order are Broadcom, IDEX, InnoLight Technology, IPG Photonics, Lumentum Operations, MKS Instruments, Molex, O-Net Technologies, Sony, Trumpf and Wolfspeed",
+   "as_of": "2024-06-30"
   }
  ],
  "as_of": "2026-12-05"
