@@ -151,11 +151,10 @@
    "target": "openai",
    "type": "routes",
    "from": "industry-map",
-   "url": "https://www.techradar.com/news/grammarlys-chatgpt-upgrade-wont-just-improve-your-writing-itll-do-it-for-you",
-   "confidence": "reported",
-   "title": "TechRadar, Grammarly's ChatGPT upgrade won't just improve your writing (GrammarlyGo built on GPT-3; no newer source)",
-   "as_of": "2023-03-09",
-   "checked": "2026-11-07"
+   "url": "https://docs.superhuman.com/packs/build/latest/blog/archive/2026/",
+   "confidence": "verified",
+   "title": "Superhuman Packs SDK changelog (company documentation), entry of 2026-02-12: the default LLM model used by Superhuman Go agents was updated from OpenAI's GPT-4 to GPT-5, with developers able to set the models field on a skill to revert to GPT-4",
+   "as_of": "2026-02-12"
   },
   {
    "source": "venice",
@@ -1947,7 +1946,9 @@
    "type": "builds_on",
    "from": "expansion-2026-08",
    "confidence": "verified",
-   "url": "https://www.huaweicentral.com/huawei-ai-chips-powered-new-iflytek-llms-can-rival-openai-deepseek/"
+   "url": "https://www.scmp.com/tech/big-tech/article/3307493/no-need-nvidia-iflytek-touts-reasoning-model-trained-entirely-huaweis-ai-chips",
+   "title": "South China Morning Post, No need for Nvidia: iFlytek touts reasoning model trained entirely with Huawei's AI chips - iFlytek says Spark X1 was trained end to end on the Huawei Ascend platform, with training efficiency on Ascend 910B up from about 20% of NVIDIA's to nearly 80%",
+   "as_of": "2025-04-23"
   },
   {
    "source": "tempus",
@@ -6518,7 +6519,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm",
    "title": "Coherent Corp Form 10-K for the fiscal year ended 2024-06-30, Competition: top competitors in alphabetic order are Broadcom, IDEX, InnoLight Technology, IPG Photonics, Lumentum Operations, MKS Instruments, Molex, O-Net Technologies, Sony, Trumpf and Wolfspeed",
-   "as_of": "2024-06-30"
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
   },
   {
    "source": "coherent",
@@ -6528,8 +6530,96 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031824000016/iivi-20240630.htm",
    "title": "Coherent Corp Form 10-K for the fiscal year ended 2024-06-30, Competition: top competitors in alphabetic order are Broadcom, IDEX, InnoLight Technology, IPG Photonics, Lumentum Operations, MKS Instruments, Molex, O-Net Technologies, Sony, Trumpf and Wolfspeed",
-   "as_of": "2024-06-30"
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "alphabet",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Microsoft Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Microsoft Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "ibm",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Microsoft Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "oracle",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Microsoft Azure faces diverse competition from companies such as Amazon, Broadcom, Google, IBM, Oracle, and open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "anthropic",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Our AI offerings compete with AI products from hyperscalers such as Amazon and Google, as well as products from other emerging competitors, including Anthropic, OpenAI, Meta, and other open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "openai",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Our AI offerings compete with AI products from hyperscalers such as Amazon and Google, as well as products from other emerging competitors, including Anthropic, OpenAI, Meta, and other open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "microsoft",
+   "target": "meta",
+   "type": "rivals",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "title": "Microsoft Corporation Form 10-K for the fiscal year ended 2024-06-30, Competition: \"Our AI offerings compete with AI products from hyperscalers such as Amazon and Google, as well as products from other emerging competitors, including Anthropic, OpenAI, Meta, and other open source offerings\"",
+   "as_of": "2024-06-30",
+   "checked": "2026-12-09"
+  },
+  {
+   "source": "alphabet",
+   "target": "openevidence",
+   "type": "invests_in",
+   "from": "datapass-2026-12-09",
+   "confidence": "verified",
+   "url": "https://www.businesswire.com/news/home/20260121029132/en/OpenEvidence-Raises-%24250-Million-to-Build-Medical-Superintelligence-for-Doctors",
+   "title": "OpenEvidence (company release, BusinessWire), OpenEvidence Raises $250 Million to Build Medical Superintelligence for Doctors - the release names Sequoia, Google Ventures and NVIDIA among previous investors, alongside Kleiner Perkins, Blackstone, Coatue, Thrive Capital and the Mayo Clinic, and says many of them also followed on in the Series D; it does not say which round GV joined or how much it put in",
+   "as_of": "2026-01-21"
   }
  ],
- "as_of": "2026-12-05"
+ "as_of": "2026-12-09"
 }

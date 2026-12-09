@@ -4989,7 +4989,7 @@
    "layer": "lab",
    "kind": "company",
    "signal": "Spark · CN",
-   "role": "China's speech-AI incumbent; Spark LLMs trained exclusively on Huawei Ascend after US entity-listing.",
+   "role": "China's speech-AI incumbent; Spark LLMs trained exclusively on Huawei Ascend after US entity-listing. The latest generation stops short of naming the chip: iFlytek launched Spark X2.6 at its 1024 Global Developer Festival on 2026-10-22, a 293B-parameter mixture of experts with about 30B active and a 1M-token context, and chairman Liu Qingfeng said it was trained entirely on Chinese chips without saying which. Only the 4B on-device sibling has open weights, and no benchmark scores were published for the flagship. At its April 2026 earnings briefing the company said it planned an October flagship on Huawei's Ascend 950 platform, so the Ascend edge here still rests on its 2025 statement that Spark X1 was trained end to end on Ascend, where it put training efficiency on the 910B at nearly 80% of NVIDIA's, up from about 20%.",
    "confidence": "verified",
    "valuation_musd": 12989,
    "sources": [
@@ -4999,6 +4999,14 @@
      "as_of": "2026-12-09",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "People's Daily Online, Chinese tech company unveils new AI model based on fully domestic computing power - iFlytek's Spark X2.6, launched at its 1024 Global Developer Festival, which the company says was trained entirely on domestic chips without naming them",
+     "url": "http://en.people.cn/n3/2026/1023/c90000-20511624.html",
+     "as_of": "2026-10-23",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -8390,7 +8398,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "DRAM-on-logic inference",
-   "role": "London inference-silicon startup whose design stacks DRAM directly on the logic die to attack the memory bottleneck; it has not shipped a production chip and plans its first commercial part for 2027. The $7B is the post-money of a $720M Series C the Financial Times reported on 2026-11-11 from unnamed sources, roughly seven times the ~$1.1B of the $220M May 2026 round, with Thrive Capital, Founders Fund, Lightspeed and Redpoint named as leads and Alphabet's CapitalG, BlackRock, DST Global, Balderton, SV Angel and Elad Gil among participants, alongside the UK government through its Sovereign AI fund and the British Business Bank. Three cautions: Fractile has issued no release, so the valuation is press-reported and the investor list is party-stated by nobody; Sifted put the raise at GBP540M on 2026-10-29 off Companies House filings in which the investors are unnamed; and the $6.5B still circulating is the PRE-money of the earlier talks story, not this round's mark. Bloomberg reported in August 2026 an initial order of about $250M of inference chips from Anthropic, with delivery not expected until 2027 and both parties declining to comment, so no supply edge is drawn.",
+   "role": "London inference-silicon startup whose design stacks DRAM directly on the logic die to attack the memory bottleneck; it has not shipped a production chip and plans its first commercial part for 2027. The $7B is the post-money of a $720M Series C the Financial Times reported on 2026-11-11 from unnamed sources, roughly seven times the ~$1.1B of the $220M May 2026 round, with Thrive Capital, Founders Fund, Lightspeed and Redpoint named as leads and Alphabet's CapitalG, BlackRock, DST Global, Balderton, SV Angel and Elad Gil among participants, alongside the UK government through its Sovereign AI fund and the British Business Bank. Three cautions: Fractile has issued no release, so the valuation is press-reported and the investor list is party-stated by nobody; Sifted put the raise at GBP540M on 2026-10-29 off Companies House filings in which the investors are unnamed; and the $6.5B still circulating is the PRE-money of the earlier talks story, not this round's mark. Bloomberg reported in August 2026 an initial order of about $250M of inference chips from Anthropic, with delivery not expected until 2027 and both parties declining to comment, so no supply edge is drawn. The UK government became a named customer on 2026-12-06: gov.uk says it committed GBP146.8M to buy AI hardware from Fractile, OLIX and Lumai under what it calls the first Advanced Market Commitment of its kind, for the GBP750M AI Research Resource supercomputer. The announcement does not split the figure between the three companies or date any delivery, and in two of the three cases the government is both shareholder and customer. There is no node for a government buyer and no REL type for one, so nothing is drawn.",
    "confidence": "reported",
    "valuation_musd": 7000,
    "sources": [
@@ -8414,6 +8422,14 @@
      "title": "BusinessCloud, AI chip company Fractile reveals investors behind $720m Series C (Alphabet's CapitalG among participants)",
      "url": "https://businesscloud.co.uk/news/ai-chip-company-fractile-reveals-investors-behind-720m-series-c/",
      "as_of": "2026-11-11",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "gov.uk (UK Department for Science, Innovation and Technology), British AI hardware pioneers backed with over GBP140 million in further support for industries of the future - GBP146.8M of Advanced Market Commitment contracts to Fractile, OLIX and Lumai for the AI Research Resource",
+     "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+     "as_of": "2026-12-06",
      "backs": [
       "role"
      ]
