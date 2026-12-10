@@ -1948,7 +1948,8 @@
    "confidence": "verified",
    "url": "https://www.scmp.com/tech/big-tech/article/3307493/no-need-nvidia-iflytek-touts-reasoning-model-trained-entirely-huaweis-ai-chips",
    "title": "South China Morning Post, No need for Nvidia: iFlytek touts reasoning model trained entirely with Huawei's AI chips - iFlytek says Spark X1 was trained end to end on the Huawei Ascend platform, with training efficiency on Ascend 910B up from about 20% of NVIDIA's to nearly 80%",
-   "as_of": "2025-04-23"
+   "as_of": "2025-04-23",
+   "checked": "2026-12-10"
   },
   {
    "source": "tempus",
@@ -6619,7 +6620,127 @@
    "url": "https://www.businesswire.com/news/home/20260121029132/en/OpenEvidence-Raises-%24250-Million-to-Build-Medical-Superintelligence-for-Doctors",
    "title": "OpenEvidence (company release, BusinessWire), OpenEvidence Raises $250 Million to Build Medical Superintelligence for Doctors - the release names Sequoia, Google Ventures and NVIDIA among previous investors, alongside Kleiner Perkins, Blackstone, Coatue, Thrive Capital and the Mayo Clinic, and says many of them also followed on in the Series D; it does not say which round GV joined or how much it put in",
    "as_of": "2026-01-21"
+  },
+  {
+   "source": "spacex",
+   "target": "openai",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP S-1, filed 2026-05-20 - competition: \"Key competitors in these markets include, among others, AI model developers and platform providers such as OpenAI, Anthropic, Google, Meta, Microsoft, and various open source model providers\"",
+   "as_of": "2026-05-20"
+  },
+  {
+   "source": "spacex",
+   "target": "anthropic",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP S-1, filed 2026-05-20 - competition: \"Key competitors in these markets include, among others, AI model developers and platform providers such as OpenAI, Anthropic, Google, Meta, Microsoft, and various open source model providers\"",
+   "as_of": "2026-05-20"
+  },
+  {
+   "source": "spacex",
+   "target": "alphabet",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP S-1, filed 2026-05-20 - competition: \"Key competitors in these markets include, among others, AI model developers and platform providers such as OpenAI, Anthropic, Google, Meta, Microsoft, and various open source model providers\"",
+   "as_of": "2026-05-20"
+  },
+  {
+   "source": "spacex",
+   "target": "meta",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP S-1, filed 2026-05-20 - competition: \"Key competitors in these markets include, among others, AI model developers and platform providers such as OpenAI, Anthropic, Google, Meta, Microsoft, and various open source model providers\"",
+   "as_of": "2026-05-20"
+  },
+  {
+   "source": "spacex",
+   "target": "microsoft",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm",
+   "title": "SPACE EXPLORATION TECHNOLOGIES CORP S-1, filed 2026-05-20 - competition: \"Key competitors in these markets include, among others, AI model developers and platform providers such as OpenAI, Anthropic, Google, Meta, Microsoft, and various open source model providers\"",
+   "as_of": "2026-05-20"
+  },
+  {
+   "source": "intel",
+   "target": "tsmc",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
+   "as_of": "2025-12-27"
+  },
+  {
+   "source": "intel",
+   "target": "samsung",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
+   "as_of": "2025-12-27"
+  },
+  {
+   "source": "intel",
+   "target": "gf",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
+   "as_of": "2025-12-27"
+  },
+  {
+   "source": "intel",
+   "target": "smic",
+   "type": "rivals",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
+   "as_of": "2025-12-27"
+  },
+  {
+   "source": "intel",
+   "target": "tsmc",
+   "type": "fabricated_by",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - it has strategically utilized third-party foundry manufacturing capacity, including at one of its key foundry competitors, TSMC, for various tiles or an entire product",
+   "as_of": "2025-12-27"
+  },
+  {
+   "source": "cloudflare",
+   "target": "nebius",
+   "type": "rents",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://assets.nebius.com/assets/dca799f8-35e6-4d27-b267-574d56c60974/Transcript_MS%20Conference.pdf",
+   "title": "Nebius, Morgan Stanley conference transcript 2026-03-04 - CEO names Cloudflare and Shopify among the major software vendors embedding AI in their offerings that became Nebius customers; the Q2 2025 shareholder letter of 2025-08-07 first named Cloudflare among new enterprise logos",
+   "as_of": "2026-03-04"
+  },
+  {
+   "source": "notion",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-10",
+   "confidence": "verified",
+   "url": "https://trust.notion.com/",
+   "title": "Notion Trust Center (undated, read 2026-12-10) - Notion is hosted on AWS, which manages data centre physical security, environmental safeguards and geographic redundancy; Notion operates no data centres of its own, and AWS is listed as its hosting subprocessor for the USA, the European Union, Korea and Japan",
+   "as_of": "2026-12-10"
   }
  ],
- "as_of": "2026-12-09"
+ "as_of": "2026-12-10"
 }
