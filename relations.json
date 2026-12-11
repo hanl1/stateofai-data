@@ -1040,10 +1040,10 @@
    "target": "openai",
    "type": "rivals",
    "from": "industry-map",
-   "url": "https://www.cnbc.com/2026/02/19/openai-sam-altman-anthropic-dario-amodei-india-ai-summit.html",
-   "confidence": "reported",
-   "title": "CNBC, OpenAI and Anthropic's rivalry on display as CEOs avoid holding hands at AI summit",
-   "as_of": "2026-02-19"
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm",
+   "confidence": "verified",
+   "title": "Anthropic, PBC Form 424(b)(4) final prospectus, filed 2026-11-18 - Competition: \"Our primary competitors in this category include Alphabet Inc. (together with its affiliates, “Google”) and OpenAI Group PBC (“OpenAI”)\"",
+   "as_of": "2026-11-18"
   },
   {
    "source": "openai",
@@ -1121,10 +1121,10 @@
    "target": "micron",
    "type": "rivals",
    "from": "industry-map",
-   "url": "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526266801/filename1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526295501/d32785df1a.htm",
    "confidence": "verified",
-   "title": "SK hynix draft registration statement, risk factors (names Micron Technology as a competitor)",
-   "as_of": "2026-06-11"
+   "title": "SK hynix Amendment No. 2 to Form F-1, filed 2026-07-06 - Competition: names \"Samsung Electronics Co., Ltd., Micron Technology, Inc. and ChangXin Memory Technologies\" as its major DRAM competitors",
+   "as_of": "2026-07-06"
   },
   {
    "source": "cerebras",
@@ -3669,8 +3669,10 @@
    "target": "micron",
    "type": "rivals",
    "from": "datapass-2026-10-16",
-   "confidence": "reported",
-   "url": "https://www.nasdaq.com/articles/chinas-biggest-memory-chip-stock-almost-good-micron"
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "title": "Micron Technology Form 10-K for the fiscal year ended 2026-09-03 - Competition: \"We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”)\"",
+   "as_of": "2026-09-03"
   },
   {
    "source": "cxmt",
@@ -6740,7 +6742,47 @@
    "url": "https://trust.notion.com/",
    "title": "Notion Trust Center (undated, read 2026-12-10) - Notion is hosted on AWS, which manages data centre physical security, environmental safeguards and geographic redundancy; Notion operates no data centres of its own, and AWS is listed as its hosting subprocessor for the USA, the European Union, Korea and Japan",
    "as_of": "2026-12-10"
+  },
+  {
+   "source": "palantir",
+   "target": "tml",
+   "type": "builds_on",
+   "from": "datapass-2026-12-11",
+   "confidence": "verified",
+   "url": "https://www.palantir.com/docs/foundry/announcements/2026-12",
+   "title": "Palantir (product announcements), December 2026 - Inkling 2 Mini and Inkling 2 Small, Thinking Machines' open-weight models, are now available in AIP for eligible commercial enrollments",
+   "as_of": "2026-12-10"
+  },
+  {
+   "source": "anthropic",
+   "target": "alphabet",
+   "type": "rivals",
+   "from": "datapass-2026-12-11",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026074944/anthropicpbc-424b4.htm",
+   "title": "Anthropic, PBC Form 424(b)(4) final prospectus, filed 2026-11-18 - Competition: \"Our primary competitors in this category include Alphabet Inc. (together with its affiliates, “Google”) and OpenAI Group PBC (“OpenAI”)\"",
+   "as_of": "2026-11-18"
+  },
+  {
+   "source": "micron",
+   "target": "samsung",
+   "type": "rivals",
+   "from": "datapass-2026-12-11",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "title": "Micron Technology Form 10-K for the fiscal year ended 2026-09-03 - Competition: \"We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”)\"",
+   "as_of": "2026-09-03"
+  },
+  {
+   "source": "skhynix",
+   "target": "samsung",
+   "type": "rivals",
+   "from": "datapass-2026-12-11",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526295501/d32785df1a.htm",
+   "title": "SK hynix Amendment No. 2 to Form F-1, filed 2026-07-06 - Competition: names \"Samsung Electronics Co., Ltd., Micron Technology, Inc. and ChangXin Memory Technologies\" as its major DRAM competitors",
+   "as_of": "2026-07-06"
   }
  ],
- "as_of": "2026-12-10"
+ "as_of": "2026-12-11"
 }
