@@ -5708,7 +5708,8 @@
    "confidence": "verified",
    "url": "https://www.coreweave.com/news/coreweave-announces-agreement-to-power-runways-next-generation-ai-video-models",
    "title": "CoreWeave (company release), CoreWeave Announces Agreement to Power Runway's Next Generation AI Video Models - a long-term agreement under which Runway uses CoreWeave's NVIDIA GB300 NVL72 systems for large-scale training and inference, plus CoreWeave AI Object Storage",
-   "as_of": "2025-12-11"
+   "as_of": "2025-12-11",
+   "checked": "2026-12-12"
   },
   {
    "source": "nvidia",
@@ -6782,7 +6783,51 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526295501/d32785df1a.htm",
    "title": "SK hynix Amendment No. 2 to Form F-1, filed 2026-07-06 - Competition: names \"Samsung Electronics Co., Ltd., Micron Technology, Inc. and ChangXin Memory Technologies\" as its major DRAM competitors",
    "as_of": "2026-07-06"
+  },
+  {
+   "source": "oracle",
+   "target": "alphabet",
+   "type": "rivals",
+   "from": "datapass-2026-12-12",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+   "title": "Oracle Form 10-K (fiscal year ended 2025-05-31), Competition: its enterprise cloud, license and hardware offerings \"compete directly with\" certain offerings from Adobe, Alphabet, Amazon, Cisco, Intel, IBM, Microsoft, Salesforce and SAP",
+   "as_of": "2025-05-31",
+   "checked": "2026-12-12"
+  },
+  {
+   "source": "oracle",
+   "target": "amazon",
+   "type": "rivals",
+   "from": "datapass-2026-12-12",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+   "title": "Oracle Form 10-K (fiscal year ended 2025-05-31), Competition: its enterprise cloud, license and hardware offerings \"compete directly with\" certain offerings from Adobe, Alphabet, Amazon, Cisco, Intel, IBM, Microsoft, Salesforce and SAP",
+   "as_of": "2025-05-31",
+   "checked": "2026-12-12"
+  },
+  {
+   "source": "oracle",
+   "target": "intel",
+   "type": "rivals",
+   "from": "datapass-2026-12-12",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+   "title": "Oracle Form 10-K (fiscal year ended 2025-05-31), Competition: its enterprise cloud, license and hardware offerings \"compete directly with\" certain offerings from Adobe, Alphabet, Amazon, Cisco, Intel, IBM, Microsoft, Salesforce and SAP",
+   "as_of": "2025-05-31",
+   "checked": "2026-12-12"
+  },
+  {
+   "source": "oracle",
+   "target": "ibm",
+   "type": "rivals",
+   "from": "datapass-2026-12-12",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+   "title": "Oracle Form 10-K (fiscal year ended 2025-05-31), Competition: its enterprise cloud, license and hardware offerings \"compete directly with\" certain offerings from Adobe, Alphabet, Amazon, Cisco, Intel, IBM, Microsoft, Salesforce and SAP",
+   "as_of": "2025-05-31",
+   "checked": "2026-12-12"
   }
  ],
- "as_of": "2026-12-11"
+ "as_of": "2026-12-12"
 }
