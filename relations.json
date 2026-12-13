@@ -592,7 +592,8 @@
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/cambricon-targets-500000-ai-chips-in-2026-as-china-accelerates-domestic-hardware-push",
    "confidence": "reported",
    "as_of": "2025-12-12",
-   "title": "Tom's Hardware, Cambricon targets 500,000 AI chips in 2026 (output depends on SMIC N+2 capacity and yields)"
+   "title": "Tom's Hardware, Cambricon targets 500,000 AI chips in 2026 (output depends on SMIC N+2 capacity and yields)",
+   "checked": "2026-12-13"
   },
   {
    "source": "nvidia",
@@ -6827,7 +6828,101 @@
    "title": "Oracle Form 10-K (fiscal year ended 2025-05-31), Competition: its enterprise cloud, license and hardware offerings \"compete directly with\" certain offerings from Adobe, Alphabet, Amazon, Cisco, Intel, IBM, Microsoft, Salesforce and SAP",
    "as_of": "2025-05-31",
    "checked": "2026-12-12"
+  },
+  {
+   "source": "databricks",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://docs.databricks.com/aws/en/getting-started/high-level-architecture",
+   "title": "Databricks (own documentation), High-level architecture (AWS) - the control plane holds the backend services Databricks manages and is located in the Databricks account, not the customer's cloud account, and serverless compute runs in a Databricks-managed serverless compute plane; page undated, as_of is the date read",
+   "as_of": "2026-12-13"
+  },
+  {
+   "source": "databricks",
+   "target": "alphabet",
+   "type": "rents",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://docs.databricks.com/gcp/en/getting-started/high-level-architecture",
+   "title": "Databricks (own documentation), High-level architecture (Google Cloud) - the control plane is located in the Databricks account rather than the customer's Google Cloud account, and serverless compute runs in a serverless compute plane inside the Databricks account; page undated, as_of is the date read",
+   "as_of": "2026-12-13"
+  },
+  {
+   "source": "ibm",
+   "target": "alphabet",
+   "type": "rivals",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000015/ibm-20241231.htm",
+   "title": "IBM 10-K FY2024 (year ended 2024-12-31), Competition - \"The principal competitors in this segment include: Alphabet (Google), Amazon, BMC, Broadcom, Informatica, Microsoft, Oracle, Salesforce, SAP and Splunk\" (Software segment)",
+   "as_of": "2024-12-31",
+   "checked": "2026-12-13"
+  },
+  {
+   "source": "ibm",
+   "target": "amazon",
+   "type": "rivals",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000015/ibm-20241231.htm",
+   "title": "IBM 10-K FY2024 (year ended 2024-12-31), Competition - \"The principal competitors in this segment include: Alphabet (Google), Amazon, BMC, Broadcom, Informatica, Microsoft, Oracle, Salesforce, SAP and Splunk\" (Software segment)",
+   "as_of": "2024-12-31",
+   "checked": "2026-12-13"
+  },
+  {
+   "source": "ibm",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000015/ibm-20241231.htm",
+   "title": "IBM 10-K FY2024 (year ended 2024-12-31), Competition - \"The principal competitors in this segment include: Alphabet (Google), Amazon, BMC, Broadcom, Informatica, Microsoft, Oracle, Salesforce, SAP and Splunk\" (Software segment)",
+   "as_of": "2024-12-31",
+   "checked": "2026-12-13"
+  },
+  {
+   "source": "ibm",
+   "target": "intel",
+   "type": "rivals",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000015/ibm-20241231.htm",
+   "title": "IBM 10-K FY2024 (year ended 2024-12-31), Competition - \"Our principal competitors include: Dell Technologies, Hewlett-Packard Enterprise (HPE), Intel, NetApp and Pure Storage\" (Infrastructure segment)",
+   "as_of": "2024-12-31",
+   "checked": "2026-12-13"
+  },
+  {
+   "source": "cloudflare",
+   "target": "alibaba",
+   "type": "builds_on",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://blog.cloudflare.com/clef-decision-models",
+   "title": "Cloudflare (company blog), Introducing Clef: our open-source decision models - \"By freezing Qwen3.8-27B for Clef and Qwen3.5-9B for Clef-flash, we jointly optimized the routing head alongside rank-256 low-rank adapters\"; dated by its sibling changelog URL developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/",
+   "as_of": "2026-10-01"
+  },
+  {
+   "source": "amazon",
+   "target": "arm",
+   "type": "builds_on",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://aws.amazon.com/blogs/aws/join-the-preview-for-new-memory-optimized-aws-graviton4-powered-amazon-ec2-instances-r8g/",
+   "title": "AWS (own blog), Graviton4-powered Amazon EC2 R8g instances - AWS Graviton4 has 96 Neoverse V2 cores, 2 MB of L2 cache per core and 12 DDR5-5600 channels; post undated in this sandbox, as_of is the date read, and R8g reached GA per aws.amazon.com/about-aws/whats-new/2024/07/amazon-ec2-r8g-instances-aws-graviton4-generally-available/",
+   "as_of": "2026-12-13"
+  },
+  {
+   "source": "stripe",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-13",
+   "confidence": "verified",
+   "url": "https://docs.stripe.com/security",
+   "title": "Stripe (own security documentation) - a dedicated team manages Stripe's card data vault in an isolated Amazon Web Services (AWS) environment separate from the rest of the Stripe infrastructure; Stripe's newsroom post stripe.com/newsroom/news/amazon-and-stripe says Stripe \"has long relied on AWS to provide the core compute infrastructure on which Stripe is built\". Page undated, as_of is the date read",
+   "as_of": "2026-12-13"
   }
  ],
- "as_of": "2026-12-12"
+ "as_of": "2026-12-13"
 }

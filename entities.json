@@ -3892,7 +3892,7 @@
    "layer": "cloud",
    "kind": "company",
    "signal": "Ascend stack · CN",
-   "role": "Vertically integrated: Ascend chips, cloud, and models. ~750k Ascend 950PR chips planned for 2026. Signed a multi-year, broad patent cross-licence with QUALCOMM on 2026-10-05 covering 5G, compute, AI and networking, under which Qualcomm also buys certain Huawei US patents - Huawei's first patent-licensing agreement with Qualcomm to cover 5G technologies. Huawei says the deal will take the total value of its patent-licensing agreements past $6.9B once completed; no financial terms, patent count or term was disclosed, and it closes after regulatory approvals. Partnered with DeepSeek on 2026-09-30 on open-source programming tools for Ascend silicon, aimed at the CUDA software lock-in that underpins NVIDIA's position: six modules including TileLang adapted to the Ascend 950 and a DeepGEMM-Ascend matrix library, developed with Huawei's full support, alongside a joint supernode built on 128 Ascend 950 chips.",
+   "role": "Vertically integrated: Ascend chips, cloud, and models. Rotating chairman Eric Xu told Huawei's 2026 Global Core Suppliers Conference, reported 2026-12-11/12, that Ascend AI computing shipments passed one million units in 2026, ahead of the company's own start-of-year expectations, and that Huawei expects 2026 revenue to top RMB1 trillion for the first time - a forecast, not a reported result. Xu named supply shortages rather than demand as the constraint on growth, urged suppliers to expand capacity and look to domestic alternatives, and projected Ascend sales rising tenfold over five years with each chip generation roughly doubling compute; no supplier was named, so nothing is drawn. Signed a multi-year, broad patent cross-licence with QUALCOMM on 2026-10-05 covering 5G, compute, AI and networking, under which Qualcomm also buys certain Huawei US patents - Huawei's first patent-licensing agreement with Qualcomm to cover 5G technologies. Huawei says the deal will take the total value of its patent-licensing agreements past $6.9B once completed; no financial terms, patent count or term was disclosed, and it closes after regulatory approvals. Partnered with DeepSeek on 2026-09-30 on open-source programming tools for Ascend silicon, aimed at the CUDA software lock-in that underpins NVIDIA's position: six modules including TileLang adapted to the Ascend 950 and a DeepGEMM-Ascend matrix library, developed with Huawei's full support, alongside a joint supernode built on 128 Ascend 950 chips.",
    "confidence": "unsourced",
    "valuation_musd": 200000,
    "sources": [
@@ -3902,6 +3902,14 @@
      "as_of": "2026-07",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "The Next Web, Huawei says it shipped more than 1 million Ascend AI products in 2026 - rotating chairman Eric Xu at Huawei's 2026 Global Core Suppliers Conference, who also said Huawei expects 2026 revenue to top RMB1 trillion",
+     "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+     "as_of": "2026-12-12",
+     "backs": [
+      "role"
      ]
     }
    ],
