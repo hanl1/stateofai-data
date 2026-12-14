@@ -6922,7 +6922,47 @@
    "url": "https://docs.stripe.com/security",
    "title": "Stripe (own security documentation) - a dedicated team manages Stripe's card data vault in an isolated Amazon Web Services (AWS) environment separate from the rest of the Stripe infrastructure; Stripe's newsroom post stripe.com/newsroom/news/amazon-and-stripe says Stripe \"has long relied on AWS to provide the core compute infrastructure on which Stripe is built\". Page undated, as_of is the date read",
    "as_of": "2026-12-13"
+  },
+  {
+   "source": "synopsys",
+   "target": "cadence",
+   "type": "rivals",
+   "from": "datapass-2026-12-14",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000010/snps-2026ars.pdf",
+   "title": "Synopsys annual report on Form 10-K, fiscal year ended 2025-10-31 - \"Within our Design Automation segment, we compete against EDA vendors that offer a variety of products and services, such as Cadence Design Systems, Inc. and Siemens EDA\", and in Design IP Synopsys \"competes against numerous other IP providers, including Cadence Design Systems, Inc.\"; read by sec.gov-restricted search, not fetched. The FY2026 10-K is due at the SEC on or before 2026-12-30 and should replace this citation",
+   "as_of": "2025-10-31"
+  },
+  {
+   "source": "qualcomm",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2026-12-14",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005792/tm2532658d2_ars.pdf",
+   "title": "Qualcomm annual report on Form 10-K, fiscal year ended 2025-09-28 - companies offering wireless connectivity-based integrated circuit products and/or software \"are generally competitors or potential competitors\", the examples given being Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia and NXP Semiconductors; the FY2024 filing puts the same set as \"QCT's current competitors\". Read by sec.gov-restricted search, not fetched",
+   "as_of": "2025-09-28"
+  },
+  {
+   "source": "qualcomm",
+   "target": "nvidia",
+   "type": "rivals",
+   "from": "datapass-2026-12-14",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005792/tm2532658d2_ars.pdf",
+   "title": "Qualcomm annual report on Form 10-K, fiscal year ended 2025-09-28 - companies offering wireless connectivity-based integrated circuit products and/or software \"are generally competitors or potential competitors\", the examples given being Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia and NXP Semiconductors; the FY2024 filing puts the same set as \"QCT's current competitors\". Read by sec.gov-restricted search, not fetched",
+   "as_of": "2025-09-28"
+  },
+  {
+   "source": "amazon",
+   "target": "marvell",
+   "type": "designed_with",
+   "from": "datapass-2026-12-14",
+   "confidence": "verified",
+   "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
+   "title": "Marvell (own newsroom), Marvell Expands Strategic Collaboration with AWS to Enable Accelerated Infrastructure for AI in the Cloud - a five-year, multi-generational agreement covering a broad range of AWS data-centre semiconductors including custom AI products, optical DSPs, active electrical cable DSPs, DCI optical modules and Ethernet switching silicon, with Marvell also using AWS cloud infrastructure for its own chip design; filed the same day as an 8-K exhibit",
+   "as_of": "2024-12-02"
   }
  ],
- "as_of": "2026-12-13"
+ "as_of": "2026-12-14"
 }

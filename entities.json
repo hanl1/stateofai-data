@@ -4130,7 +4130,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "interconnect",
-   "role": "Custom silicon and optical interconnect for AI data centers. THE LUMENTUM DEAL IS SIGNED: the two announced a definitive all-stock merger agreement on 2026-11-02, dated 2026-11-01, at an implied ENTERPRISE value of $115B. Lumentum holders receive 4.5 Marvell shares each, which the companies put at about $1,132 a share, a premium of about 23.9% to the 2026-10-28 close, the last trading day before the deal speculation began; Reuters puts the equity value at $102.54B. Marvell holders would hold about 67% of the combined company and Lumentum holders about 33% fully diluted, both boards approved it unanimously, and it needs a Lumentum holder vote plus a Marvell vote on the share issuance and a charter amendment, with closing expected in the first half of 2028. Marvell would owe a $5.8B termination fee in specified circumstances, and the companies guide to more than $1B of annual run-rate cost savings. Matt Murphy stays chairman and CEO and three Lumentum directors including CEO Michael Hurlston join Marvell's board. Because the consideration is Marvell stock, the headline value moves with Marvell's own price, which fell sharply on the announcement. Marvell already buys lasers from Lumentum; there is no REL type for an optical component supplier, so only the dashed `owns` edge is drawn until the deal closes. Its leading-edge silicon is TSMC's: Marvell demonstrated its first working 2nm IP on TSMC's 2nm process on 2025-03-03, in a release carrying a TSMC quote on delivering that first silicon, and calls the platform the basis of its next custom accelerators, CPUs and networking parts.",
+   "role": "Custom silicon and optical interconnect for AI data centers. THE LUMENTUM DEAL IS SIGNED: the two announced a definitive all-stock merger agreement on 2026-11-02, dated 2026-11-01, at an implied ENTERPRISE value of $115B. Lumentum holders receive 4.5 Marvell shares each, which the companies put at about $1,132 a share, a premium of about 23.9% to the 2026-10-28 close, the last trading day before the deal speculation began; Reuters puts the equity value at $102.54B. Marvell holders would hold about 67% of the combined company and Lumentum holders about 33% fully diluted, both boards approved it unanimously, and it needs a Lumentum holder vote plus a Marvell vote on the share issuance and a charter amendment, with closing expected in the first half of 2028. Marvell would owe a $5.8B termination fee in specified circumstances, and the companies guide to more than $1B of annual run-rate cost savings. Matt Murphy stays chairman and CEO and three Lumentum directors including CEO Michael Hurlston join Marvell's board. Because the consideration is Marvell stock, the headline value moves with Marvell's own price, which fell sharply on the announcement. Marvell already buys lasers from Lumentum; there is no REL type for an optical component supplier, so only the dashed `owns` edge is drawn until the deal closes. Its leading-edge silicon is TSMC's: Marvell demonstrated its first working 2nm IP on TSMC's 2nm process on 2025-03-03, in a release carrying a TSMC quote on delivering that first silicon, and calls the platform the basis of its next custom accelerators, CPUs and networking parts. Its biggest named cloud customer is AWS: on 2024-12-02 Marvell announced a five-year, multi-generational agreement covering a broad range of AWS data-centre semiconductors, custom AI products, optical DSPs, active electrical cable DSPs, DCI optical modules and Ethernet switching silicon among them, and giving Marvell AWS cloud infrastructure for its own chip design work. The release does not say which AWS part Marvell designs, and coverage tying it to the Trainium2 socket is analyst reading rather than a company statement.",
    "confidence": "verified",
    "valuation_musd": 133971,
    "ticker": "MRVL",
@@ -4142,6 +4142,14 @@
      "as_of": "2026-12-12",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Marvell (own newsroom), Marvell Expands Strategic Collaboration with AWS to Enable Accelerated Infrastructure for AI in the Cloud",
+     "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
+     "as_of": "2024-12-02",
+     "backs": [
+      "role"
      ]
     }
    ],
