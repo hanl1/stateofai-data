@@ -67,7 +67,8 @@
    "from": "industry-map",
    "url": "https://claude.com/customers/cognition",
    "confidence": "verified",
-   "title": "Anthropic, Building an autonomous AI engineer: A Q&A with Cognition"
+   "title": "Anthropic, Building an autonomous AI engineer: A Q&A with Cognition - Anthropic's own customer page, which carries no date, so the as_of is the date read (2026-12-15). The edge carried no as_of at all before that, so it was invisible to the stale-tie re-check",
+   "as_of": "2026-12-15"
   },
   {
    "source": "lovable",
@@ -1545,8 +1546,10 @@
    "target": "alphabet",
    "type": "rents",
    "from": "baseline-2026-08",
-   "confidence": "verified",
-   "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+   "confidence": "reported",
+   "url": "https://techcrunch.com/2025/04/09/ilya-sutskever-taps-google-cloud-to-power-his-ai-startups-research/",
+   "as_of": "2025-04-09",
+   "title": "TechCrunch, Ilya Sutskever taps Google Cloud to power his AI startup's research - a source told TechCrunch that Google Cloud is SSI's primary computing provider and that SSI uses its TPUs. The edge carried NO as_of at all, so it was invisible to the stale-tie re-check; the grade moves to reported because neither party has stated the tie"
   },
   {
    "source": "lightmatter",
@@ -6941,7 +6944,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005792/tm2532658d2_ars.pdf",
    "title": "Qualcomm annual report on Form 10-K, fiscal year ended 2025-09-28 - companies offering wireless connectivity-based integrated circuit products and/or software \"are generally competitors or potential competitors\", the examples given being Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia and NXP Semiconductors; the FY2024 filing puts the same set as \"QCT's current competitors\". Read by sec.gov-restricted search, not fetched",
-   "as_of": "2025-09-28"
+   "as_of": "2025-09-28",
+   "checked": "2026-12-15"
   },
   {
    "source": "qualcomm",
@@ -6951,7 +6955,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005792/tm2532658d2_ars.pdf",
    "title": "Qualcomm annual report on Form 10-K, fiscal year ended 2025-09-28 - companies offering wireless connectivity-based integrated circuit products and/or software \"are generally competitors or potential competitors\", the examples given being Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia and NXP Semiconductors; the FY2024 filing puts the same set as \"QCT's current competitors\". Read by sec.gov-restricted search, not fetched",
-   "as_of": "2025-09-28"
+   "as_of": "2025-09-28",
+   "checked": "2026-12-15"
   },
   {
    "source": "amazon",
@@ -6961,7 +6966,38 @@
    "confidence": "verified",
    "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
    "title": "Marvell (own newsroom), Marvell Expands Strategic Collaboration with AWS to Enable Accelerated Infrastructure for AI in the Cloud - a five-year, multi-generational agreement covering a broad range of AWS data-centre semiconductors including custom AI products, optical DSPs, active electrical cable DSPs, DCI optical modules and Ethernet switching silicon, with Marvell also using AWS cloud infrastructure for its own chip design; filed the same day as an 8-K exhibit",
-   "as_of": "2024-12-02"
+   "as_of": "2024-12-02",
+   "checked": "2026-12-15"
+  },
+  {
+   "source": "nvidia",
+   "target": "perplexity",
+   "type": "invests_in",
+   "from": "datapass-2026-12-15",
+   "confidence": "verified",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+   "title": "Bloomberg, Perplexity Valued at $35 Billion in New Funding Round, CEO Says - CEO Aravind Srinivas said the closed round carries substantial backing from NVIDIA; NVIDIA has invested in Perplexity since November 2023 and joined the July round at $18B. Read by search corroboration, not fetched",
+   "as_of": "2026-12-14"
+  },
+  {
+   "source": "alphabet",
+   "target": "marvell",
+   "type": "designed_with",
+   "from": "datapass-2026-12-15",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+   "title": "Marvell Form 8-K - a commercial agreement with Google entered 2026-07-29 for Marvell's development of custom semiconductor products for Google, spanning custom silicon that attaches to the TPU ecosystem including AI inference accelerators, storage controllers, network interface controllers, memory interface controllers and near-memory compute; Marvell separately issued Google a warrant over 58,970,907 shares at $206.58 vesting against Custom Products revenue through fiscal 2033. Read by sec.gov-restricted search, not fetched",
+   "as_of": "2026-07-29"
+  },
+  {
+   "source": "lumentum",
+   "target": "marvell",
+   "type": "builds_on",
+   "from": "datapass-2026-12-15",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
+   "title": "Marvell Form S-4 joint proxy statement/prospectus for the Lumentum combination - \"Marvell's long-standing role as a major supplier to Lumentum of digital signal processors (DSPs), drivers and transimpedance amplifiers (TIAs)\", and Lumentum's lasers are paired with those parts in pluggable optical modules and NPO. Read by sec.gov-restricted search, not fetched; as_of is the 2026-11-01 merger agreement the filing registers",
+   "as_of": "2026-11-01"
   }
  ],
  "as_of": "2026-12-14"
