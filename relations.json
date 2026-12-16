@@ -1549,7 +1549,8 @@
    "confidence": "reported",
    "url": "https://techcrunch.com/2025/04/09/ilya-sutskever-taps-google-cloud-to-power-his-ai-startups-research/",
    "as_of": "2025-04-09",
-   "title": "TechCrunch, Ilya Sutskever taps Google Cloud to power his AI startup's research - a source told TechCrunch that Google Cloud is SSI's primary computing provider and that SSI uses its TPUs. The edge carried NO as_of at all, so it was invisible to the stale-tie re-check; the grade moves to reported because neither party has stated the tie"
+   "title": "TechCrunch, Ilya Sutskever taps Google Cloud to power his AI startup's research - a source told TechCrunch that Google Cloud is SSI's primary computing provider and that SSI uses its TPUs. The edge carried NO as_of at all, so it was invisible to the stale-tie re-check; the grade moves to reported because neither party has stated the tie",
+   "checked": "2026-12-16"
   },
   {
    "source": "lightmatter",
@@ -4906,10 +4907,10 @@
    "target": "ascend",
    "type": "builds_on",
    "from": "datapass-2026-11-11",
-   "confidence": "reported",
-   "url": "https://qz.com/deepseek-huawei-open-source-ai-chip-software-nvidia-093026",
-   "title": "Quartz, DeepSeek and Huawei are partnering to build open-source AI chip software to cut Nvidia reliance - six modules including TileLang adapted to the Ascend 950 and DeepGEMM-Ascend, plus a joint supernode built on 128 Ascend 950 chips",
-   "as_of": "2026-09-30"
+   "confidence": "verified",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+   "title": "South China Morning Post, DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - DeepSeek's own announcement of DeepSeek-V4.1-Flash-1214 says the model was jointly trained on NVIDIA GPUs and Huawei's Ascend 950DT, the first time it has disclosed using Huawei silicon for TRAINING; no split between the two was given. Read by search corroboration (Bloomberg of 2026-12-14 carries the same statement), the announcement page is not reachable here",
+   "as_of": "2026-12-14"
   },
   {
    "source": "alphabet",
@@ -5327,9 +5328,9 @@
    "type": "rents",
    "from": "datapass-2026-11-19",
    "confidence": "verified",
-   "url": "https://finance.yahoo.com/news/supabase-aws-empower-app-developers-160000350.html",
-   "title": "Supabase and AWS (joint release), Supabase and AWS Empower App Developers to Build in a Weekend, Scale to Millions - Supabase says it is built entirely on AWS across 17 regions, announcing S3 Analytics and Vector Buckets",
-   "as_of": "2025-12-15"
+   "url": "https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq",
+   "title": "Supabase, Data Residency and Transfers FAQ (version dated 2026-10-06) - a Supabase project's PostgreSQL database, Auth service, Storage objects and backups are hosted in the AWS region the customer picks at project creation. Still true at the 2026-12-16 re-check; replaces the 2025-12-15 joint release",
+   "as_of": "2026-10-06"
   },
   {
    "source": "bytedance",
@@ -6998,6 +6999,36 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm",
    "title": "Marvell Form S-4 joint proxy statement/prospectus for the Lumentum combination - \"Marvell's long-standing role as a major supplier to Lumentum of digital signal processors (DSPs), drivers and transimpedance amplifiers (TIAs)\", and Lumentum's lasers are paired with those parts in pluggable optical modules and NPO. Read by sec.gov-restricted search, not fetched; as_of is the 2026-11-01 merger agreement the filing registers",
    "as_of": "2026-11-01"
+  },
+  {
+   "source": "deepseek",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-16",
+   "confidence": "verified",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+   "title": "South China Morning Post, DeepSeek reveals new AI model trained on both Huawei and Nvidia chips - DeepSeek's own announcement of DeepSeek-V4.1-Flash-1214 says it was jointly trained on NVIDIA GPUs and Huawei Ascend 950DT chips; which NVIDIA generation, and how the run was split, are not disclosed. DeepSeek had previously stated V2 and V3 were trained on NVIDIA H800s and said nothing about V4's hardware",
+   "as_of": "2026-12-14"
+  },
+  {
+   "source": "meta",
+   "target": "crusoe",
+   "type": "rents",
+   "from": "datapass-2026-12-16",
+   "confidence": "reported",
+   "url": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-strikes-new-ai-computing-deals-with-data-center-firm-crusoe",
+   "title": "Bloomberg (2026-06-18), Meta Strikes New AI Computing Deals With Data Center Firm Crusoe - agreements over two Crusoe campuses, Childress, Texas and Warrenton, Missouri, giving Meta about 1.6 GW between them. Sourced to people familiar; financial terms and delivery timing were not disclosed and neither company commented",
+   "as_of": "2026-06-18"
+  },
+  {
+   "source": "xai",
+   "target": "vastdata",
+   "type": "builds_on",
+   "from": "datapass-2026-12-16",
+   "confidence": "reported",
+   "url": "https://www.vastdata.com/blog/the-story-of-vast-and-xai",
+   "title": "VAST Data (company blog), The Story of VAST and xAI - VAST says it is the data platform behind xAI's Colossus cluster in Memphis, fuelling its data processing and model training, and that xAI has run its data and workloads on the VAST Data Platform since Colossus was first built. The page carries NO date, so as_of is the date read; xAI has never stated the arrangement, hence reported",
+   "as_of": "2026-12-16"
   }
  ],
  "as_of": "2026-12-14"
