@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-11",
+ "as_of": "2026-12-17",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -901,28 +901,44 @@
    "layer": "app",
    "kind": "company",
    "signal": "data security",
-   "role": "AI data security posture management; bought Oasis Security for $1B (closed 2026-09-08) to cover non-human and AI-agent identity. Goldman Sachs Alternatives added $400M on 2026-09-22 as an extension of the Series G, explicitly at no new price - the company says it is still worth more than $12B - taking 2026 funding to $1.4B and total capital past $2B, aimed at securing autonomous agents, federal expansion and EMEA/APAC growth.",
+   "role": "AI data security posture management; bought Oasis Security for $1B (closed 2026-09-08) to cover non-human and AI-agent identity. The $20B is the $1B Series H announced 2026-12-16, led by Cyberstarts, which wrote Cyera's first cheque in 2021 and put in $365M of this round, with Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley Investment Management, Sequoia and Temasek joining alongside existing backers; the company says the price is up from $12B and that the capital goes to R&D, international expansion and acquisitions. It takes 2026 funding to $2.4B, after a $600M round at $12B in June and Goldman Sachs Alternatives' $400M Series G extension of 2026-09-22, which came explicitly at no new price. Calcalist reports $100-150M of the round buys shares from existing holders including employees, which the company does not state. Tom Schmit was named president with the raise.",
    "confidence": "verified",
-   "valuation_musd": 12000,
+   "valuation_musd": 20000,
    "sources": [
     {
-     "title": "Cyera, $600M at $12B valuation led by Evolution Equity Partners",
-     "url": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
-     "as_of": "2026-06-10",
+     "title": "Cyera (company release), Cyera Raises $1 Billion to Deliver the Intelligent Platform Needed to Secure the Agentic Enterprise - Series H led by Cyberstarts; the company's own funding post states $1 billion in new funding at a $20 billion valuation, up from $12 billion",
+     "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+     "as_of": "2026-12-16",
      "backs": [
       "valuation"
      ]
     },
     {
-     "title": "Reuters, Data security firm Cyera raises $600 million at $12 billion valuation",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N42I0RT:0-data-security-firm-cyera-raises-600-million-at-12-billion-valuation/",
-     "as_of": "2026-06-10",
+     "title": "Cyera (company blog), Building the security brain for the agentic enterprise - Series H funding announcement stating the $20B valuation and the investor list",
+     "url": "https://www.cyera.com/blog/building-agentic-enterprise-security-brain",
+     "as_of": "2026-12-16",
      "backs": [
       "valuation"
      ]
+    },
+    {
+     "title": "TechCrunch, Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Prior mark: Cyera, $600M at $12B valuation led by Evolution Equity Partners (company release)",
+     "url": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+     "as_of": "2026-06-10",
+     "backs": [
+      "role"
+     ]
     }
    ],
-   "as_of": "2026-06-10",
+   "as_of": "2026-12-16",
    "domain": "cyera.io",
    "region": "other"
   },
@@ -965,52 +981,36 @@
    "layer": "app",
    "kind": "company",
    "signal": "fintech",
-   "role": "Spend management applying AI to finance workflows. The $60B is the $1.85B round announced 2026-10-15, led by Dragoneer Investment Group with Thrive Capital, Founders Fund, Sands Capital and Avenir Growth co-leading and roughly two dozen other institutional investors joining - four months after the $750M Series F at $44B, and up from $32B in November 2025. The company says annualised revenue has passed $2B (from $1.5B in June), annualised purchase volume is over $275B (up 175% year-on-year), more than 85,000 businesses are on the platform (70,000 in June), and it is cash-flow positive. Bloomberg describes the $60B as a PRE-money figure; Ramp's own release says only 'a $60 billion valuation' and does not say which, so the map carries the figure the release states.",
+   "role": "Spend management applying AI to finance workflows. The $78B is the $3B primary round Ramp announced 2026-12-16, led by Coatue Management with Thrive Capital, Founders Fund and TPG co-leading - its third round of the year, after $1.85B at $60B in October and $750M at $44B in June, and up from $32B in November 2025. The company says it expects to end 2026 with more than $2.5B of annualised revenue, that annualised payment volume is past $350B and up 170% year on year, and that it is cash-flow positive; the capital goes to its finance platform and AI products, including AI infrastructure and developer tools for customers beyond its finance base. Ramp's own release says only 'a $78 billion valuation' and does not say whether the figure is pre- or post-money, so the map carries the figure the release states.",
    "confidence": "verified",
-   "valuation_musd": 60000,
+   "valuation_musd": 78000,
    "sources": [
     {
-     "title": "Ramp (PR Newswire), Ramp Reaches $60 Billion Valuation as Annualized Revenue Tops $2 Billion - $1.85B led by Dragoneer, with Thrive Capital, Founders Fund, Sands Capital and Avenir Growth co-leading (company release)",
+     "title": "Ramp (PR Newswire), Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done - $3B primary round led by Coatue, with Thrive Capital, Founders Fund and TPG co-leading (company release)",
+     "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "TechCrunch, Ramp's valuation nearly doubles in 6 months with $3B raise",
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Prior mark: Ramp, $1.85B at a $60B valuation led by Dragoneer (company release)",
      "url": "https://www.prnewswire.com/news-releases/ramp-reaches-60-billion-valuation-as-annualized-revenue-tops-2-billion-302909315.html",
      "as_of": "2026-10-15",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "TechCrunch, Ramp reaches $60B valuation as it pushes deeper into AI",
-     "url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-     "as_of": "2026-10-15",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "Bloomberg (via Techmeme), Ramp raised $1.85B led by Dragoneer at a $60B valuation, up from $44B after raising $750M in June, and hits $2B in annualized revenue",
-     "url": "https://www.techmeme.com/261015/p18#a261015p18",
-     "as_of": "2026-10-15",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "SiliconANGLE, Ramp raises $1.85B as it expands beyond finance software",
-     "url": "https://siliconangle.com/2026/10/15/ramp-raises-1-85b-as-it-expands-beyond-finance-software/",
-     "as_of": "2026-10-15",
-     "backs": [
-      "role"
-     ]
-    },
-    {
-     "title": "Prior mark: Ramp, $750M Series F at a $44B valuation led by ICONIQ, GIC and Ontario Teachers' Pension Plan (company release)",
-     "url": "https://www.prnewswire.com/news-releases/ramp-raises-series-f-at-44-billion-valuation-302791103.html",
-     "as_of": "2026-06-04",
      "backs": [
       "role"
      ]
     }
    ],
-   "as_of": "2026-10-15",
+   "as_of": "2026-12-16",
    "domain": "ramp.com",
    "region": "us"
   },
@@ -1225,36 +1225,36 @@
    "layer": "physical",
    "kind": "company",
    "signal": "robot FM",
-   "role": "Foundation models for robot control across hardware platforms; its flagship is the pi-zero vision-language-action model. The mark is the November 2025 Series B and is nearly a year old: the ~$1B at above $11B that Bloomberg reported in talks in March 2026 has never been announced as closed, though trackers say corporate filings from May 2026 authorised about $1.05B of Series C stock at $11-11.2B, which is a charter authorisation rather than a priced round. Alphabet's independent growth fund CapitalG led the $600M round at $5.6B, with Jeff Bezos, Thrive, Lux, Index and T. Rowe Price in; CapitalG has confirmed its participation. The Series A was $400M at $2.4B in November 2024.",
+   "role": "Foundation models for robot control across hardware platforms; its flagship was the pi-zero vision-language-action model. The $20.6B is the round Forbes reported closed on 2026-12-16, about $1.5B led by existing backers Avenir and Lux Capital, taking total funding to roughly $3.5B; the figures come from a person familiar with the deal and Physical Intelligence has published nothing about the round, so the mark is reported rather than party-stated. It lands beside pi-1, announced the same day on the company's own blog as action-native pre-training for long-horizon reasoning and dexterous control. The round closes out a year of unpriced talk: Bloomberg reported ~$1B at above $11B in talks in March 2026, trackers read a May 2026 charter authorisation of about $1.05B at $11-11.2B, and Bloomberg's October report had Avenir and Lux negotiating to lead at roughly $20B - the $11.5B that coverage now calls the prior mark is that unannounced round, which this map never carried. Alphabet's independent growth fund CapitalG led the $600M round at $5.6B in November 2025, with Jeff Bezos, Thrive, Lux, Index and T. Rowe Price in. The Series A was $400M at $2.4B in November 2024.",
    "confidence": "reported",
-   "valuation_musd": 5600,
+   "valuation_musd": 20600,
    "sources": [
     {
-     "title": "Bloomberg, Robotics Startup Physical Intelligence Valued at $5.6 Billion in New Funding ($600M round led by Alphabet's CapitalG, with Bezos, Thrive, Lux, Index and T. Rowe Price) - the latest round the company has closed",
+     "title": "Forbes, Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation - led by Avenir and Lux Capital, per a person familiar with the deal; the company has not announced the round",
+     "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Techmeme, Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Forbes)",
+     "url": "https://www.techmeme.com/261216/p61#a261216p61",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Prior mark: Bloomberg, Robotics Startup Physical Intelligence Valued at $5.6 Billion in New Funding ($600M led by Alphabet's CapitalG)",
      "url": "https://www.bloomberg.com/news/articles/2025-11-20/robotics-startup-physical-intelligence-valued-at-5-6-billion-in-new-funding",
      "as_of": "2025-11-20",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "Axios, VCs are funding the AI-powered robot revolution (same $600M at $5.6B terms)",
-     "url": "https://www.axios.com/2025/11/21/robots-physical-intelligence-ai",
-     "as_of": "2025-11-21",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "Bloomberg, AI robotics lab in talks to nab $1 billion at $11 billion value - talks only, never confirmed as closed",
-     "url": "https://news.bloomberglaw.com/artificial-intelligence/ai-robotics-lab-in-talks-to-nab-1-billion-at-11-billion-value",
-     "as_of": "2026-03-27",
      "backs": [
       "role"
      ]
     }
    ],
-   "as_of": "2025-11-20",
+   "as_of": "2026-12-16",
    "domain": "physicalintelligence.company",
    "region": "us"
   },
@@ -2137,7 +2137,7 @@
    "layer": "lab",
    "kind": "company",
    "signal": "$400M ARR · FR",
-   "role": "Paris lab building open-weight frontier models with sovereign positioning; Europe's champion. ~$23B round; ASML partnership. Microsoft and Mistral expanded their partnership on 2026-07-21 in both directions at once: Mistral's Medium 3.5 and OCR 4 models went into Microsoft Foundry and Copilot Studio, and Microsoft said it will use Mistral's expanded Europe-based GPU infrastructure, thousands of NVIDIA Vera Rubin parts, to add capacity for its own cloud and AI services, with no figure disclosed on either leg. Mistral is building that capacity itself rather than renting it: a 44 MW site at Bruyeres-le-Chatel operated by Eclairion, funded with about $830M of debt raised for NVIDIA GB300s; a 10 MW inference site at Les Ulis; a EUR1.2B project with EcoDataCenter at Borlange in Sweden, its first outside France; and a target of 200 MW across Europe by the end of 2027. Enterprise backers including ASML made multi-year commitments that convert into what Mistral calls European Compute Units (Sifted, August 2026).",
+   "role": "Paris lab building open-weight frontier models with sovereign positioning; Europe's champion. ~$23B round; ASML partnership. Microsoft and Mistral expanded their partnership on 2026-07-21 in both directions at once: Mistral's Medium 3.5 and OCR 4 models went into Microsoft Foundry and Copilot Studio, and Microsoft said it will use Mistral's expanded Europe-based GPU infrastructure, thousands of NVIDIA Vera Rubin parts, to add capacity for its own cloud and AI services, with no figure disclosed on either leg. Mistral is building that capacity itself rather than renting it: a 44 MW site at Bruyeres-le-Chatel operated by Eclairion, funded with about $830M of debt raised for NVIDIA GB300s; a 10 MW inference site at Les Ulis, for which it announced on 2026-12-15 a EUR229M bank loan from HSBC, BNP Paribas, Bpifrance, Natixis CIB, Credit Agricole CIB and La Banque Postale, about half of it covered by a EUR114.5M French state Garantie des Projets Strategiques managed by Bpifrance Assurance Export, which Mistral says is the first AI compute financing to carry that guarantee (debt, so it prices nothing); a EUR1.2B project with EcoDataCenter at Borlange in Sweden, its first outside France; and a target of 200 MW across Europe by the end of 2027. Enterprise backers including ASML made multi-year commitments that convert into what Mistral calls European Compute Units (Sifted, August 2026).",
    "confidence": "verified",
    "valuation_musd": 24390,
    "sources": [
@@ -2610,7 +2610,7 @@
    "layer": "lab",
    "kind": "company",
    "signal": "ERNIE · CN",
-   "role": "ERNIE models plus Kunlun in-house AI chips.",
+   "role": "ERNIE models plus Kunlun in-house AI chips; revenue was RMB129.079B ($18.458B) in 2025. Its own Form 20-F for the year ended 2025-12-31 names its rivals outright, which is where this node's rivals set comes from: Alibaba, Tencent, ByteDance and Xiaomi for search, feed, cloud, smart-device and AI services, and, for cloud specifically, 'We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings' - Volcano Engine being ByteDance's cloud division, and Xiaomi and Kingsoft having no node. The filing groups its competitors as internet companies, online marketing platforms, other search engines, generative-AI and foundation-model players, cloud providers and robotaxi providers. Kunlunxin, its chip unit, filed confidentially in Hong Kong and is off the map until a prospectus prices it.",
    "confidence": "verified",
    "valuation_musd": 21030,
    "ticker": "9888.HK",
@@ -2742,44 +2742,36 @@
    "layer": "data",
    "kind": "company",
    "signal": "data + AI",
-   "role": "Lakehouse platform; the enterprise data substrate AI training runs on. Crossed a $7B annualised revenue run-rate in Q2 2026, growing >80% year over year. Serves Anthropic's Claude models natively through Mosaic AI under a five-year deal the two signed in March 2025, with the models governed by Unity Catalog and fine-tunable on customer data in place; the WSJ put the commercial terms at $100M over five years, a figure neither company has stated. Snowflake, its closest rival and not on this map, signed a similar Anthropic deal later the same year.",
+   "role": "Lakehouse platform; the enterprise data substrate AI training runs on. The $236B is the $4B of strategic funding Databricks announced 2026-12-16, led by TPG and co-led by Clearlake Capital Group, J.P. Morgan Asset Management and T. Rowe Price, with Andreessen Horowitz, BlackRock, Fidelity and Temasek joining; the same release puts the revenue run-rate past $8B, growing more than 70% year over year in fiscal Q3, and introduces Unity Ontology, a governed context layer for AI agents. The release names no series and does not say whether $236B is pre- or post-money, so the map carries the figure the release states; it closes out the $225-232B reported in talks through November and early December. Serves Anthropic's Claude models natively through Mosaic AI under a five-year deal the two signed in March 2025, with the models governed by Unity Catalog and fine-tunable on customer data in place; the WSJ put the commercial terms at $100M over five years, a figure neither company has stated. Snowflake, its closest rival and not on this map, signed a similar Anthropic deal later the same year.",
    "confidence": "verified",
-   "valuation_musd": 190000,
+   "valuation_musd": 236000,
    "sources": [
     {
-     "title": "Reuters (via The Star), AI firm Databricks valued at $190 billion as it bags $5 billion in funding (Databricks said)",
-     "url": "https://www.thestar.com.my/tech/tech-news/2026/08/13/databricks-valued-at-190-billion-in-latest-funding-round",
-     "as_of": "2026-08-13",
+     "title": "Databricks (company release), Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - $4B of strategic funding at a $236B valuation led by TPG, co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price",
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+     "as_of": "2026-12-16",
      "backs": [
       "valuation"
      ]
     },
     {
-     "title": "Bloomberg, Databricks raises $5B at a $190B valuation (round led by Coatue, with Blackstone, MGX and T. Rowe Price)",
+     "title": "Reuters (via Investing.com), Databricks raises $4 billion at $236 billion valuation as revenue surges",
+     "url": "https://www.investing.com/news/stock-market-news/databricks-raises-4-billion-at-236-billion-valuation-as-revenue-surges-5090122",
+     "as_of": "2026-12-16",
+     "backs": [
+      "valuation"
+     ]
+    },
+    {
+     "title": "Prior mark: Bloomberg, Databricks raises $5B at a $190B valuation (round led by Coatue, with Blackstone, MGX and T. Rowe Price)",
      "url": "https://www.bloomberg.com/news/articles/2026-08-13/databricks-raises-5-billion-at-a-190-billion-valuation",
      "as_of": "2026-08-13",
      "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "CNBC, Databricks wraps $5 billion funding round at $190 billion valuation",
-     "url": "https://www.cnbc.com/2026/08/13/databricks-funding-round-190-billion-valuation.html",
-     "as_of": "2026-08-13",
-     "backs": [
-      "valuation"
-     ]
-    },
-    {
-     "title": "TechCrunch, Databricks wanted to raise $1B, investors wanted $15B - it settled on $5B at a $190B valuation",
-     "url": "https://techcrunch.com/2026/08/13/databricks-wanted-to-raise-1b-investors-wanted-15b-it-settled-on-5b-at-a-190b-valuation/",
-     "as_of": "2026-08-13",
-     "backs": [
-      "valuation"
+      "role"
      ]
     }
    ],
-   "as_of": "2026-08-13",
+   "as_of": "2026-12-16",
    "domain": "databricks.com",
    "region": "us"
   },
@@ -3569,7 +3561,7 @@
    "layer": "cloud",
    "kind": "company",
    "signal": "$104B backlog",
-   "role": "Largest neocloud. Rents clusters to inference platforms and hyperscalers; heavy debt load.",
+   "role": "Largest neocloud. Rents GPU clusters to model labs, inference platforms and hyperscalers on long-term contracts, and carries a heavy debt load against them: it closed a $4.3B non-recourse investment-grade financing facility on 2026-12-14, its second, secured on a long-term contract with an unnamed investment-grade customer and rated A- / Baa1 / A (low). Revenue backlog was $99.4B at 2026-03-31 on Q1 revenue of $2.078B, more than double a year earlier, with contracted power past 3.5 GW. Its customer set is the broadest on the map: CEO Michael Intrator said on 2026-04-10, announcing the Anthropic agreement, that nine of the ten leading AI model providers now use the platform. Jane Street, which is off this map, signed a ~$6B cloud agreement in April 2026 and then made a $1B strategic investment.",
    "confidence": "verified",
    "valuation_musd": 26557,
    "ticker": "CRWV",

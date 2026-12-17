@@ -570,9 +570,10 @@
    "target": "tsmc",
    "type": "fabricated_by",
    "from": "industry-map",
-   "url": "https://www.etched.com/",
+   "url": "https://www.etched.com/progress",
    "confidence": "verified",
-   "title": "Etched (A0 silicon came back from TSMC N4P)"
+   "title": "Etched (company progress page), \"earlier this year our A0 silicon came back from TSMC N4P\" - the page carries no date, so the as_of is the date read",
+   "as_of": "2026-12-17"
   },
   {
    "source": "ascend",
@@ -1153,9 +1154,10 @@
    "target": "minimax",
    "type": "rivals",
    "from": "industry-map",
-   "url": "https://www.scmp.com/tech/big-tech/article/3356390/minimax-once-led-zhipu-hong-kongs-ai-stock-race-how-tables-have-turned",
+   "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
    "confidence": "reported",
-   "title": "SCMP, MiniMax once led Zhipu in Hong Kong's AI stock race. How the tables have turned"
+   "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\"",
+   "as_of": "2026-03-31"
   },
   {
    "source": "figure",
@@ -1620,7 +1622,9 @@
    "type": "invests_in",
    "from": "baseline-2026-08",
    "confidence": "verified",
-   "url": "https://aibusiness.com/foundation-models/reflection-ai-raises-2b-nvidia-leads-open-source-push"
+   "url": "https://reflection.ai/blog/frontier-open-intelligence",
+   "title": "Reflection (company blog), Building Frontier Open Intelligence Accessible to All - names NVIDIA among the investors in its $2B round, announced 2025-10-09 at an $8B valuation with NVIDIA leading",
+   "as_of": "2025-10-09"
   },
   {
    "source": "nvidia",
@@ -1900,11 +1904,10 @@
    "target": "alibaba",
    "type": "rivals",
    "from": "baseline-2026-08",
-   "confidence": "reported",
-   "url": "https://www.bloomberg.com/news/articles/2024-05-21/alibaba-sparks-china-ai-price-war-with-spate-of-steep-discounts",
-   "title": "Bloomberg, Alibaba Sparks China AI Price War With Spate of Steep Discounts (Baidu matched within hours)",
-   "as_of": "2024-05-21",
-   "checked": "2026-11-09"
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\"",
+   "as_of": "2025-12-31"
   },
   {
    "source": "clio",
@@ -3920,7 +3923,9 @@
    "type": "commits_to",
    "from": "datapass-2026-10-22",
    "confidence": "verified",
-   "url": "https://www.investing.com/news/company-news/amkor-announces-13-billion-expansion-deal-with-nvidia-in-korea-93CH-4962647"
+   "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-and-nvidia-advance-strategic-partnership-ai",
+   "title": "Amkor Technology (company release), Amkor Technology and NVIDIA Advance Strategic Partnership for AI Infrastructure - a $1.3B South Korea advanced packaging and test agreement on top of the $1.5B Arizona partnership of 2026-07-23, taking the multi-year commitments to $3B",
+   "as_of": "2026-10-21"
   },
   {
    "source": "vertex",
@@ -7029,7 +7034,117 @@
    "url": "https://www.vastdata.com/blog/the-story-of-vast-and-xai",
    "title": "VAST Data (company blog), The Story of VAST and xAI - VAST says it is the data platform behind xAI's Colossus cluster in Memphis, fuelling its data processing and model training, and that xAI has run its data and workloads on the VAST Data Platform since Colossus was first built. The page carries NO date, so as_of is the date read; xAI has never stated the arrangement, hence reported",
    "as_of": "2026-12-16"
+  },
+  {
+   "source": "anthropic",
+   "target": "coreweave",
+   "type": "rents",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://www.coreweave.com/news/coreweave-announces-multi-year-agreement-with-anthropic",
+   "as_of": "2026-04-10",
+   "title": "CoreWeave (company release), CoreWeave Announces Multi-Year Agreement With Anthropic - a multi-year agreement to support the development and deployment of Claude models, with Anthropic running production-scale workloads on CoreWeave's platform and capacity coming online from later in 2026; no value disclosed"
+  },
+  {
+   "source": "mistral",
+   "target": "coreweave",
+   "type": "rents",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-First-Quarter-2026-Results/",
+   "as_of": "2026-05-07",
+   "title": "CoreWeave (Q1 2026 results release), names expanded relationships with existing enterprise and AI-native customers including Cohere, Jane Street and Mistral; no value disclosed"
+  },
+  {
+   "source": "reflection",
+   "target": "alphabet",
+   "type": "rents",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://reflection.ai/blog/introducing-beam",
+   "as_of": "2026-10-05",
+   "title": "Reflection (company blog), Introducing Beam: Reflection's 501B open-weight model - the reinforcement-learning sandbox fleet behind Beam peaked at 883,006 vCPUs across 23 clusters on Google Cloud and AWS"
+  },
+  {
+   "source": "reflection",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://reflection.ai/blog/introducing-beam",
+   "as_of": "2026-10-05",
+   "title": "Reflection (company blog), Introducing Beam: Reflection's 501B open-weight model - the reinforcement-learning sandbox fleet behind Beam peaked at 883,006 vCPUs across 23 clusters on Google Cloud and AWS"
+  },
+  {
+   "source": "baidu",
+   "target": "tencent",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+   "as_of": "2025-12-31",
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+  },
+  {
+   "source": "baidu",
+   "target": "bytedance",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+   "as_of": "2025-12-31",
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+  },
+  {
+   "source": "baidu",
+   "target": "huawei",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
+   "as_of": "2025-12-31",
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+  },
+  {
+   "source": "zhipu",
+   "target": "deepseek",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "reported",
+   "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
+   "as_of": "2026-03-31",
+   "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\""
+  },
+  {
+   "source": "zhipu",
+   "target": "moonshot",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "reported",
+   "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
+   "as_of": "2026-03-31",
+   "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\""
+  },
+  {
+   "source": "zhipu",
+   "target": "bytedance",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "reported",
+   "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
+   "as_of": "2026-03-31",
+   "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\""
+  },
+  {
+   "source": "zhipu",
+   "target": "alibaba",
+   "type": "rivals",
+   "from": "datapass-2026-12-17",
+   "confidence": "reported",
+   "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
+   "as_of": "2026-03-31",
+   "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\""
   }
  ],
- "as_of": "2026-12-14"
+ "as_of": "2026-12-17"
 }
