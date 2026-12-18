@@ -1560,7 +1560,9 @@
    "type": "fabricated_by",
    "from": "baseline-2026-08",
    "confidence": "verified",
-   "url": "https://www.datacenterdynamics.com/en/news/lightmatter-turns-to-globalfoundries-to-bring-photonics-interconnect-to-market-in-2025/"
+   "url": "https://lightmatter.co/press-release/lightmatter-unveils-passage-m1000-photonic-superchip-worlds-fastest-ai-interconnect/",
+   "title": "Lightmatter (company release), Lightmatter Unveils Passage M1000 Photonic Superchip - the M1000 is built on the GF Fotonix silicon photonics platform, which puts photonic components and CMOS logic on one wafer",
+   "as_of": "2025-04-01"
   },
   {
    "source": "coreweave",
@@ -2088,10 +2090,10 @@
    "target": "fluidstack",
    "type": "commits_to",
    "from": "expansion-2026-08",
-   "confidence": "reported",
-   "url": "https://siliconangle.com/2026/02/20/google-reportedly-invest-100m-ai-cloud-operator-fluidstack/",
-   "title": "siliconangle.com, Google could reportedly invest $100M in AI cloud operator Fluidstack - SiliconANGLE",
-   "as_of": "2026-02-21"
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "title": "Hut 8 Form 10-Q for the quarter ended 2026-09-30 - Google LLC provides a financial backstop for the rent Fluidstack USA IV Inc. owes under the River Bend lease",
+   "as_of": "2026-09-30"
   },
   {
    "source": "nvidia",
@@ -3399,11 +3401,11 @@
    "type": "rents",
    "from": "datapass-2026-10-09",
    "confidence": "verified",
-   "url": "https://canada.hut8.com/resources/press-releases/hut-8-signs-15-year-245-mw-ai-data-center-lease-at-river-bend-campus-with-total-contract-value-of-usd7-0-billion",
-   "title": "canada.hut8.com, Hut 8 $7 Billion Deal with Fluidstack and Anthropic",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "title": "Hut 8 Form 10-Q for the quarter ended 2026-09-30 - the River Bend data center is leased in its entirety to Fluidstack USA IV Inc. under a 15-year triple-net lease for 245 MW of IT capacity",
    "amount": "$7.0B over 15 years",
    "amount_musd": 7000,
-   "as_of": "2025-12-17"
+   "as_of": "2026-09-30"
   },
   {
    "source": "alphabet",
@@ -3411,9 +3413,9 @@
    "type": "commits_to",
    "from": "datapass-2026-10-09",
    "confidence": "verified",
-   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925122052/hut-20251217xex99d1.htm",
-   "as_of": "2025-12-17",
-   "title": "Hut 8 8-K, filed 2025-12-17 (names Alphabet)"
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "as_of": "2026-09-30",
+   "title": "Hut 8 Form 10-Q for the quarter ended 2026-09-30 - the River Bend lease is supported by a financial backstop provided by Google LLC for rent payments and certain other financial obligations"
   },
   {
    "source": "nvidia",
@@ -7144,7 +7146,17 @@
    "url": "https://uk.finance.yahoo.com/news/chinas-zhipu-posts-132-rise-103512156.html",
    "as_of": "2026-03-31",
    "title": "Reuters (via Yahoo Finance), China's Zhipu posts 132% rise in annual revenue on AI boom - \"Zhipu ... competes with startups such as MiniMax, Moonshot AI and DeepSeek, as well as internet giants ByteDance and Alibaba\""
+  },
+  {
+   "source": "fal",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-18",
+   "confidence": "verified",
+   "url": "https://blog.fal.ai/introducing-h3-max-by-fal/",
+   "title": "fal (company blog), Introducing H3 Max by fal - H3 Max was trained and served entirely on NVIDIA GB200 NVL72 systems, the training run on a cluster of interconnected GB200 NVL72 nodes on fal Compute",
+   "as_of": "2026-08-27"
   }
  ],
- "as_of": "2026-12-17"
+ "as_of": "2026-12-18"
 }
