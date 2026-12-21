@@ -7279,7 +7279,8 @@
    "confidence": "verified",
    "url": "https://poolside.ai/blog/unveiling-our-partnership-with-aws",
    "title": "Poolside (company blog), Unveiling Poolside's first-party partnership with AWS - Poolside says it is leveraging AWS Trainium chips to power inference for its malibu and point foundation models, which can be powered by Trainium or NVIDIA parts, and that its models can be contracted directly from AWS",
-   "as_of": "2024-12-04"
+   "as_of": "2024-12-04",
+   "checked": "2026-12-21"
   },
   {
    "source": "huggingface",
@@ -7340,6 +7341,56 @@
    "url": "https://trust.modal.com/",
    "title": "Modal (company trust center), subprocessor update published 2026-05-07 adding Lambda Labs as a new cloud hosting provider",
    "as_of": "2026-05-07"
+  },
+  {
+   "source": "openai",
+   "target": "firmus",
+   "type": "rents",
+   "from": "datapass-2026-12-21",
+   "confidence": "verified",
+   "url": "https://firmus.co/newsroom/firmus-surpasses-900-mw-contracted-capacity-adds-openai-as-anchor-customer-and-expands-into-malaysia",
+   "title": "Firmus (company newsroom), Firmus surpasses 900 MW contracted capacity, adds OpenAI as anchor customer and expands into Malaysia - a multi-year agreement under which OpenAI reserves dedicated AI compute at two Firmus AI Factory sites in Malaysia, becoming an anchor customer; financial terms not disclosed",
+   "as_of": "2026-09-08"
+  },
+  {
+   "source": "meta",
+   "target": "firmus",
+   "type": "rents",
+   "from": "datapass-2026-12-21",
+   "confidence": "verified",
+   "url": "https://firmus.co/newsroom/firmus-and-meta-announce-strategic-ai-infrastructure-agreements-across-asia-pacific",
+   "title": "Firmus (company newsroom), Firmus and Meta announce strategic AI infrastructure agreements across Asia-Pacific - GPU compute capacity at Firmus AI factories in Southeast Asia on NVIDIA's DSX platform, with contracted capacity plus expansion options and Meta already running GB300 NVL72 systems at Firmus's Melbourne facility; neither capacity nor value disclosed",
+   "as_of": "2026-09-29"
+  },
+  {
+   "source": "azureai",
+   "target": "meta",
+   "type": "builds_on",
+   "from": "datapass-2026-12-21",
+   "confidence": "verified",
+   "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214",
+   "title": "Microsoft Foundry blog, Announcing availability of Muse models from Meta in Microsoft Foundry - Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1 generally available in Microsoft Foundry with Global Standard per-token pricing (the page's own pricing table still prints Public Preview beside the GA sentence)",
+   "as_of": "2026-12-18"
+  },
+  {
+   "source": "vercel",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-21",
+   "confidence": "verified",
+   "url": "https://vercel.com/docs/security/compliance",
+   "title": "Vercel (own security and compliance docs, undated - read 2026-12-21), states that Vercel uses AWS Global Accelerator and its Anycast network to reroute traffic on a regional failure, that functions run with multi-availability-zone redundancy, and that customer data is encrypted using AWS Key Management Service in Vercel's infrastructure",
+   "as_of": "2026-12-21"
+  },
+  {
+   "source": "vercelgw",
+   "target": "tml",
+   "type": "routes",
+   "from": "datapass-2026-12-21",
+   "confidence": "verified",
+   "url": "https://vercel.com/changelog/inkling-from-thinking-machines-is-now-available-on-ai-gateway",
+   "title": "Vercel (company changelog), Inkling from Thinking Machines is now available on AI Gateway - Vercel's own model page states Inkling became available on AI Gateway on 2026-07-15, and later changelog entries add Inkling Small and Inkling 2 Small",
+   "as_of": "2026-07-15"
   }
  ],
  "as_of": "2026-12-19"

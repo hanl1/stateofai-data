@@ -1514,9 +1514,17 @@
    "kind": "company",
    "signal": "agent databases",
    "role": "Open-source Postgres platform that has become the database layer AI coding agents deploy to: more than 60% of new databases on it are launched by AI tools, AI coding agents - led by Anthropic's Claude Code - now deploy the majority of them, database creation was up about 600% year on year to June 2026, and it adds more than 1M users and 4M databases a month. Agreed on 2026-10-02 to acquire Turso, which serves high volumes of databases for agentic workloads, for undisclosed terms, announced alongside a $150M round led by GIC with Alphabet's CapitalG, IronArc and SquarePeg that states NO valuation and partly funds employee liquidity - so the mark is the June 2026 Series F, not the October round. Total capital raised is past $1B.",
-   "confidence": "reported",
+   "confidence": "verified",
    "valuation_musd": 10500,
    "sources": [
+    {
+     "title": "Supabase (company blog), Supabase Series F - states a $500M Series F at a $10B PRE-money valuation led by GIC, all existing investors following, Stripe investing a second time and Georgian and Salesforce Ventures new; the company's own PRNewswire release of the same day states the $10.5B POST-money carried here, so the post is the release's own figure and not this map's arithmetic (release read through search corroboration only)",
+     "url": "https://supabase.com/blog/supabase-series-f",
+     "as_of": "2026-06-04",
+     "backs": [
+      "valuation"
+     ]
+    },
     {
      "title": "Supabase, $500M Series F at a $10.5B post-money led by GIC, with Accel, Y Combinator, Craft, Felicis, Peak XV and Coatue following, Stripe investing a second time and Salesforce Ventures new (deal counsel Orrick's announcement; no company release with the figure surfaced)",
      "url": "https://www.orrick.com/en/News/2026/06/Supabase-Raises-500-Million-at-10-5-Billion-Valuation-to-Accelerate-Lead-in-Agentic-Infrastructure",
