@@ -7391,6 +7391,96 @@
    "url": "https://vercel.com/changelog/inkling-from-thinking-machines-is-now-available-on-ai-gateway",
    "title": "Vercel (company changelog), Inkling from Thinking Machines is now available on AI Gateway - Vercel's own model page states Inkling became available on AI Gateway on 2026-07-15, and later changelog entries add Inkling Small and Inkling 2 Small",
    "as_of": "2026-07-15"
+  },
+  {
+   "source": "microsoft",
+   "target": "micro1",
+   "type": "invests_in",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://www.micro1.ai/blog/q3",
+   "title": "micro1 (company blog), micro1 end of Q3 update - names Microsoft among the investors participating in the Series B that micro1 priced at a $4B valuation, led by Dream Ventures",
+   "as_of": "2026-10-12"
+  },
+  {
+   "source": "amd",
+   "target": "wayve",
+   "type": "invests_in",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://wayve.ai/press/series-d-extension/",
+   "title": "Wayve (company press release), Wayve Broadens Silicon Backing with $60M Investment from AMD, Arm and Qualcomm - a $60M extension of the $1.2B Series D, with the three chip companies to support the Wayve AI Driver running across their hardware platforms",
+   "as_of": "2026-04-15"
+  },
+  {
+   "source": "arm",
+   "target": "wayve",
+   "type": "invests_in",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://wayve.ai/press/series-d-extension/",
+   "title": "Wayve (company press release), Wayve Broadens Silicon Backing with $60M Investment from AMD, Arm and Qualcomm - a $60M extension of the $1.2B Series D, with Arm's executive framing it as its commitment to enabling advanced AI in vehicles",
+   "as_of": "2026-04-15"
+  },
+  {
+   "source": "qualcomm",
+   "target": "wayve",
+   "type": "invests_in",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://wayve.ai/press/series-d-extension/",
+   "title": "Wayve (company press release), Wayve Broadens Silicon Backing with $60M Investment from AMD, Arm and Qualcomm - the Qualcomm cheque is Qualcomm Ventures', alongside the March 2026 agreement to pre-integrate the Wayve AI Driver on Snapdragon Ride",
+   "as_of": "2026-04-15"
+  },
+  {
+   "source": "figma",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://www.figma.com/sub-processors/",
+   "title": "Figma (own sub-processor list, undated - read 2026-12-22), lists Amazon Web Services, Inc. as the cloud infrastructure provider for all Figma services, handling Customer Content, and separately as an AI model provider for Community, Figma AI and Figma Weave",
+   "as_of": "2026-12-22"
+  },
+  {
+   "source": "figma",
+   "target": "modal",
+   "type": "rents",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://www.figma.com/sub-processors/",
+   "title": "Figma (own sub-processor list, undated - read 2026-12-22), lists Modal Labs, Inc. as a cloud infrastructure provider for Figma Make in the United States, processing prompt inputs and the resulting model outputs",
+   "as_of": "2026-12-22"
+  },
+  {
+   "source": "legora",
+   "target": "alphabet",
+   "type": "routes",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://legora.com/newsroom/legora-and-google-cloud-bring-gemini-4-models-and-workspace-integration-to-legal-teams",
+   "title": "Legora (company newsroom), Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - legal teams can enable Gemini 4 Neon and Gemini 4 Carbon in Legora's Pro-tier model picker through Model Garden on the Gemini platform",
+   "as_of": "2026-12-08"
+  },
+  {
+   "source": "legora",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://legora.com/legal/eu-pre-approved-sub-processors",
+   "title": "Legora (own pre-approved sub-processor list, undated - read 2026-12-22), lists AWS through Amazon Web Services EMEA SARL for hosting, infrastructure and AI models in the EU, and AWS again for the United States and Asia-Pacific including hosting in Australia",
+   "as_of": "2026-12-22"
+  },
+  {
+   "source": "worldlabs",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-12-22",
+   "confidence": "verified",
+   "url": "https://worldlabs.ai/blog/amd-announcement",
+   "title": "World Labs (company blog), World Labs is Joining AMD - states that its partnership with AMD, which began the year before, covered model training and inference optimization on AMD GPUs",
+   "as_of": "2026-09-28"
   }
  ],
  "as_of": "2026-12-19"

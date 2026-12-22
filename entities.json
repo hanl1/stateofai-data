@@ -8583,6 +8583,48 @@
    "as_of": "2026-06-10",
    "domain": "tensorwave.com",
    "region": "us"
+  },
+  {
+   "id": "micro1",
+   "name": "micro1",
+   "sector": "data",
+   "layer": "data",
+   "kind": "company",
+   "signal": "agent data",
+   "role": "Expert-made training data, reinforcement-learning environments and agent evaluations sold to frontier AI labs, built on a vetted contractor network and its Cortex evaluation product. The $4B is the Series B price micro1 states in its own end-of-Q3 update of 2026-10-12, led by Dream Ventures with Microsoft, Javelin, Flybridge, G Squared, Up Partners and LG participating, alongside a roughly $25M tender for early employees; the company does not state the round's size and says it passed a $1B annual revenue run rate while profitable, up from the $500M post-money of the $35M Series A of September 2025. It agreed on 2026-12-21 to acquire OpenHands, the open-source coding-agent platform, for more than $100M including retention, paid mostly in stock, with co-founders Robert Brennan and Graham Neubig and about 25 staff joining and OpenHands staying Apache 2.0; micro1 was already one of OpenHands' largest customers and wants the agent-interaction data behind it for Cortex. Business Insider reports, attributing the figure to the company, that the shares issued in that deal value micro1 at $8B, which would double the carried mark, but the deal has not closed and no party statement carrying that figure reaches this map, so the October Series B price stands. Scale AI, Surge AI and Mercor are the competitors it is written about beside.",
+   "confidence": "verified",
+   "valuation_musd": 4000,
+   "sources": [
+    {
+     "title": "micro1 (company blog), micro1 end of Q3 update - states that micro1 priced its Series B at a $4B valuation with a ~$25M employee tender, led by Dream Ventures with Microsoft, Javelin, Flybridge, G Squared, Up Partners and LG participating, and that it passed a $1B annual run rate",
+     "url": "https://www.micro1.ai/blog/q3",
+     "as_of": "2026-10-12",
+     "backs": [
+      "valuation",
+      "role",
+      "signal"
+     ]
+    },
+    {
+     "title": "micro1 (company release via Business Wire), micro1 Acquires OpenHands - the OpenHands acquisition at more than $100M including retention, paid mostly in stock, with Robert Brennan and Graham Neubig joining",
+     "url": "https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands",
+     "as_of": "2026-12-21",
+     "backs": [
+      "role"
+     ]
+    },
+    {
+     "title": "TechCrunch, micro1, a competitor to Scale AI, raises funds at $500M valuation - prior mark, the $35M Series A",
+     "url": "https://techcrunch.com/2025/09/12/micro1-a-competitor-to-scale-ai-raises-funds-at-500m-valuation/",
+     "as_of": "2025-09-12",
+     "backs": [
+      "role"
+     ]
+    }
+   ],
+   "as_of": "2026-10-12",
+   "domain": "micro1.ai",
+   "region": "us"
   }
  ],
  "verified_at": "2026-12-22"
