@@ -50,7 +50,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "enterprise search",
-   "role": "Indexes internal company data across tools; enterprise knowledge retrieval. Two of the strategic investors in its February 2024 Series D are on this map's supply chain rather than in it: Databricks Ventures and Workday Ventures both took part in the over-$200M round led by Kleiner Perkins and Lightspeed at a $2.2B valuation, alongside Capital One Ventures and Citi. Its product ties to those partners are integrations rather than relationships the map draws: Glean queries Databricks AI/BI Genie and Snowflake Cortex Analyst from inside Glean Assistant under each platform's own permissions, and it was named Databricks' 2026 ISV AI Visionary Partner of the Year. The $7.2B mark is the June 2025 Series F; two pre-IPO trackers print a 2026 round that no primary carries.",
+   "role": "Indexes internal company data across tools; enterprise knowledge retrieval. Two of the strategic investors in its February 2024 Series D are on this map's supply chain rather than in it: Databricks Ventures and Workday Ventures both took part in the over-$200M round led by Kleiner Perkins and Lightspeed at a $2.2B valuation, alongside Capital One Ventures and Citi. Its product ties to those partners are integrations rather than relationships the map draws: Glean queries Databricks AI/BI Genie and Snowflake Cortex Analyst from inside Glean Assistant under each platform's own permissions, and it was named Databricks' 2026 ISV AI Visionary Partner of the Year. The $7.2B mark is the June 2025 Series F; two pre-IPO trackers print a 2026 round that no primary carries. Its own documentation settles the compute and model legs the map had been missing: the deployment docs state that Glean Hosted uses GCP as its cloud provider, with Customer Hosted deployed in the customer's own GCP or AWS environment, and the Model Hub supports OpenAI, Anthropic, Google and Amazon models, Gemini reached through Vertex AI and OpenAI models through Azure or OpenAI directly. Open models hosted on Baseten, among them GLM 5.3 and Kimi K3, are available through the Glean Universal Model Key, and Glean's subprocessor list names Baseten Labs and Modal Labs as LLM providers while describing Google, AWS and Microsoft together as \"Cloud Service Provider / LLM Provider\", which is why only the GCP leg is drawn.",
    "confidence": "verified",
    "valuation_musd": 7200,
    "sources": [
@@ -68,6 +68,14 @@
      "as_of": "2025-06-10",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Glean (company docs), Glean deployment models and Set up LLMs - state that Glean Hosted uses GCP as its cloud provider and that the Model Hub supports OpenAI, Anthropic, Google and Amazon models",
+     "url": "https://docs.glean.com/get-started/prepare/about-deployment",
+     "as_of": "2026-12-23",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -837,7 +845,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "GTM data",
-   "role": "Go-to-market data enrichment and outbound automation; 17,000+ customers including Google, OpenAI, Anthropic and Stripe. Its own docs make it a model router as well as a data product: Claygent, the agent that researches each record on the web, and the consolidated Use AI enrichment column both let the customer pick frontier models from OpenAI, Anthropic or Google, or Clay's own flat-priced models, with an Auto mode that sends each row to a model Clay chooses. Customers may connect their own OpenAI or Anthropic API keys and are then billed by those providers directly, and Clay says its contracts with every AI provider prohibit training on customer data.",
+   "role": "Go-to-market data enrichment and outbound automation; 17,000+ customers including Google, OpenAI, Anthropic and Stripe. Its own docs make it a model router as well as a data product: Claygent, the agent that researches each record on the web, and the consolidated Use AI enrichment column both let the customer pick frontier models from OpenAI, Anthropic or Google, or Clay's own flat-priced models, with an Auto mode that sends each row to a model Clay chooses. Customers may connect their own OpenAI or Anthropic API keys and are then billed by those providers directly, and Clay says its contracts with every AI provider prohibit training on customer data. Its trust centre, last updated 2026-11-21, lists Amazon Web Services as Clay's cloud provider in the United States, and its AI documentation puts customer processing in AWS US-East; enterprise customers can also route supported AI actions through Amazon Bedrock rather than straight to the model provider.",
    "confidence": "verified",
    "valuation_musd": 7100,
    "sources": [
@@ -855,6 +863,14 @@
      "as_of": "2026-09-09",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Clay (company trust centre, updated 2026-11-21), Trust Center - lists Amazon Web Services as Clay's cloud provider in the USA",
+     "url": "https://trust.clay.com/",
+     "as_of": "2026-11-21",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -1449,7 +1465,7 @@
    "layer": "agent",
    "kind": "company",
    "signal": "Devin",
-   "role": "Autonomous software engineering agent; absorbed Windsurf. Raised over $3B at a $78B valuation on 2026-12-03, its third round of the year and triple the $26B of May, led by existing backers Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Its own post puts the revenue run-rate at over $1.4B, up from nearly $900M at the September round, with Devin Bots its fastest-growing product and about 20% of Devin sessions now security work alongside Devin Security 2.0.",
+   "role": "Autonomous software engineering agent; absorbed Windsurf. Raised over $3B at a $78B valuation on 2026-12-03, its third round of the year and triple the $26B of May, led by existing backers Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Its own post puts the revenue run-rate at over $1.4B, up from nearly $900M at the September round, with Devin Bots its fastest-growing product and about 20% of Devin sessions now security work alongside Devin Security 2.0. It has bought two security companies in under two months and disclosed a price for neither: Corridor on 2026-10-28, and on 2026-12-16 Zellic, the audit firm behind work for the Solana Foundation, Polymarket and Zcash, together with V12, the autonomous application-security agent Zellic had spun out. Cognition gave no price, no form of payment and no closing date for the Zellic deal, so there is nothing to draw.",
    "confidence": "verified",
    "valuation_musd": 78000,
    "sources": [
@@ -1665,7 +1681,7 @@
    "layer": "agent",
    "kind": "company",
    "signal": "10T+ tok/day",
-   "role": "Model router across providers; owns no GPUs. One API, no lock-in. Being acquired by Stripe for over $7B; continues to operate independently. The price has never been disclosed by either party and the reports do not agree: Bloomberg said over $7B (2026-08-16), which is the floor the map carries; the New York Times is relayed as putting it at about $7.5B with $1.5B of that earmarked for the founders and $6B for investors, a figure Forbes repeated on 2026-09-15 as \"a reported $7-7.5B\"; and Axios put it above $8B. No figure appears in a company release or filing and the NYT breakdown could not be read from its own page, so the mark stays at the Bloomberg floor until the close settles it.",
+   "role": "Model router across providers; owns no GPUs. One API, no lock-in. Being acquired by Stripe for over $7B; continues to operate independently. The price has never been disclosed by either party and the reports do not agree: Bloomberg said over $7B (2026-08-16), which is the floor the map carries; the New York Times is relayed as putting it at about $7.5B with $1.5B of that earmarked for the founders and $6B for investors, a figure Forbes repeated on 2026-09-15 as \"a reported $7-7.5B\"; and Axios put it above $8B. No figure appears in a company release or filing and the NYT breakdown could not be read from its own page, so the mark stays at the Bloomberg floor until the close settles it. Its own providers page carries four more counterparties this map already holds and had never drawn: Azure at 91 models, Baseten at 21, Nebius Token Factory at 19 and Cerebras at 3, beside the Bedrock and Vertex legs drawn in October. The page is a live list with no date on it.",
    "confidence": "reported",
    "valuation_musd": 7000,
    "sources": [
@@ -1699,6 +1715,14 @@
      "as_of": "2026-08-19",
      "backs": [
       "signal"
+     ]
+    },
+    {
+     "title": "OpenRouter (company site), Providers - lists Azure, Baseten, Nebius Token Factory and Cerebras among the providers it serves models through, with a model count for each",
+     "url": "https://openrouter.ai/providers",
+     "as_of": "2026-12-23",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -5089,7 +5113,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "auto AI · CN",
-   "role": "China's leading automotive AI chipmaker (Journey series); 20+ OEM partners.",
+   "role": "China's leading automotive AI chipmaker, whose Journey series of driving SoCs ships through more than 20 OEM partners and which now also licenses the designs so a customer can choose its own foundry. It listed in Hong Kong on 2024-10-24 at HK$3.99 a share, raising about HK$5.4B (US$696M) in the city's largest IPO of that year. Four cornerstone investors took about $219.8M of the deal, and two of them are on this map: Alibaba's Alisoft China Holding and Baidu's Hong Kong arm bid $50M each, per the company's filings as reported by Reuters, alongside a company tied to CMA CGM's Rodolphe Saade and a Ningbo government-backed fund. It is fabless and the Journey 6 family is widely attributed to TSMC, but neither company states the foundry or the process node and third-party listings split between 7 nm and 5 nm, so no fabricated_by edge is drawn; the same gap has kept Moore Threads at one edge. US export rules are the live exposure, with TSMC reported to be halting affected orders at 16 nm and below where a customer has no US licence.",
    "confidence": "verified",
    "valuation_musd": 7427,
    "sources": [
@@ -5099,6 +5123,14 @@
      "as_of": "2026-12-23",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Reuters (via China Daily Hong Kong), Horizon Robotics seeks $696m in HK IPO, would be city's largest in 2024 - reports from the company's filings that Alibaba's Alisoft China Holding and Baidu's Hong Kong arm each bid $50M as cornerstone investors, within about $219.8M taken by four cornerstone investors",
+     "url": "https://www.chinadailyhk.com/hk/article/595453",
+     "as_of": "2024-10-24",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -5810,7 +5842,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "$700M ARR",
-   "role": "Market-intelligence search over filings, transcripts, broker research and expert-call transcripts; Generative Search, Deep Research and the SuperAnalyst agent for finance teams. $350M at $7.5B in June 2026 led by Vitruvian, Accenture and JP Morgan Asset Management, with CapitalG among the investors, on about $600M of ARR. It does not train a frontier model of its own: its published security documentation says an AI gateway routes customer queries to third-party models from Anthropic, OpenAI and Google Gemini under contractual zero data retention, reached through private links rather than public endpoints, alongside in-house domain models for retrieval, ranking, embedding and financial language. It closed a $700M revolving credit facility announced 2026-12-03, arranged by JP Morgan with Goldman Sachs and including a $200M IPO accordion, which CEO Jack Kokko calls part of gearing up for a 2027 IPO; no underwriter, exchange or target valuation has been named. ARR has passed $700M, up more than 40% year over year, with net revenue retention above 125%. A revolver is borrowing capacity rather than a round, so the $7.5B June mark is unchanged.",
+   "role": "Market-intelligence search over filings, transcripts, broker research and expert-call transcripts; Generative Search, Deep Research and the SuperAnalyst agent for finance teams. $350M at $7.5B in June 2026 led by Vitruvian, Accenture and JP Morgan Asset Management, with CapitalG among the investors, on about $600M of ARR. It does not train a frontier model of its own: its published security documentation says an AI gateway routes customer queries to third-party models from Anthropic, OpenAI and Google Gemini under contractual zero data retention, reached through private links rather than public endpoints, alongside in-house domain models for retrieval, ranking, embedding and financial language. It closed a $700M revolving credit facility announced 2026-12-03, arranged by JP Morgan with Goldman Sachs and including a $200M IPO accordion, which CEO Jack Kokko calls part of gearing up for a 2027 IPO; no underwriter, exchange or target valuation has been named. ARR has passed $700M, up more than 40% year over year, with net revenue retention above 125%. A revolver is borrowing capacity rather than a round, so the $7.5B June mark is unchanged. Its own cloud security page names the computers behind it for the first time on this map: customer data sits by default in AWS us-east-1 and us-west-1, with eu-central-1 for customers who opt into EU residency, and AlphaSense describes AWS as an infrastructure provider like the other cloud services it uses.",
    "confidence": "verified",
    "valuation_musd": 7500,
    "region": "us",
@@ -5830,6 +5862,14 @@
      "as_of": "2026-12-03",
      "backs": [
       "signal"
+     ]
+    },
+    {
+     "title": "AlphaSense (company security pages), Cloud Security - states that customer data is held in AWS us-east-1 and us-west-1 by default, with eu-central-1 for EU residency",
+     "url": "https://www.alpha-sense.com/security/cloud-security/",
+     "as_of": "2026-12-23",
+     "backs": [
+      "role"
      ]
     }
    ],

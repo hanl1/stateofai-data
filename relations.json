@@ -7481,7 +7481,141 @@
    "url": "https://worldlabs.ai/blog/amd-announcement",
    "title": "World Labs (company blog), World Labs is Joining AMD - states that its partnership with AMD, which began the year before, covered model training and inference optimization on AMD GPUs",
    "as_of": "2026-09-28"
+  },
+  {
+   "source": "glean",
+   "target": "alphabet",
+   "type": "rents",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://docs.glean.com/get-started/prepare/about-deployment",
+   "title": "Glean (company docs), Glean deployment models - states that for Glean Hosted \"Glean uses GCP as its cloud provider\", with Customer Hosted deployed in the customer's own GCP or AWS environment; the page carries no date, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "glean",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://docs.glean.com/administration/managing-agents/set-up-llms",
+   "title": "Glean (company docs), Set up LLMs - states that Glean supports OpenAI, Anthropic, Google and Amazon models through its Model Hub, with OpenAI models reached through Azure or OpenAI directly; undated, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "glean",
+   "target": "deepmind",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://docs.glean.com/administration/managing-agents/set-up-llms",
+   "title": "Glean (company docs), Set up LLMs - states that Glean supports Google models through its Model Hub, with Gemini reached through Google Vertex AI; undated, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "glean",
+   "target": "baseten",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://docs.glean.com/administration/llms",
+   "title": "Glean (company docs), Supported LLMs - states that open models hosted on Baseten, among them GLM 5.3 and Kimi K3, are available through the Glean Universal Model Key; Glean's subprocessor list names Baseten Labs as an LLM provider. Undated, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "micro1",
+   "target": "scaleai",
+   "type": "rivals",
+   "from": "datapass-2026-12-23",
+   "confidence": "reported",
+   "url": "https://techcrunch.com/2025/12/04/micro1-a-scale-ai-competitor-touts-crossing-100m-arr",
+   "title": "TechCrunch, micro1, a Scale AI competitor, touts crossing $100M ARR - names Scale AI as the competitor micro1 is measured against",
+   "as_of": "2025-12-04"
+  },
+  {
+   "source": "alibaba",
+   "target": "horizon",
+   "type": "invests_in",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://www.chinadailyhk.com/hk/article/595453",
+   "title": "Reuters (via China Daily Hong Kong), Horizon Robotics seeks $696m in HK IPO, would be city's largest in 2024 - reports from the company's filings that Alibaba unit Alisoft China Holding was one of four cornerstone investors, bidding $50M, in the Hong Kong IPO",
+   "as_of": "2024-10-24",
+   "amount": "$50M cornerstone subscription",
+   "amount_musd": 50
+  },
+  {
+   "source": "baidu",
+   "target": "horizon",
+   "type": "invests_in",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://www.chinadailyhk.com/hk/article/595453",
+   "title": "Reuters (via China Daily Hong Kong), Horizon Robotics seeks $696m in HK IPO, would be city's largest in 2024 - reports from the company's filings that Baidu's Hong Kong arm was one of four cornerstone investors, bidding $50M, in the Hong Kong IPO",
+   "as_of": "2024-10-24",
+   "amount": "$50M cornerstone subscription",
+   "amount_musd": 50
+  },
+  {
+   "source": "alphasense",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://www.alpha-sense.com/security/cloud-security/",
+   "title": "AlphaSense (company security pages), Cloud Security - states that customer data sits by default in AWS us-east-1 and us-west-1, with eu-central-1 for customers opting into EU residency, and that AWS acts as AlphaSense's infrastructure provider; undated, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "clay",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://trust.clay.com/",
+   "title": "Clay (company trust centre, updated 2026-11-21), Trust Center - lists Amazon Web Services as Clay's cloud provider in the USA, and Clay's AI documentation puts customer processing in AWS US-East",
+   "as_of": "2026-11-21"
+  },
+  {
+   "source": "openrouter",
+   "target": "baseten",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/providers",
+   "title": "OpenRouter (company site), Providers - lists Baseten as a provider serving 21 models on OpenRouter; the live list carries no date, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "openrouter",
+   "target": "cerebras",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/providers",
+   "title": "OpenRouter (company site), Providers - lists Cerebras as a provider serving 3 models on OpenRouter; the live list carries no date, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "openrouter",
+   "target": "nebius",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/providers",
+   "title": "OpenRouter (company site), Providers - lists Nebius Token Factory as a provider serving 19 models on OpenRouter; the live list carries no date, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
+  },
+  {
+   "source": "openrouter",
+   "target": "azureai",
+   "type": "routes",
+   "from": "datapass-2026-12-23",
+   "confidence": "verified",
+   "url": "https://openrouter.ai/providers",
+   "title": "OpenRouter (company site), Providers - lists Azure as a provider serving 91 models on OpenRouter; the live list carries no date, so the as_of is the date it was read",
+   "as_of": "2026-12-23"
   }
  ],
- "as_of": "2026-12-19"
+ "as_of": "2026-12-23"
 }
