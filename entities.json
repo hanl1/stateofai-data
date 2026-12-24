@@ -2532,7 +2532,7 @@
     }
    ],
    "as_of": "2026-12-24",
-   "domain": "tencent.com",
+   "domain": "www.tencent.com",
    "region": "cn"
   },
   {
@@ -2666,7 +2666,7 @@
     }
    ],
    "as_of": "2026-12-24",
-   "domain": "baidu.com",
+   "domain": "www.baidu.com",
    "region": "cn"
   },
   {
@@ -4871,7 +4871,7 @@
     }
    ],
    "as_of": "2026-12-24",
-   "domain": "naura.com",
+   "domain": "www.naura.com",
    "region": "cn"
   },
   {
@@ -5043,7 +5043,7 @@
    "as_of": "2026-12-24",
    "ticker": "0020.HK",
    "valuation_live": true,
-   "domain": "sensetime.com",
+   "domain": "www.sensetime.com",
    "region": "cn"
   },
   {
@@ -5077,7 +5077,7 @@
    "as_of": "2026-12-24",
    "ticker": "002230.SZ",
    "valuation_live": true,
-   "domain": "iflytek.com",
+   "domain": "www.iflytek.com",
    "region": "cn"
   },
   {
@@ -7038,7 +7038,7 @@
     }
    ],
    "as_of": "2026-10-01",
-   "domain": "palebluedot.ai",
+   "domain": "www.palebluedot.ai",
    "region": "us"
   },
   {
