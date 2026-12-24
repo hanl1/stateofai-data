@@ -1627,7 +1627,7 @@
    "type": "invests_in",
    "from": "baseline-2026-08",
    "confidence": "verified",
-   "url": "https://reflection.ai/blog/frontier-open-intelligence",
+   "url": "https://reflection.ai/blog/building-frontier-open-intelligencence",
    "title": "Reflection (company blog), Building Frontier Open Intelligence Accessible to All - names NVIDIA among the investors in its $2B round, announced 2025-10-09 at an $8B valuation with NVIDIA leading",
    "as_of": "2025-10-09"
   },
@@ -3071,9 +3071,9 @@
    "target": "celero",
    "type": "invests_in",
    "from": "datapass-2026-10-01",
-   "confidence": "reported",
-   "url": "https://www.morningstar.com/news/business-wire/20260908708759/celero-communications-raises-275-million-series-c-following-validation-of-industrys-first-2nm-coherent-dsp-silicon",
-   "title": "Celero Communications press release (BusinessWire), Celero Communications Raises $275 Million Series C Following Validation of Industry's First 2nm Coherent DSP Silicon - led by Atreides Management, Valor Equity Partners and CapitalG (no post-money stated)",
+   "confidence": "verified",
+   "url": "https://capitalg.com/insights/doubling-down-on-celero/",
+   "title": "CapitalG (Alphabet's growth fund), Doubling Down on Celero - \"proud to co-lead Celero's $275M Series C\"",
    "as_of": "2026-09-08"
   },
   {
@@ -6336,8 +6336,8 @@
    "type": "builds_on",
    "from": "datapass-2026-12-05",
    "confidence": "verified",
-   "url": "https://basecamp-research.com/wp-content/uploads/2026/03/BCR-TGA.pdf",
-   "title": "Basecamp Research (company release), Basecamp Research Launches Trillion Gene Atlas - built with partners including NVIDIA, which supplies the compute behind the Atlas and will use Parabricks to speed up metagenomic assembly",
+   "url": "https://www.aap.com.au/aapreleases/cision20260318ae12650",
+   "title": "Basecamp Research (company release, via AAP), Basecamp Research Launches Trillion Gene Atlas to Scale AI-Designed Therapeutics - \"powered by NVIDIA AI infrastructure\"",
    "as_of": "2026-03-18"
   },
   {

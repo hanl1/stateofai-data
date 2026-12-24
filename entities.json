@@ -55,8 +55,8 @@
    "valuation_musd": 7200,
    "sources": [
     {
-     "title": "Glean press release, Glean raises $150M Series F at a $7.2B valuation, led by Wellington Management",
-     "url": "https://www.glean.com/press/glean-raises-150m-series-f-at-7-2b-valuation-to-accelerate-enterprise-ai-agent-innovation-globally",
+     "title": "Glean (company blog), Glean raises $150M Series F at $7.2B valuation to transform how companies use AI to accelerate innovation",
+     "url": "https://www.glean.com/blog/glean-series-f-announcement",
      "as_of": "2025-06-10",
      "backs": [
       "valuation"
@@ -715,7 +715,7 @@
    "sources": [
     {
      "title": "Suno (company blog), The Next Chapter for Suno (Series D at a $5.4 billion post-money valuation)",
-     "url": "https://blog.suno.com/blog/series-d-announcement",
+     "url": "https://suno.com/blog/series-d-announcement",
      "as_of": "2026-06-03",
      "backs": [
       "valuation"
@@ -3850,9 +3850,9 @@
      ]
     },
     {
-     "title": "Bloomberg, Microsoft Scraps UK Data Center Deal With Nscale, Telegraph Says (Loughton, Essex; Microsoft withdraws as anchor tenant for 23,040 GB300 GPUs)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-scraps-uk-data-center-083110363.html",
-     "as_of": "2026-10-18",
+     "title": "Silicon UK, on Microsoft pulling out of Nscale's Loughton data centre, where it was expected to be the anchor tenant",
+     "url": "https://www.silicon.co.uk/cloud/ai/microsoft-loughton-cancel-631918",
+     "as_of": "2026-10-20",
      "backs": [
       "role"
      ]
@@ -5216,8 +5216,8 @@
      ]
     },
     {
-     "title": "Financial Times, AI start-up Manus raises $500m after Meta's failed acquisition",
-     "url": "https://sg.finance.yahoo.com/news/ai-startup-manus-raises-500m-075135748.html",
+     "title": "SiliconANGLE, AI agent developer Manus raises $500M at reported $4B valuation (the $4B is Bloomberg's, from unnamed sources)",
+     "url": "https://siliconangle.com/2026/10/08/ai-agent-developer-manus-raises-500m-at-reported-4b-valuation/",
      "as_of": "2026-10-08",
      "backs": [
       "valuation"
@@ -6507,7 +6507,7 @@
    "sources": [
     {
      "title": "Prime Focus Limited, BSE/NSE disclosure: Prime Focus-backed Brahma AI raises $150 million at a $2 billion post-money valuation, led by Multiples",
-     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/87f1ddb9-073a-4c62-bc9d-d4d41d00a4f5.pdf",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/87f1ddb9-073a-4c62-bc9d-d4d41d00a4f5.pdf",
      "as_of": "2026-09-23",
      "backs": [
       "valuation"
@@ -6925,8 +6925,8 @@
    "valuation_musd": 3000,
    "sources": [
     {
-     "title": "Celero Communications press release (BusinessWire), Celero Communications Raises $275 Million Series C Following Validation of Industry's First 2nm Coherent DSP Silicon - led by Atreides Management, Valor Equity Partners and CapitalG (no post-money stated)",
-     "url": "https://www.morningstar.com/news/business-wire/20260908708759/celero-communications-raises-275-million-series-c-following-validation-of-industrys-first-2nm-coherent-dsp-silicon",
+     "title": "CapitalG (Alphabet's growth fund), Doubling Down on Celero - \"proud to co-lead Celero's $275M Series C\"",
+     "url": "https://capitalg.com/insights/doubling-down-on-celero/",
      "as_of": "2026-09-08",
      "backs": [
       "role"
