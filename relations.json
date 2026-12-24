@@ -4733,9 +4733,11 @@
    "type": "invests_in",
    "from": "datapass-2026-11-09",
    "confidence": "verified",
-   "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-   "title": "Anthropic, Anthropic raises $30 billion Series G (the round includes a portion of NVIDIA's previously announced investment)",
-   "as_of": "2026-02-12"
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+   "title": "Anthropic Form S-1/A (Amendment No. 2), filed 2026-11-10 - the $26.0B concurrent private placement of Class N non-voting common stock at the IPO price breaks down as Google and NVIDIA about $10B each, AMD $2.5B, Broadcom, Microsoft and Micron $1B each and TSMC $500M; NVIDIA subscribes for approximately $10B",
+   "as_of": "2026-11-10",
+   "amount": "approximately $10B of Class N stock at the IPO price",
+   "amount_musd": 10000
   },
   {
    "source": "anthropic",
@@ -7530,7 +7532,8 @@
    "confidence": "reported",
    "url": "https://techcrunch.com/2025/12/04/micro1-a-scale-ai-competitor-touts-crossing-100m-arr",
    "title": "TechCrunch, micro1, a Scale AI competitor, touts crossing $100M ARR - names Scale AI as the competitor micro1 is measured against",
-   "as_of": "2025-12-04"
+   "as_of": "2025-12-04",
+   "checked": "2026-12-24"
   },
   {
    "source": "alibaba",
@@ -7615,6 +7618,26 @@
    "url": "https://openrouter.ai/providers",
    "title": "OpenRouter (company site), Providers - lists Azure as a provider serving 91 models on OpenRouter; the live list carries no date, so the as_of is the date it was read",
    "as_of": "2026-12-23"
+  },
+  {
+   "source": "neura",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-24",
+   "confidence": "verified",
+   "url": "https://press.aboutamazon.com/aws/2026/4/neura-robotics-and-aws-enter-strategic-collaboration-to-accelerate-physical-ai-at-scale",
+   "title": "AWS newsroom (joint company release), NEURA Robotics and AWS enter strategic collaboration to accelerate Physical AI at scale - AWS becomes NEURA's primary cloud provider and hosts the Neuraverse platform, with NEURA Gym training environments linked to Amazon SageMaker",
+   "as_of": "2026-04-21"
+  },
+  {
+   "source": "tenstorrent",
+   "target": "nvidia",
+   "type": "rivals",
+   "from": "datapass-2026-12-24",
+   "confidence": "reported",
+   "url": "https://tenstorrent.com/newsroom/ai-software-startup-moreh-partners-with-ai-semiconductor-company-tenstorrent-to-challenge-nvidia-in-",
+   "title": "Tenstorrent newsroom (joint release with Moreh, PR Newswire 2024-11-18 dateline Seoul and Santa Clara), Moreh partners with Tenstorrent to challenge NVIDIA in AI data center market - names NVIDIA as the incumbent the Galaxy data-centre stack is built to compete with",
+   "as_of": "2024-11-18"
   }
  ],
  "as_of": "2026-12-23"
