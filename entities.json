@@ -709,7 +709,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "music gen",
-   "role": "Generative music; the leading text-to-song product. v6 models are trained under licence with Warner Music and BMG, with royalties paid to labels and publishers. Launched Suno Speech in public beta on 2026-10-02, generating spoken voices from scripts or prompts with optional background music, while the music generator remains the subject of lawsuits.",
+   "role": "Generative music; the leading text-to-song product. v6 models are trained under licence with Warner Music, BMG and Believe (with its self-release platform TuneCore), with royalties paid to labels and publishers. Launched Suno Speech in public beta on 2026-10-02, generating spoken voices from scripts or prompts with optional background music, while the music generator remains the subject of lawsuits.",
    "confidence": "verified",
    "valuation_musd": 5400,
    "sources": [
@@ -735,6 +735,14 @@
      "as_of": "2026-06-03",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Suno (company blog), A New Partnership with Believe and TuneCore (global strategic partnership; tracks made with the industry partner model distributable through Believe and TuneCore)",
+     "url": "https://suno.com/blog/believe-partnership",
+     "as_of": "2026-09-08",
+     "backs": [
+      "role"
      ]
     }
    ],
@@ -4563,7 +4571,7 @@
    "layer": "semi",
    "kind": "company",
    "signal": "HBM",
-   "role": "Memory maker; its high-bandwidth memory (HBM) is the second bottleneck after the GPUs themselves.",
+   "role": "Memory maker; its high-bandwidth memory (HBM) is the second bottleneck after the GPUs themselves. Announced on 2026-12-17 a $25B advanced packaging site at Marcy, New York, its first US packaging plant for HBM, with about 18,000 jobs and HBM production from 2031, and alongside it agreements with the silicon carbide maker Wolfspeed worth $600M in aggregate: a $200M equity investment in Wolfspeed common stock, a lease of cleanroom space in Wolfspeed's existing Marcy fab for a pilot line starting in 2028, a lease of adjacent land for the new packaging plant, and a joint development programme on silicon carbide and gallium nitride materials and devices.",
    "confidence": "verified",
    "valuation_musd": 859513,
    "ticker": "MU",
@@ -4575,6 +4583,14 @@
      "as_of": "2026-12-25",
      "backs": [
       "valuation"
+     ]
+    },
+    {
+     "title": "Micron (company release), Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory (names the $600M of Wolfspeed agreements and the $200M equity investment)",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+     "as_of": "2026-12-17",
+     "backs": [
+      "role"
      ]
     }
    ],
