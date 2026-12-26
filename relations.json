@@ -7639,6 +7639,66 @@
    "title": "Tenstorrent newsroom (joint release with Moreh, PR Newswire 2024-11-18 dateline Seoul and Santa Clara), Moreh partners with Tenstorrent to challenge NVIDIA in AI data center market - names NVIDIA as the incumbent the Galaxy data-centre stack is built to compete with",
    "as_of": "2024-11-18",
    "checked": "2026-12-25"
+  },
+  {
+   "source": "abnormal",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://abnormal.ai/legal/subprocessors",
+   "title": "Abnormal (own subprocessor list, undated - read 2026-12-26), lists Amazon Web Services, Inc. as its hosting and cloud services subprocessor, United States and Ireland (EU), with Amazon Bedrock named separately for AI features",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "abnormal",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://abnormal.ai/legal/subprocessors",
+   "title": "Abnormal (own subprocessor list, undated - read 2026-12-26), lists OpenAI OpCo, LLC as a core subprocessor for AI-enabled functionality, EEA and Switzerland for the European implementation",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "runway",
+   "target": "kling",
+   "type": "routes",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://docs.dev.runwayml.com/guides/models/",
+   "title": "Runway (own API documentation), Available AI Models - lists Kling 4.5 (kling_4_5) with Kling named as the provider, dated 2026-12-14 in the table, alongside Kling 4.0, 3.0 and O3 tiers",
+   "as_of": "2026-12-14"
+  },
+  {
+   "source": "runway",
+   "target": "bytedance",
+   "type": "routes",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://docs.dev.runwayml.com/guides/models/",
+   "title": "Runway (own API documentation), Available AI Models - lists Seedance 2.6 with ByteDance named as the provider, dated 2026-12-18 in the table, alongside the Seedance 2.5 and Seedream image families",
+   "as_of": "2026-12-18"
+  },
+  {
+   "source": "runway",
+   "target": "deepmind",
+   "type": "routes",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://docs.dev.runwayml.com/guides/models/",
+   "title": "Runway (own API documentation), Available AI Models - lists Veo 3.1 (veo3.1) with Google named as the provider, dated 2025-10-15 in the table, plus Veo 3.1 Fast and the Nano Banana image family",
+   "as_of": "2025-10-15"
+  },
+  {
+   "source": "higgsfield",
+   "target": "kling",
+   "type": "routes",
+   "from": "datapass-2026-12-26",
+   "confidence": "verified",
+   "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
+   "title": "Higgsfield (company release via PR Newswire), Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model - says Higgsfield today made Kling 4.5 Preview, the newest model from Kling AI, the video team at Kuaishou, available on its paid plans",
+   "as_of": "2026-12-23"
   }
  ],
  "as_of": "2026-12-23"
