@@ -1920,7 +1920,9 @@
    "type": "builds_on",
    "from": "baseline-2026-08",
    "confidence": "verified",
-   "url": "https://www.clio.com/features/legal-ai-software/"
+   "url": "https://www.clio.com/tos/subprocessors/",
+   "title": "Clio (own subprocessor list), Subprocessors - Microsoft Corporation (Azure Foundry) listed as an AI processor for Clio Manage, Clio Grow, Clio Draft and Clio Work, with Microsoft Corporation (Azure Cloud) listed separately as the host for Clio Operate (page carries no date, read 2026-12-27)",
+   "as_of": "2026-12-27"
   },
   {
    "source": "cyera",
@@ -2104,7 +2106,9 @@
    "type": "invests_in",
    "from": "expansion-2026-08",
    "confidence": "verified",
-   "url": "https://www.datacenterdynamics.com/en/news/optical-interconnect-startup-ayar-labs-closes-500m-funding-round-backed-by-nvidia-and-amd/"
+   "url": "https://ayarlabs.com/news/ayar-labs-closes-500m-series-e-accelerates-volume-production-of-co-packaged-optics/",
+   "title": "Ayar Labs (company release), Ayar Labs Closes $500M Series E, Accelerates Volume Production of Co-Packaged Optics - round led by Neuberger Berman, with NVIDIA named among the existing strategic investors; no cheque size and no valuation stated",
+   "as_of": "2026-03-03"
   },
   {
    "source": "amd",
@@ -2112,7 +2116,9 @@
    "type": "invests_in",
    "from": "expansion-2026-08",
    "confidence": "verified",
-   "url": "https://www.datacenterdynamics.com/en/news/optical-interconnect-startup-ayar-labs-closes-500m-funding-round-backed-by-nvidia-and-amd/"
+   "url": "https://ayarlabs.com/news/ayar-labs-closes-500m-series-e-accelerates-volume-production-of-co-packaged-optics/",
+   "title": "Ayar Labs (company release), Ayar Labs Closes $500M Series E, Accelerates Volume Production of Co-Packaged Optics - round led by Neuberger Berman, with AMD Ventures named among the existing strategic investors; no cheque size and no valuation stated",
+   "as_of": "2026-03-03"
   },
   {
    "source": "intel",
@@ -7687,8 +7693,8 @@
    "from": "datapass-2026-12-26",
    "confidence": "verified",
    "url": "https://docs.dev.runwayml.com/guides/models/",
-   "title": "Runway (own API documentation), Available AI Models - lists Veo 3.1 (veo3.1) with Google named as the provider, dated 2025-10-15 in the table, plus Veo 3.1 Fast and the Nano Banana image family",
-   "as_of": "2025-10-15"
+   "title": "Runway (own API documentation), Available AI Models - lists Nano Banana 3 (nano_banana_3) with Google named as the provider, dated 2026-12-08 in the table, beside Nano Banana Pro at 2026-04-30, Nano Banana at 2025-09-23 and Veo 3.1 at 2025-10-15; Runway's own changelog carries the same 2026-12-08 date for the model",
+   "as_of": "2026-12-08"
   },
   {
    "source": "higgsfield",
@@ -7699,7 +7705,47 @@
    "url": "https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
    "title": "Higgsfield (company release via PR Newswire), Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model - says Higgsfield today made Kling 4.5 Preview, the newest model from Kling AI, the video team at Kuaishou, available on its paid plans",
    "as_of": "2026-12-23"
+  },
+  {
+   "source": "clio",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-27",
+   "confidence": "verified",
+   "url": "https://www.clio.com/tos/subprocessors/",
+   "title": "Clio (own subprocessor list), Subprocessors - Amazon Web Services listed as the cloud host for Clio products and again as an AI processor via AWS Bedrock, with data locations in the United States and European Union (page carries no date, read 2026-12-27)",
+   "as_of": "2026-12-27"
+  },
+  {
+   "source": "clio",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-27",
+   "confidence": "verified",
+   "url": "https://www.clio.com/tos/subprocessors/",
+   "title": "Clio (own subprocessor list), Subprocessors - OpenAI, LLC listed as an AI processor for several Clio products including Docket Alarm, with data in the United States and European Union (page carries no date, read 2026-12-27)",
+   "as_of": "2026-12-27"
+  },
+  {
+   "source": "clio",
+   "target": "anthropic",
+   "type": "routes",
+   "from": "datapass-2026-12-27",
+   "confidence": "verified",
+   "url": "https://www.clio.com/tos/subprocessors/",
+   "title": "Clio (own subprocessor list), Subprocessors - Anthropic, Inc. listed as an AI processor for Clio Manage, Clio Grow, Clio Draft, Clio Work, Vincent AI and Clio Operate, data in the United States only (page carries no date, read 2026-12-27)",
+   "as_of": "2026-12-27"
+  },
+  {
+   "source": "clio",
+   "target": "baseten",
+   "type": "rents",
+   "from": "datapass-2026-12-27",
+   "confidence": "verified",
+   "url": "https://trust.clio.com/",
+   "title": "Clio Trust Centre (own page), subprocessor update adding Baseten Labs, Inc. for AI-enabled features - Baseten supplies the model hosting and inference infrastructure while Clio deploys and configures the models itself (update carries no date reachable here, read 2026-12-27)",
+   "as_of": "2026-12-27"
   }
  ],
- "as_of": "2026-12-23"
+ "as_of": "2026-12-27"
 }

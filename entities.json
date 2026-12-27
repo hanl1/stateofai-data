@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-19",
+ "as_of": "2026-12-27",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -187,7 +187,7 @@
    "layer": "app",
    "kind": "company",
    "signal": "legal practice",
-   "role": "Legal practice management adding AI across the workflow.",
+   "role": "Legal practice management adding AI across the workflow. Its own subprocessor list sorts its vendors by what each supplies: Amazon Web Services both hosts Clio products and acts as an AI processor through AWS Bedrock, Microsoft appears twice as Azure Cloud hosting Clio Operate and Azure Foundry as an AI processor for Clio Manage, Grow, Draft and Work, and OpenAI and Anthropic are named AI processors across the suite, Anthropic with data kept in the United States only. Its Trust Centre adds Baseten Labs for AI-enabled features, supplying the model hosting and inference infrastructure while Clio deploys and configures the models itself, and lists Google Cloud without saying what it supplies. None of those pages carries a date reachable here, so every leg takes the date read.",
    "confidence": "verified",
    "valuation_musd": 5000,
    "sources": [
@@ -5533,7 +5533,7 @@
    "layer": "chip",
    "kind": "company",
    "signal": "co-packaged optics",
-   "role": "Optical I/O between AI processors and memory - light instead of copper; backed by NVIDIA and AMD. Added $150M to the Series E (2026 primary total $650M) as co-packaged optics moves to volume production. Its TeraPHY chiplet is built on GlobalFoundries' 45nm silicon-photonics process, which Ayar helped shape and which GlobalFoundries and Ayar announced jointly in December 2020; the current 8 Tbps part is attributed to GF's 45SPCLO node by trade coverage rather than by either company, so no `fabricated_by` edge is drawn yet. Alchip and GUC, both ASIC houses tied to TSMC, handle integration into compute and switch packages, and TSMC's COUPE process is the stated path for the electrical die. Volume-production qualification is targeted for the end of 2027 with customer ramps in 2028.",
+   "role": "Optical I/O between AI processors and memory - light instead of copper; backed by NVIDIA and AMD. Added $150M to the Series E (2026 primary total $650M) as co-packaged optics moves to volume production. Its TeraPHY chiplet is built on GlobalFoundries' 45nm silicon-photonics process, which Ayar helped shape and which GlobalFoundries and Ayar announced jointly in December 2020; the current 8 Tbps part is attributed to GF's 45SPCLO node by trade coverage rather than by either company, so no `fabricated_by` edge is drawn yet. Alchip and GUC, both ASIC houses tied to TSMC, handle integration into compute and switch packages, and TSMC's COUPE process is the stated path for the electrical die: Ayar and MediaTek announced on 2026-12-02 that they have taped out a jointly developed portfolio of optical engines on COUPE, with MediaTek contributing SerDes and ASIC design and Ayar the optical engine design and volume-manufacturing work, but the companies call it a milestone toward first silicon for customer evaluations rather than silicon in hand, so no foundry or packaging edge is drawn yet. Volume-production qualification is targeted for the end of 2027 with customer ramps in 2028.",
    "confidence": "reported",
    "valuation_musd": 5000,
    "region": "us",
@@ -5930,7 +5930,7 @@
    "layer": "lab",
    "kind": "company",
    "signal": "JP frontier lab",
-   "role": "Tokyo lab building efficient models optimized for Japanese language and enterprise; founded by Transformer co-author Llion Jones. Japan's most valuable startup. Google took a financial stake and signed a strategic partnership on 2026-01-23, letting Sakana deeply integrate Gemini and Gemma into its products and targeting financial institutions and government together; the amount was not disclosed. Its Sakana Fugu multi-agent system is built on Google's Gemini Enterprise Agent Platform per Google Cloud's own Japanese customer page, which carries no date. NVIDIA announced on 2026-07-15 that it is working with Sakana to bring its open model stack, Nemotron included, into Fugu, which is a next-phase commitment rather than a live deployment. It has a three-year partnership with MUFG Bank, now its largest Japanese corporate investor, a long-term tie-up with Daiwa Securities, and Citigroup among its backers. CEO David Ha said on 2026-11-29 that there are no near-term IPO plans.",
+   "role": "Tokyo lab building efficient models optimized for Japanese language and enterprise; founded by Transformer co-author Llion Jones. Japan's most valuable startup. Google took a financial stake and signed a strategic partnership on 2026-01-23, letting Sakana deeply integrate Gemini and Gemma into its products and targeting financial institutions and government together; the amount was not disclosed. Its Sakana Fugu multi-agent system is built on Google's Gemini Enterprise Agent Platform per Google Cloud's own Japanese customer page, which carries no date. NVIDIA announced on 2026-07-15 that it is working with Sakana to bring its open model stack, Nemotron included, into Fugu, which is a next-phase commitment rather than a live deployment. It has a three-year partnership with MUFG Bank, now its largest Japanese corporate investor, a long-term tie-up with Daiwa Securities, and Citigroup among its backers. CEO David Ha said on 2026-11-29 that there are no near-term IPO plans. Japan's state research agency NEDO selected it on 2026-12-25, from five applicants, for a physical-AI and world-model project running from fiscal 2026 to fiscal 2028 against a fiscal-2026 budget ceiling of 22 billion yen; press accounts describe the money as trade-ministry research subsidies rather than equity, and the models and datasets built under it go to the government's multimodal foundation model project, so it prices nothing and draws nothing.",
    "confidence": "verified",
    "valuation_musd": 2650,
    "region": "apac",
