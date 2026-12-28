@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "note": "Verification pass 2026-07-27: 95 of 128 companies carry a sourced valuation. The remaining 33 keep sources:[] and are shown as unsourced in the UI. Divisions are never valued.",
  "entities": [
   {
@@ -7781,6 +7781,14 @@
    "confidence": "reported",
    "valuation_musd": 4000,
    "sources": [
+    {
+     "title": "Decart (company release), Decart Raises $300M: Tech Leaders Back the Company as Both Customers and Investors - $300M led by Radical Ventures with NVIDIA, Atreides, Valor, Adobe Ventures, Toyota Ventures and eBay Ventures new and Sequoia, Benchmark and Zeev returning; total raised past $450M and no valuation stated in the release",
+     "url": "https://decart.ai/publications/decart-raises-300m-tech-leaders-back-the-company-as-both-customers-and-investors",
+     "as_of": "2026-05-18",
+     "backs": [
+      "role"
+     ]
+    },
     {
      "title": "JNS, Israeli AI firm Decart raises $300 million at $4 billion valuation - Series B led by Radical Ventures, NVIDIA joining as a new investor",
      "url": "https://www.jns.org/news/world/israeli-ai-firm-decart-raises-300-million-at-4-billion-valuation",

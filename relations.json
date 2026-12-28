@@ -3670,10 +3670,10 @@
    "target": "decart",
    "type": "invests_in",
    "from": "datapass-2026-10-14",
-   "confidence": "reported",
-   "url": "https://www.jns.org/news/world/israeli-ai-firm-decart-raises-300-million-at-4-billion-valuation",
-   "title": "JNS, Israeli AI firm Decart raises $300 million at $4 billion valuation - Series B led by Radical Ventures, NVIDIA joining as a new investor",
-   "as_of": "2026-05-19"
+   "confidence": "verified",
+   "url": "https://decart.ai/publications/decart-raises-300m-tech-leaders-back-the-company-as-both-customers-and-investors",
+   "title": "Decart (company release), Decart Raises $300M: Tech Leaders Back the Company as Both Customers and Investors - NVIDIA named among the new investors in the Radical Ventures-led round",
+   "as_of": "2026-05-18"
   },
   {
    "source": "anthropic",
@@ -6705,7 +6705,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
    "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
-   "as_of": "2025-12-27"
+   "as_of": "2025-12-27",
+   "checked": "2026-12-28"
   },
   {
    "source": "intel",
@@ -6715,7 +6716,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
    "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
-   "as_of": "2025-12-27"
+   "as_of": "2025-12-27",
+   "checked": "2026-12-28"
   },
   {
    "source": "intel",
@@ -6725,7 +6727,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
    "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
-   "as_of": "2025-12-27"
+   "as_of": "2025-12-27",
+   "checked": "2026-12-28"
   },
   {
    "source": "intel",
@@ -6735,7 +6738,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
    "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - competition: its primary competitor in leading-edge semiconductor process technology is TSMC, only TSMC and Samsung can produce the leading-edge nodes it needs, and GlobalFoundries, UMC and SMIC primarily focus on mature process technologies",
-   "as_of": "2025-12-27"
+   "as_of": "2025-12-27",
+   "checked": "2026-12-28"
   },
   {
    "source": "intel",
@@ -6745,7 +6749,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
    "title": "Intel Form 10-K for the fiscal year ended 2025-12-27 - it has strategically utilized third-party foundry manufacturing capacity, including at one of its key foundry competitors, TSMC, for various tiles or an entire product",
-   "as_of": "2025-12-27"
+   "as_of": "2025-12-27",
+   "checked": "2026-12-28"
   },
   {
    "source": "cloudflare",
@@ -7745,7 +7750,207 @@
    "url": "https://trust.clio.com/",
    "title": "Clio Trust Centre (own page), subprocessor update adding Baseten Labs, Inc. for AI-enabled features - Baseten supplies the model hosting and inference infrastructure while Clio deploys and configures the models itself (update carries no date reachable here, read 2026-12-27)",
    "as_of": "2026-12-27"
+  },
+  {
+   "source": "ssi",
+   "target": "oracle",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.oracle.com/news/announcement/blog/executing-on-oracles-ai-investment-roadmap-2026-12-24/",
+   "title": "Oracle (company blog by CFO Hilary Maxson), Executing on Oracle's AI investment roadmap - \"More AI labs are also choosing OCI, including Safe Superintelligence, River AI and Advanced Machine Intelligence Labs\"; no capacity, value or term disclosed",
+   "as_of": "2026-12-24"
+  },
+  {
+   "source": "moonshot",
+   "target": "ascend",
+   "type": "builds_on",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "title": "Moonshot AI / Kimi (company tech blog), Kimi K3.2 Flash - the model \"has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890)\" with the aim of producing tokens efficiently without a drop in quality",
+   "as_of": "2026-12-22"
+  },
+  {
+   "source": "synthesia",
+   "target": "runway",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.synthesia.io/legal/subprocessors",
+   "title": "Synthesia (company subprocessor list, asset processing) - Runway AI, Inc. generates video from an image prompt; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "synthesia",
+   "target": "bfl",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.synthesia.io/legal/subprocessors",
+   "title": "Synthesia (company subprocessor list) - BFL GmbH (Black Forest Labs), Freiburg, processes text, audio and video inputs through hosted generative AI models; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "synthesia",
+   "target": "fal",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.synthesia.io/legal/subprocessors",
+   "title": "Synthesia (company subprocessor list) - Features & Labels, Inc. (fal.ai) processes text, audio and video inputs through hosted generative AI models; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "synthesia",
+   "target": "alphabet",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://www.synthesia.io/legal/subprocessors",
+   "title": "Synthesia (company subprocessor list, script processing) - Google Cloud EMEA Limited supplies text-to-speech, speech-to-text and machine translation of scripts; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "manus",
+   "target": "alphabet",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://trust.manus.im/subprocessors",
+   "title": "Manus (company trust centre subprocessor list) - Google Cloud Platform supplies cloud infrastructure and foundational models; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "manus",
+   "target": "microsoft",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://trust.manus.im/subprocessors",
+   "title": "Manus (company trust centre subprocessor list) - Microsoft Azure AI Foundry supplies cloud infrastructure; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "manus",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://trust.manus.im/subprocessors",
+   "title": "Manus (company trust centre subprocessor list) - Amazon Web Services supplies cloud infrastructure; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "manus",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://trust.manus.im/subprocessors",
+   "title": "Manus (company trust centre subprocessor list) - OpenAI supplies foundational models; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "amd",
+   "type": "builds_on",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/news/luma-runs-production-inference-on-amd-and-tensorwave",
+   "title": "Luma AI (company post), Luma Runs Production Inference on AMD and Tensorwave - thousands of AMD Instinct MI325X GPUs serve generation requests across Ray3.2, Uni-1 and Luma Agents",
+   "as_of": "2026-07-22"
+  },
+  {
+   "source": "luma",
+   "target": "tensorwave",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/news/luma-runs-production-inference-on-amd-and-tensorwave",
+   "title": "Luma AI (company post), Luma Runs Production Inference on AMD and Tensorwave - the AMD compute serving Luma's models comes from partners including TensorWave",
+   "as_of": "2026-07-22"
+  },
+  {
+   "source": "luma",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Amazon Web Services listed among its cloud hosting providers; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "microsoft",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Microsoft Azure listed among its cloud hosting providers; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "cloudflare",
+   "type": "rents",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Cloudflare listed among its cloud hosting providers; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "anthropic",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Anthropic listed among its model inference providers; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "together",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Together AI listed among its model inference providers; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "luma",
+   "target": "groq",
+   "type": "routes",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "title": "Luma AI (company subprocessor list) - Groq listed for content moderation and LLM work; page carries no last-updated date, so the as_of is the date read",
+   "as_of": "2026-12-28"
+  },
+  {
+   "source": "lightmatter",
+   "target": "synopsys",
+   "type": "designed_with",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lightmatter.co/press-release/lightmatter-collaborates-with-synopsys-to-integrate-advanced-interface-ip-with-its-passage-co-packaged-optics-platform/",
+   "title": "Lightmatter (company press release), Lightmatter Collaborates with Synopsys to Integrate Advanced Interface IP with Its Passage Co-Packaged Optics Platform - Synopsys 224G SerDes and UCIe IP for 3nm integrated into Passage 3D CPO, with Synopsys 3DIC Compiler, Lumerical and OptoCompiler used for electrical-photonic co-design",
+   "as_of": "2026-01-26"
+  },
+  {
+   "source": "lightmatter",
+   "target": "cadence",
+   "type": "designed_with",
+   "from": "datapass-2026-12-28",
+   "confidence": "verified",
+   "url": "https://lightmatter.co/press-release/lightmatter-and-cadence-collaborate-to-accelerate-optical-interconnect-for-ai-infrastructure/",
+   "title": "Lightmatter (company press release), Lightmatter and Cadence Collaborate to Accelerate Optical Interconnect for AI Infrastructure - Cadence optics-optimized high-speed SerDes and UCIe IP integrated with Lightmatter's Passage optical engine",
+   "as_of": "2026-01-26"
   }
  ],
- "as_of": "2026-12-27"
+ "as_of": "2026-12-28"
 }
