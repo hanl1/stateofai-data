@@ -7950,6 +7950,16 @@
    "url": "https://lightmatter.co/press-release/lightmatter-and-cadence-collaborate-to-accelerate-optical-interconnect-for-ai-infrastructure/",
    "title": "Lightmatter (company press release), Lightmatter and Cadence Collaborate to Accelerate Optical Interconnect for AI Infrastructure - Cadence optics-optimized high-speed SerDes and UCIe IP integrated with Lightmatter's Passage optical engine",
    "as_of": "2026-01-26"
+  },
+  {
+   "source": "vultr",
+   "target": "vastdata",
+   "type": "builds_on",
+   "from": "datapass-2026-12-29",
+   "confidence": "verified",
+   "url": "https://www.vastdata.com/customers/vultr",
+   "title": "VAST Data (company customer page), Vultr Powers Agentic AI Workloads with VAST Data - says Vultr powers its enterprise AI platform using the VAST AI OS and deploys the complete VAST AI OS as the core data backbone for its largest-scale production deployments; Vultr's own blog states the same tie (VAST Joins the Vultr Cloud Alliance, and Vultr and VAST Take AI Infrastructure Partnership to the Next Stage). Neither page carries a date, so as_of is the date read",
+   "as_of": "2026-12-29"
   }
  ],
  "as_of": "2026-12-28"
