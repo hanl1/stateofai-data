@@ -2515,9 +2515,10 @@
    "type": "builds_on",
    "from": "datapass-2026-09-11",
    "confidence": "verified",
-   "url": "https://www.cnbc.com/2026/09/11/chinese-nvidia-rival-enflame-stock-market-debut-ai.html",
-   "title": "cnbc.com, Chinese Nvidia rival Enflame soars 206% on stock market debut as AI demand stays hot",
-   "as_of": "2026-09-11"
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
+   "title": "SCMP, Tencent buys US$322m of Enflame chips and services, eyes more through 2028 amid US curbs (Enflame's Shanghai STAR Market disclosure of 2026-12-26: a Tencent entity bought RMB2.16B of AI accelerators, modules and services in the 11 months to November 2026, about 86% of comparable sales)",
+   "as_of": "2026-12-26",
+   "amount": "RMB2.16B (~$322M), Jan-Nov 2026"
   },
   {
    "source": "qualcomm",
@@ -4027,7 +4028,8 @@
    "confidence": "verified",
    "url": "https://www.pathos.com/pathos-ai-announces-strategic-collaborations-with-bristol-myers-squibb-and-tempus-ai-to-advance-ai-driven-drug-development-beginning-with-alzheimers-disease-and-other-neurological-conditions",
    "title": "Pathos AI, Pathos AI Announces Strategic Collaborations with Bristol Myers Squibb and Tempus AI to Advance AI-Driven Drug Development Beginning with Alzheimer's Disease and Other Neurological Conditions (company release; BMS leads the Series E, Tempus licenses neurology data)",
-   "as_of": "2026-10-23"
+   "as_of": "2026-10-23",
+   "amount": "$55M over 5 yrs"
   },
   {
    "source": "vertex",
@@ -7960,6 +7962,26 @@
    "url": "https://www.vastdata.com/customers/vultr",
    "title": "VAST Data (company customer page), Vultr Powers Agentic AI Workloads with VAST Data - says Vultr powers its enterprise AI platform using the VAST AI OS and deploys the complete VAST AI OS as the core data backbone for its largest-scale production deployments; Vultr's own blog states the same tie (VAST Joins the Vultr Cloud Alliance, and Vultr and VAST Take AI Infrastructure Partnership to the Next Stage). Neither page carries a date, so as_of is the date read",
    "as_of": "2026-12-29"
+  },
+  {
+   "source": "langchain",
+   "target": "microsoft",
+   "type": "rents",
+   "from": "datapass-2026-12-30",
+   "confidence": "verified",
+   "url": "https://docs.langchain.com/langsmith/cloud-regions",
+   "title": "LangChain (own docs), LangSmith Cloud regions - the managed Azure US region runs in Azure centralus (Iowa) on AKS, Azure Blob Storage, Azure Database for PostgreSQL and Azure Managed Redis, served at azure.smith.langchain.com (undated page, as_of is the date read)",
+   "as_of": "2026-12-30"
+  },
+  {
+   "source": "gimlet",
+   "target": "nvidia",
+   "type": "builds_on",
+   "from": "datapass-2026-12-30",
+   "confidence": "verified",
+   "url": "https://gimletlabs.ai/blog/gpus-to-wafers",
+   "title": "Gimlet Labs (own blog), From GPUs to Wafers: How Gimlet Built the First Heterogeneous Inference Cloud - NVIDIA GB300 NVL72 racks run prefill in production alongside Cerebras CS-3 decode in one datacentre (undated page, as_of is the date read)",
+   "as_of": "2026-12-30"
   }
  ],
  "as_of": "2026-12-28"
