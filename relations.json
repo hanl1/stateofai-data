@@ -166,7 +166,8 @@
    "from": "industry-map",
    "url": "https://venice.ai/privacy",
    "confidence": "verified",
-   "title": "Venice, Privacy (inference run by TEE partners NEAR AI Cloud and Phala Network)"
+   "title": "Venice, Privacy in Venice - TEE and end-to-end-encrypted models run inference inside a secure hardware enclave operated by external partners, currently NEAR AI Cloud and Phala Network; the page carries no date, so the as_of is the date read",
+   "as_of": "2026-12-31"
   },
   {
    "source": "venice",
@@ -725,10 +726,11 @@
    "target": "asml",
    "type": "equipped_by",
    "from": "industry-map",
-   "url": "https://news.bloombergtax.com/mergers-and-acquisitions/sk-hynix-to-buy-8-billion-of-top-end-asml-chipmaking-gear",
-   "confidence": "reported",
-   "title": "Bloomberg Tax, SK Hynix to Buy $8 Billion of Top-End ASML Chipmaking Gear (reporting an SK hynix filing)",
-   "as_of": "2026-03-24"
+   "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+   "confidence": "verified",
+   "title": "SK hynix Form 6-K (board decision 2026-12-30) - acquisition of DUV scanners from ASML Netherlands B.V. for memory production, acquisition value KRW 9,313,477,800,000 (EUR 6,530M at 1,426.26 won/EUR), about 5.3% of total assets, scheduled acquisition date 2028-12-31",
+   "as_of": "2026-12-30",
+   "amount": "EUR 6,530M (~$6.94B) of DUV scanners, through 2028"
   },
   {
    "source": "micron",
@@ -7982,7 +7984,107 @@
    "url": "https://gimletlabs.ai/blog/gpus-to-wafers",
    "title": "Gimlet Labs (own blog), From GPUs to Wafers: How Gimlet Built the First Heterogeneous Inference Cloud - NVIDIA GB300 NVL72 racks run prefill in production alongside Cerebras CS-3 decode in one datacentre (undated page, as_of is the date read)",
    "as_of": "2026-12-30"
+  },
+  {
+   "source": "taalas",
+   "target": "tsmc",
+   "type": "fabricated_by",
+   "from": "datapass-2026-12-31",
+   "confidence": "reported",
+   "as_of": "2026-02-19",
+   "url": "https://www.nextplatform.com/2026/02/19/taalas-etches-ai-models-onto-transistors-to-rocket-boost-inference/",
+   "title": "The Next Platform, Taalas Etches AI Models Onto Transistors To Rocket Boost Inference - the HC1 is an ASIC of about 53 billion transistors on an 815 mm2 die, made by TSMC on its N6 6 nm process, with only the top metal layers changed per model"
+  },
+  {
+   "source": "sakana",
+   "target": "alphabet",
+   "type": "builds_on",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-01-23",
+   "url": "https://sakana.ai/google/",
+   "title": "Sakana AI (company announcement), Strategic partnership with Google - Sakana will build its technology and products on Google models including Gemini and Gemma, and deploy them on Google’s platform for financial institutions and government"
+  },
+  {
+   "source": "gamma",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Amazon Web Services listed for hosting and storage; the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "alphabet",
+   "type": "rents",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Google listed for hosting and application logging and for artificial intelligence services; the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "openai",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - OpenAI listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "anthropic",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Anthropic listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "microsoft",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Microsoft Corporation listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "perplexity",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Perplexity listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "baseten",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Baseten listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "gamma",
+   "target": "luma",
+   "type": "routes",
+   "from": "datapass-2026-12-31",
+   "confidence": "verified",
+   "as_of": "2026-12-31",
+   "url": "https://gamma.app/subprocessors",
+   "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Luma AI listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
   }
  ],
- "as_of": "2026-12-28"
+ "as_of": "2026-12-31"
 }
