@@ -1914,7 +1914,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
    "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\"",
-   "as_of": "2025-12-31"
+   "as_of": "2025-12-31",
+   "checked": "2027-01-01"
   },
   {
    "source": "clio",
@@ -6530,7 +6531,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/1736297/000114036126016366/ny20065212x3_ars.pdf",
    "title": "Astera Labs Form 10-K for the fiscal year ended 2025-12-31 (2025 Annual Report), Competition: principal competitors include Broadcom, Credo Technology Group, Marvell Technology, Microchip Technology, Montage Technology, Parade Technologies and Rambus, each competing with some but not all of Astera's solutions",
-   "as_of": "2025-12-31"
+   "as_of": "2025-12-31",
+   "checked": "2027-01-01"
   },
   {
    "source": "astera",
@@ -6538,9 +6540,9 @@
    "type": "rivals",
    "from": "datapass-2026-12-08",
    "confidence": "verified",
-   "url": "https://www.sec.gov/Archives/edgar/data/1736297/000114036126016366/ny20065212x3_ars.pdf",
-   "title": "Astera Labs Form 10-K for the fiscal year ended 2025-12-31 (2025 Annual Report), Competition: principal competitors include Broadcom, Credo Technology Group, Marvell Technology, Microchip Technology, Montage Technology, Parade Technologies and Rambus, each competing with some but not all of Astera's solutions",
-   "as_of": "2025-12-31"
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
   },
   {
    "source": "coherent",
@@ -7106,7 +7108,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
    "as_of": "2025-12-31",
-   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\"",
+   "checked": "2027-01-01"
   },
   {
    "source": "baidu",
@@ -7116,7 +7119,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
    "as_of": "2025-12-31",
-   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\"",
+   "checked": "2027-01-01"
   },
   {
    "source": "baidu",
@@ -7126,7 +7130,8 @@
    "confidence": "verified",
    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
    "as_of": "2025-12-31",
-   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\""
+   "title": "Baidu, Form 20-F for the fiscal year ended 2025-12-31 - names Alibaba, Tencent, ByteDance and Xiaomi among its primary competitors, and \"We compete with Alibaba Cloud, Volcano Engine, Huawei and Kingsoft cloud for our cloud offerings\"",
+   "checked": "2027-01-01"
   },
   {
    "source": "zhipu",
@@ -8084,6 +8089,86 @@
    "as_of": "2026-12-31",
    "url": "https://gamma.app/subprocessors",
    "title": "Gamma (company legal page), Gamma’s List of Subprocessors - Luma AI listed for artificial intelligence services (United States); the page carries no last-updated date, so the as_of is the date read"
+  },
+  {
+   "source": "marvell",
+   "target": "amd",
+   "type": "rivals",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
+  },
+  {
+   "source": "marvell",
+   "target": "ayar",
+   "type": "rivals",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
+  },
+  {
+   "source": "marvell",
+   "target": "broadcom",
+   "type": "rivals",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
+  },
+  {
+   "source": "marvell",
+   "target": "intel",
+   "type": "rivals",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
+  },
+  {
+   "source": "marvell",
+   "target": "lightmatter",
+   "type": "rivals",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "title": "Marvell Technology, Form 10-K for the fiscal year ended 2026-01-31 - \"Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc., Alchip Technologies, Astera Labs, Inc., Ayar Labs, Inc., Broadcom Inc., Cisco Systems, Inc., Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation, Lightmatter, Inc.\"",
+   "as_of": "2026-01-31"
+  },
+  {
+   "source": "dmatrix",
+   "target": "tsmc",
+   "type": "fabricated_by",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://www.d-matrix.ai/announcements/d-matrix-corsair-ai-inference-platform-enters-full-production-to-meet-customer-demand/",
+   "title": "d-Matrix (company release), d-Matrix Corsair AI Inference Platform Enters Full Production to Meet Customer Demand - Corsair is \"manufactured in partnership with TSMC and Alchip Technologies on TSMC's established N6 process node\", with TSMC's Lucas Tsai quoted supporting the production ramp on N6",
+   "as_of": "2026-06-09"
+  },
+  {
+   "source": "deepl",
+   "target": "amazon",
+   "type": "rents",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection",
+   "title": "DeepL, DeepL infrastructure and data protection - DeepL runs a hybrid of its own European servers and AWS, which acts as a sub-processor: \"In Europe, services are delivered through a combination of DeepL infrastructure and AWS, while in other regions AWS infrastructure is used only\" (page carries no date; as_of is the date read)",
+   "as_of": "2027-01-01"
+  },
+  {
+   "source": "deepl",
+   "target": "elevenlabs",
+   "type": "routes",
+   "from": "datapass-2027-01-01",
+   "confidence": "verified",
+   "url": "https://support.deepl.com/hc/en-us/articles/30158330516508-Deploy-the-DeepL-Voice-desktop-app-in-your-organization",
+   "title": "DeepL, Deploy the DeepL Voice desktop app in your organization - names ElevenLabs a DeepL Voice sub-processor supplying text-to-speech for languages without a native DeepL voice, processing on DeepL's instructions (page carries no date; as_of is the date read)",
+   "as_of": "2027-01-01"
   }
  ],
  "as_of": "2026-12-31"
